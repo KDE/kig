@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2025-08-22 18:48+0300\n"
+"PO-Revision-Date: 2026-12-19 09:16+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1822,7 +1822,7 @@ msgid ""
 "Scale an object over a point, by the ratio given by the length of two "
 "segments"
 msgstr ""
-"Применить к объеку гомотетию с коэффициентом, равным отношению длин двух "
+"Применить к объекту гомотетию с коэффициентом, равным отношению длин двух "
 "отрезков"
 
 #: misc/builtin_stuff.cc:390
@@ -3133,7 +3133,7 @@ msgstr "Переопределить точку"
 #: modes/popup/builtinobjectactionsprovider.cc:35
 #, kde-format
 msgid "Black"
-msgstr "Черный"
+msgstr "Чёрный"
 
 #: modes/popup/builtinobjectactionsprovider.cc:36
 #, kde-format
