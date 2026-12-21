@@ -212,6 +212,27 @@ void setupBuiltinStuff()
         ctors->add(c);
         actions->add(new ConstructibleAction(c, "objects_new_verticalcubicb4p"));
 
+        c = new SimpleObjectTypeConstructor(CubicCubicBundleType::instance(),
+                                            i18n("Cubic-cubic weighted interpolation by numeric label"),
+                                            i18n("A cubic interpolating two other cubics"),
+                                            "cubiccubicbundle");
+        ctors->add(c);
+        actions->add(new ConstructibleAction(c, "objects_new_cubiccubicbundle"));
+
+        c = new SimpleObjectTypeConstructor(EllipticCurveB2PType::instance(),
+                                            i18n("Elliptic curve by two points"),
+                                            i18n("An elliptic curve in Weierstrass form through two given points"),
+                                            "cubicnodeb6p");
+        ctors->add(c);
+        actions->add(new ConstructibleAction(c, "objects_new_ellipticcurveb2p"));
+
+        c = new SimpleObjectTypeConstructor(EllipticCurveByCoeffsType::instance(),
+                                            i18n("Elliptic curve by two numeric labels"),
+                                            i18n("An elliptic curve in Weierstrass form, parameters given by two numeric labels"),
+                                            "cubicnodeb6p");
+        ctors->add(c);
+        actions->add(new ConstructibleAction(c, "objects_new_ellipticcurvebycoeffs"));
+
         c = new SimpleObjectTypeConstructor(ConicDirectrixType::instance(), i18n("Directrix of a Conic"), i18n("The directrix line of a conic."), "directrix");
         ctors->add(c);
         actions->add(new ConstructibleAction(c, "objects_new_linedirectrix"));

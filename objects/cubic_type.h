@@ -49,3 +49,36 @@ public:
     ObjectImp *calc(const Args &parents, const KigDocument &) const override;
     const ObjectImpType *resultId() const override;
 };
+
+class CubicCubicBundleType : public ArgsParserObjectType
+{
+    CubicCubicBundleType();
+    ~CubicCubicBundleType();
+
+public:
+    static const CubicCubicBundleType *instance();
+    ObjectImp *calc(const Args &parents, const KigDocument &) const override;
+    const ObjectImpType *resultId() const override;
+};
+
+class EllipticCurveB2PType : public ArgsParserObjectType
+{
+    EllipticCurveB2PType();
+    ~EllipticCurveB2PType();
+
+public:
+    static const EllipticCurveB2PType *instance();
+    ObjectImp *calc(const Args &parents, const KigDocument &) const override;
+    const ObjectImpType *resultId() const override;
+};
+
+class EllipticCurveByCoeffsType : public ArgsParserObjectType
+{
+    EllipticCurveByCoeffsType();
+    ~EllipticCurveByCoeffsType();
+
+public:
+    static const EllipticCurveByCoeffsType *instance();
+    ObjectImp *calc(const Args &parents, const KigDocument &) const override;
+    const ObjectImpType *resultId() const override;
+};

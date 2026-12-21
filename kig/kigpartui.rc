@@ -118,6 +118,9 @@
 	  <Action name="objects_new_verticalcubicb4p" />
 	  <Action name="objects_new_cubicnodeb6p" />
 	  <Action name="objects_new_cubiccuspb4p" />
+	  <Action name="objects_new_cubiccubicbundle" />
+          <Action name="objects_new_ellipticcurveb2p" />
+          <Action name="objects_new_ellipticcurvebycoeffs" />
         </Menu>
       </Menu>
       <Menu name="new_bezier" icon="beziercurves">

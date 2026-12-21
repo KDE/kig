@@ -43,6 +43,11 @@ public:
 
     double getParam(const Coordinate &point, const KigDocument &) const override;
 
+    /**
+     * A string containing "Singular", "Degenerate" or "One/Two-component(s)".
+     */
+    virtual QString cubicTypeString() const;
+
     // The getPoint function doesn't need the KigDocument argument, the
     // first getPoint function is identical to the other one.  It is
     // only provided for implementing the CurveImp interface.

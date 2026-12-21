@@ -257,25 +257,67 @@ ObjectImp *CubicLineTwoIntersectionType::calc(const Args &parents, const KigDocu
     double bax = linedata.b.x - linedata.a.x;
     double bay = linedata.b.y - linedata.a.y;
     double knownparam = (pax * bax + pay * bay) / (bax * bax + bay * bay);
-    double t, aa, bb, cc, dd, bbb, ccc;
+    double t, tplus, tminus, aa, bb, cc, dd, bbb, ccc, discrim, rootdiscrim;
     calcCubicLineRestriction(cubicData, linedata.a, linedata.b - linedata.a, aa, bb, cc, dd);
-    bbb = bb / aa + knownparam;
-    ccc = (cc / aa) + (bb / aa * knownparam) + (knownparam * knownparam);
-
-    double discrim = bbb * bbb - 4 * ccc;
-    if (discrim < 0.0) {
-        return new InvalidImp;
-    } else {
-        if (side * bbb > 0) {
-            t = bbb + side * sqrt(discrim);
-            t = -2 * ccc / t;
+    double abmax = std::max (fabs(aa), fabs(bb));
+    double cdmax = std::max (fabs(cc), fabs(dd));
+    double abcdmax = std::max (abmax, cdmax);
+    double eps = 1e-10;
+    aa /= abcdmax;
+    bb /= abcdmax;
+    cc /= abcdmax;
+    dd /= abcdmax;
+    if (fabs(aa) <= eps)
+    {
+        /*
+         * There is an intersection at infinity.
+         * Fix it as the one on the negative side
+         * and set it as Invalid
+         */
+        if (side < 0) return new InvalidImp;
+        if (fabs(knownparam) <= eps) {
+            t = -knownparam-cc/bb;
         } else {
-            t = -bbb + side * sqrt(discrim);
-            t /= 2;
+            t = dd/knownparam/bb;
         }
+    } else {
+        bbb = bb / aa + knownparam;
+        ccc = (cc / aa) + (bb / aa * knownparam) + (knownparam * knownparam);
 
-        ret = linedata.a + t * (linedata.b - linedata.a);
+        discrim = bbb * bbb - 4 * ccc;
+        if (discrim < 0.0) return new InvalidImp;
+        rootdiscrim = sqrt(discrim);
+        if (bbb < 0.0)
+        {
+          tplus = (-bbb + rootdiscrim)/2;
+          tminus = ccc/tplus;
+        } else
+        {
+          tminus = (-bbb - rootdiscrim)/2;
+          tplus = ccc/tminus;
+        }
+        //         old code:
+        //if (side * bbb > 0) {
+        //    t = bbb + side * sqrt(discrim);
+        //    t = -2 * ccc / t;
+        //} else {
+        //    t = -bbb + side * sqrt(discrim);
+        //    t /= 2;
+        //}
+        t = tminus;
+        if (side > 0) t = tplus;
+        if (fabs(knownparam - tplus) < 1e-8*fabs(knownparam - tminus))
+        {
+            /*
+             * motivation: we catch here the case where the line is tangent to the cubic
+             * at the known intersection.  We want then the "other" intersection
+             * to always correspond to a fixed "side" (here side > 0)
+             */
+            t = tplus;
+            if (side > 0) t = tminus;
+        }
     }
+    ret = linedata.a + t * (linedata.b - linedata.a);
     if (!ret.valid())
         return new InvalidImp;
     // if ( !line->containsPoint( ret, doc ) ) return new InvalidImp;
