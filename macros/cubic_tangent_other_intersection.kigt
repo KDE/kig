@@ -1,0 +1,29 @@
+<!DOCTYPE KigMacroFile>
+<KigMacroFile Number="1" Version="0.7.1" >
+ <Macro>
+  <Name>Cubic-Tangent Other Intersection</Name>
+  <Description>Construct the other intersection of a tanget to a cubic</Description>
+  <ActionName>objects_new_cubictangentotherintersection</ActionName>
+  <IconFileName>intersection</IconFileName>
+  <Construction>
+   <input requirement="cubic" id="1">
+    <UseText>Construct the intersection to this cubic</UseText>
+    <SelectStatement>Select the cubic for the intersection point...</SelectStatement>
+   </input>
+   <input requirement="line" id="2">
+    <UseText>Construct the intersection to this tangent line</UseText>
+    <SelectStatement>Select the line for the intersection point...</SelectStatement>
+   </input>
+   <input requirement="point" id="3">
+    <UseText>Construct the intersection related to this tangent point</UseText>
+    <SelectStatement>Select the point of tangency...</SelectStatement>
+   </input>
+   <result action="calc" type="CubicLineOtherIntersection" id="4" >
+    <arg>1</arg>
+    <arg>2</arg>
+    <arg>3</arg>
+    <arg>3</arg>
+   </result>
+  </Construction>
+ </Macro>
+</KigMacroFile>
