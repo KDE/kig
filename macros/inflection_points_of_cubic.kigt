@@ -1,0 +1,36 @@
+<!DOCTYPE KigMacroFile>
+<KigMacroFile Number="1" Version="0.7.1" >
+ <Macro>
+  <Name>Real Inflection Points of Cubic</Name>
+  <Description>Construct the three real inflection points of a generic cubic</Description>
+  <ActionName>objects_new_cubicflexes</ActionName>
+  <IconFileName>pointOnLine</IconFileName>
+  <Construction>
+   <input requirement="cubic" id="1">
+    <UseText>Construct the three real flexes of this cubic</UseText>
+    <SelectStatement>Select the cubic of which to construct the inflection points...</SelectStatement>
+   </input>
+   <intermediate action="fetch-property" id="2" property="flex-line">
+    <arg>1</arg>
+   </intermediate>
+   <intermediate action="push" id="3" type="int">1</intermediate>
+   <intermediate action="push" id="4" type="int">2</intermediate>
+   <intermediate action="push" id="5" type="int">3</intermediate>
+   <result action="calc" type="CubicLineIntersection" id="6" >
+    <arg>1</arg>
+    <arg>2</arg>
+    <arg>3</arg>
+   </result>
+   <result action="calc" type="CubicLineIntersection" id="7" >
+    <arg>1</arg>
+    <arg>2</arg>
+    <arg>4</arg>
+   </result>
+   <result action="calc" type="CubicLineIntersection" id="8" >
+    <arg>1</arg>
+    <arg>2</arg>
+    <arg>5</arg>
+   </result>
+  </Construction>
+ </Macro>
+</KigMacroFile>
