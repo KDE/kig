@@ -27,6 +27,10 @@
   <developer_name xml:lang="ru">KDE</developer_name>
   <developer_name xml:lang="sk">KDE</developer_name>
   <developer_name xml:lang="sl">KDE</developer_name>
+  <developer_name xml:lang="sr">КДЕ</developer_name>
+  <developer_name xml:lang="sr-Latn">KDE</developer_name>
+  <developer_name xml:lang="sr-ijekavian">КДЕ</developer_name>
+  <developer_name xml:lang="sr-ijekavianlatin">KDE</developer_name>
   <developer_name xml:lang="sv">KDE</developer_name>
   <developer_name xml:lang="tr">KDE</developer_name>
   <developer_name xml:lang="uk">KDE</developer_name>
@@ -70,6 +74,10 @@
   <name xml:lang="ru">Kig</name>
   <name xml:lang="sk">Kig</name>
   <name xml:lang="sl">Kig</name>
+  <name xml:lang="sr">КИГ</name>
+  <name xml:lang="sr-Latn">KIG</name>
+  <name xml:lang="sr-ijekavian">КИГ</name>
+  <name xml:lang="sr-ijekavianlatin">KIG</name>
   <name xml:lang="sv">Kig</name>
   <name xml:lang="tr">Kig</name>
   <name xml:lang="uk">Kig</name>
@@ -109,6 +117,10 @@
   <summary xml:lang="ru">Интерактивная геометрия</summary>
   <summary xml:lang="sk">Interaktívna geometria</summary>
   <summary xml:lang="sl">Interaktivna geometrija</summary>
+  <summary xml:lang="sr">Интерактивна геометрија</summary>
+  <summary xml:lang="sr-Latn">Interaktivna geometrija</summary>
+  <summary xml:lang="sr-ijekavian">Интерактивна геометрија</summary>
+  <summary xml:lang="sr-ijekavianlatin">Interaktivna geometrija</summary>
   <summary xml:lang="sv">Interaktiv geometri</summary>
   <summary xml:lang="tr">Etkileşimli Geometri</summary>
   <summary xml:lang="ug">تەسىرلىشىشچان  گېئومېتىرىيە</summary>
@@ -148,6 +160,10 @@
     <p xml:lang="ru">Kig — интерактивная математическая программа для изучения и преподавания геометрии. Она позволяет изучать математические фигуры и понятия с помощью компьютера. Также программа может служить для создания чертежей к геометрическим задачам. Построения возможно производить на основе точек, векторов, линий и многоугольников. Все элементы можно изменять с помощью указателя мыши. Kig помогает преподавателям и учащимся строить предположения и разбираться в доказательстве теорем геометрии.</p>
     <p xml:lang="sk">Kig je interaktívny matematický softvér na výuku geometrie. Umožňuje preskúmať matematické objekty a koncepty pomocou počítača a môže slúžiť aj ako kresliaci nástroj pre matematické objekty. Konštrukcie je možné vytvárať pomocou bodov, vektorov, čiar a polygónov a všetky prvky sa dajú meniť priamo pomocou myši. Kig pomáha učiteľom a študentom vytvoriť dohady a pochopiť, ako dokázať geometrické teorémy.</p>
     <p xml:lang="sl">Kig je interaktivna matematična programska oprema za učenje in poučevanje geometrije. Omogoča raziskovanje matematičnih likov in konceptov s pomočjo računalnika, služi pa tudi kot orodje za risanje likov. Sestavljate lahko točke, vektorje, premice in mnogokotnike, vse predmete pa lahko s pomočjo miške neposredno spremenite. Kig pomaga učiteljem in učencem pri domnevah in pri razumevanju kako rešiti geometrijske teoreme.</p>
+    <p xml:lang="sr">КИГ је интерактивни математички софтвер за учење и предавање геометрије. Омогућава истраживање математичких фигура и појмова помоћу рачунара, а може послужити и као алатка за цртање математичких фигура. Конструкције се могу правити од тачака, вектора, правих и полигона, а сви елементи се могу мењати непосредно мишем. КИГ помаже наставницима и ученицима да постављају претпоставке и да разумеју како се доказују геометријске теореме.</p>
+    <p xml:lang="sr-Latn">KIG je interaktivni matematički softver za učenje i predavanje geometrije. Omogućava istraživanje matematičkih figura i pojmova pomoću računara, a može poslužiti i kao alatka za crtanje matematičkih figura. Konstrukcije se mogu praviti od tačaka, vektora, pravih i poligona, a svi elementi se mogu menjati neposredno mišem. KIG pomaže nastavnicima i učenicima da postavljaju pretpostavke i da razumeju kako se dokazuju geometrijske teoreme.</p>
+    <p xml:lang="sr-ijekavian">КИГ је интерактивни математички софтвер за учење и предавање геометрије. Омогућава истраживање математичких фигура и појмова помоћу рачунара, а може послужити и као алатка за цртање математичких фигура. Конструкције се могу правити од тачака, вектора, правих и полигона, а сви елементи се могу мијењати непосредно мишем. КИГ помаже наставницима и ученицима да постављају претпоставке и да разумију како се доказују геометријске теореме.</p>
+    <p xml:lang="sr-ijekavianlatin">KIG je interaktivni matematički softver za učenje i predavanje geometrije. Omogućava istraživanje matematičkih figura i pojmova pomoću računara, a može poslužiti i kao alatka za crtanje matematičkih figura. Konstrukcije se mogu praviti od tačaka, vektora, pravih i poligona, a svi elementi se mogu mijenjati neposredno mišem. KIG pomaže nastavnicima i učenicima da postavljaju pretpostavke i da razumiju kako se dokazuju geometrijske teoreme.</p>
     <p xml:lang="sv">Kig är en interaktiv matematisk programvara för att lära sig och lära ut geometri. Det möjliggör utforskning av matematiska figurer och begrepp med datorn, och kan också fungera som ett ritverktyg för matematiska figurer. Konstruktioner kan göras av punkter, vektorer, linjer och polygoner, där alla element kan ändras direkt genom att använda musen. Kig hjälper lärare och elever att dra slutsatser och förstå hur man bevisar geometriska teorem.</p>
     <p xml:lang="tr">Kig, geometriyi öğrenmek ve öğretmek için etkileşimli bir matematik yazılımıdır. Matematiksel şekilleri ve bilgisayarda kullanılan konseptleri keşfetmenize olanak tanır, ayrıca matematiksel şekilleri için bir çizim aracı sağlar. Nokta, vektör, çizgi ve poligonlar ile yapılar yapılabilir ve tüm ögeler fare yardımı ile çizilebilirler. Kig, öğretmen ve öğrencilere bazı varsayımlar yaparak, geometrik kuramların nasıl sağlandığını anlatmaya yardımcı olur.</p>
     <p xml:lang="uk">Kig — інтерактивне математичне програмне забезпечення для вивчення і викладання геометрії. За його допомогою можна вивчати математичні фігури та поняття на комп’ютері. Також програма може слугувати для створення креслень до геометричних задач. Побудови можна здійснювати на основі точок, векторів, ліній та багатокутників. Усі побудови можна змінювати безпосередньо за допомогою вказівника миші. Kig допомагає викладачам та учням робити припущення та розбиратися у доведенні теорем геометрії.</p>
@@ -196,6 +212,10 @@
       <caption xml:lang="ru">Интерактивная геометрия с Kig</caption>
       <caption xml:lang="sk">Interaktívna geometria s Kig</caption>
       <caption xml:lang="sl">Interaktivna geometrija s Kig</caption>
+      <caption xml:lang="sr">Интерактивна геометрија уз КИГ</caption>
+      <caption xml:lang="sr-Latn">Interaktivna geometrija uz KIG</caption>
+      <caption xml:lang="sr-ijekavian">Интерактивна геометрија уз КИГ</caption>
+      <caption xml:lang="sr-ijekavianlatin">Interaktivna geometrija uz KIG</caption>
       <caption xml:lang="sv">Interaktiv geometri med Kig</caption>
       <caption xml:lang="tr">Kig ile etkileşimli geometri</caption>
       <caption xml:lang="uk">Інтерактивна геометрія у Kig</caption>
