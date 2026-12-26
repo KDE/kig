@@ -6,21 +6,22 @@
 # Einars Sprugis <einars8@gmail.com>, 2010, 2011, 2012.
 # Maris Nartiss <maris.kde@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2025-08-20 12:17+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -38,43 +39,42 @@ msgstr "Riņķis pēc centra un līnijas"
 
 #, kde-format
 msgid "A circle constructed by its center and tangent to a given line"
-msgstr "Riņķis, kas konstruēts pēc tā centra un dotās līnijas tangensa"
+msgstr "Riņķis, kas konstruēts pēc tā centra un pieskaras dotajai līnijai"
 
 #, kde-format
 msgid "Construct a circle tangent to this line"
-msgstr "Konstruēt riņķa tangensu uz šīs līnijas"
+msgstr "Konstruēt riņķi, kas pieskaras šai līnijai"
 
 #, kde-format
 msgid "Select the line that the new circle should be tangent to..."
-msgstr ""
-"Izvēlieties līniju, pret kuru jaunajam riņķim būtu jābūt kā tangensam..."
+msgstr "Izvēlieties līniju, kurai jaunajam riņķim jāpieskaras..."
 
 #, kde-format
 msgid "Circle by Point && Segment (as the Diameter)"
-msgstr "Riņķis pēc punkta un segmenta (kā diametra)"
+msgstr "Riņķis pēc punkta un nogriežņa (kā diametra)"
 
 #, kde-format
 msgid ""
 "A circle defined by its center and the length of a segment as the diameter"
-msgstr "Riņķis, kas definēts pēc tā centra un segmenta garuma kā diametra"
+msgstr "Riņķis, kas definēts pēc tā centra un nogriežņa garuma kā diametra"
 
 #, kde-format
 msgid ""
 "Construct a circle with the diameter given by the length of this segment"
-msgstr "Konstruēt riņķi ar diametru šī segmenta garumā"
+msgstr "Konstruēt riņķi ar diametru šī nogriežņa garumā"
 
 #, kde-format
 msgid "Select the segment whose length gives the diameter of the new circle..."
 msgstr ""
-"Izvēlieties segmentu, kura garums būs vienāds ar jaunā riņķa diametru..."
+"Izvēlieties nogriezni, kura garums būs vienāds ar jaunā riņķa diametru..."
 
 #, kde-format
 msgid "Equilateral Triangle"
-msgstr "Vienādsānu trīsstūris"
+msgstr "Vienādmalu trīsstūris"
 
 #, kde-format
 msgid "Equilateral triangle with given two vertices"
-msgstr "Vienādsānu trīsstūris ar divām dotām virsotnēm"
+msgstr "Vienādmalu trīsstūris ar divām dotām virsotnēm"
 
 #, kde-format
 msgid "Evolute"
@@ -94,11 +94,11 @@ msgstr "Oskulācijas riņķis"
 
 #, kde-format
 msgid "Osculating circle of a curve at a point"
-msgstr "Līknes oskulācijas riņķa noteiktā punktā"
+msgstr "Līknes oskulācijas riņķis noteiktā punktā"
 
 #, kde-format
 msgid "Osculating circle of this curve"
-msgstr "Šīs līknes oskulacijas riņķis"
+msgstr "Šīs līknes oskulācijas riņķis"
 
 #, kde-format
 msgid "Osculating circle at this point"
@@ -141,14 +141,14 @@ msgid ""
 "Select the first of the two vectors of which you want to construct the "
 "difference..."
 msgstr ""
-"Izvēlieties pirmo no diviem vektoriem, no kura vēlaties konstruēt starpību..."
+"Izvēlieties pirmo no diviem vektoriem, kuru starpību vēlaties konstruēt..."
 
 #, kde-format
 msgid ""
 "Select the other of the two vectors of which you want to construct the "
 "difference..."
 msgstr ""
-"Izvēlieties otro no diviem vektoriem, no kura vēlaties konstruēt starpību..."
+"Izvēlieties otro no diviem vektoriem, kuru starpību vēlaties konstruēt..."
 
 #, kde-format
 msgid "Select the point to construct the difference vector in..."
@@ -237,7 +237,8 @@ msgid ""
 "Please contact the Kig authors to help supporting this Cabri version."
 msgstr ""
 "Šī „Cabri“ versija (%1) vēl nav atbalstīta.\n"
-"Sazinieties ar „Kig“ autoriem, lai palīdzētu atbalsta izveidošanā."
+"Sazinieties ar „Kig“ autoriem, lai palīdzētu ieviest šīs „Cabri“ versijas "
+"atbalstu."
 
 #: filters/cabri-filter.cc:568
 #, kde-format
@@ -250,7 +251,7 @@ msgstr "Šī „Cabri“ datne satur objektu „%1“, kuru „Kig“ pašreiz n
 #: misc/object_hierarchy.cc:481 objects/object_imp_factory.cc:224
 #, kde-format
 msgid "An error was encountered at line %1 in file %2."
-msgstr "Kļūda %1. rindā, datnē „%2“."
+msgstr "Datnes „%2“ %1. rindā radās kļūda."
 
 #: filters/drgeo-filter.cc:92
 #, kde-format
@@ -343,7 +344,7 @@ msgstr ""
 #: filters/filter.cc:76
 #, kde-format
 msgid "An error was encountered while parsing this file.  It cannot be opened."
-msgstr "Kļūda parsējot šo datni. To neizdevās atvērt."
+msgstr "Parsējot šo datni, radās kļūda. To nevar atvērt."
 
 #: filters/filter.cc:78
 #, kde-format
@@ -390,7 +391,7 @@ msgid ""
 "This KSeg document uses a scaling transformation, which Kig currently cannot "
 "import."
 msgstr ""
-"Šis „KSeg“ dokuments lieto mērogošanas pārveidošanu, kuru „Kig“ pašreiz "
+"Šis „KSeg“ dokuments lieto mērogošanas transformāciju, kuru „Kig“ pašreiz "
 "nevar importēt."
 
 #: filters/kseg-filter.cc:505
@@ -404,13 +405,13 @@ msgstr "Šī „KSeg“ datne satur aizpildītu riņķi, kuru „Kig“ pašreiz
 #, kde-format
 msgid ""
 "This KSeg file contains an arc sector, which Kig does not currently support."
-msgstr "Šī „Cabri“ datne satur loka sektoru, kuru „Kig“ pašreiz neatbalsta."
+msgstr "Šī „KSeg“ datne satur loka sektoru, kuru „Kig“ pašreiz neatbalsta."
 
 #: filters/kseg-filter.cc:517
 #, kde-format
 msgid ""
 "This KSeg file contains an arc segment, which Kig does not currently support."
-msgstr "Šī „Cabri“ datne satur loka segmentu, kuru „Kig“ pašreiz neatbalsta."
+msgstr "Šī „KSeg“ datne satur loka segmentu, kuru „Kig“ pašreiz neatbalsta."
 
 #: filters/latexexporter.cc:63
 #, kde-format
@@ -496,7 +497,7 @@ msgid ""
 "and then save it again, which will save it in the new format."
 msgstr ""
 "Šī datne tika izveidota ar „Kig“ versiju „%1“.\n"
-"Vecāko „Kig“ formātu (pirms 0.4) atbalsts no programmas ir izņemts.\n"
+"Vecāko „Kig“ formātu (pirms 0.4) atbalsts no programmas ir noņemts.\n"
 "Jūs varat mēģināt atvērt šo datni ar vecāku „Kig“ versiju (no 0.4 līdz 0.6)\n"
 "un tad saglabāt to vēlreiz. Datne tad tiks saglabāta jaunajā formātā."
 
@@ -520,8 +521,8 @@ msgid ""
 "or perhaps you are using an older Kig version."
 msgstr ""
 "Šī „Kig“ datne izmanto objektu ar tipu „%1“, ko šī „Kig“ versija neatbalsta. "
-"Iespējams, jūs esat kompilējis „Kig“, neiekļaujot tajā šī objektu tipa "
-"atbalstu, vai arī lietojat vecāku „Kig“ versiju."
+"Iespējams, „Kig“ ir kompilēts bez šī objekta tipa atbalsta vai arī tiek "
+"lietota vecāka „Kig“ versija."
 
 #: filters/native-filter.cc:358
 #, kde-format
@@ -597,7 +598,7 @@ msgstr "KDE interaktīvā ģeometrija"
 #: kig/aboutdata.h:19
 #, kde-format
 msgid "(C) 2002-2005, The Kig developers"
-msgstr "(C) 2002—2005, „Kig“ izstrādātāji"
+msgstr "(C) 2002–2005, „Kig“ izstrādātāji"
 
 #: kig/aboutdata.h:23
 #, kde-format
@@ -633,7 +634,7 @@ msgid ""
 "conics, cubics, transformations and property tests support."
 msgstr ""
 "Veicis daudz svarīga darba ap „Kig“, ietverot, bet neierobežojoties ar "
-"konusu šķēlumu, kubisko līkņu, transformāciju un īpašību testu atbalstu."
+"konusa šķēlumu, kubisko līkņu, transformāciju un īpašību testu atbalstu."
 
 #: kig/aboutdata.h:33
 #, kde-format
@@ -660,9 +661,8 @@ msgid ""
 "Helped a lot with the implementation of the Locus object, there's quite some "
 "math involved in doing it right, and Franco wrote the most difficult parts."
 msgstr ""
-"Palīdzēja ar „Lotus“ objektu implementāciju — lai to izdarītu pareizi, bija "
-"jāiesaista visai sarežģīta matemātika, bet Franko tam uzrakstīja pašas "
-"sarežģītākās daļas."
+"Palīdzēja ieviest objektu „ģeometriskā vieta“ — lai to izdarītu pareizi, "
+"vajag visai daudz matemātikas, un Franko uzrakstīja pašas sarežģītākās daļas."
 
 #: kig/aboutdata.h:45
 #, kde-format
@@ -672,7 +672,8 @@ msgstr "Francesca Gatti"
 #: kig/aboutdata.h:46
 #, kde-format
 msgid "Responsible for the computation of the algebraic equation of a locus."
-msgstr "Atbildīga par koordinātu punkta algebriskā vienādojuma izskaitļošanu."
+msgstr ""
+"Atbildīga par ģeometriskās vietas algebriskā vienādojuma izskaitļošanu."
 
 #: kig/aboutdata.h:50
 #, kde-format
@@ -719,8 +720,8 @@ msgid ""
 "Author of KGeo, where I got inspiration, some source, and most of the "
 "artwork from."
 msgstr ""
-"Izveidoja „KGeo“, no kā guva iedvesmu, nedaudz izejas koda un lielāko daļu "
-"mākslinieciskā noformējuma."
+"Izveidoja „KGeo“, no kā es guvu iedvesmu, nedaudz izejas koda un lielāko "
+"daļu mākslinieciskā noformējuma."
 
 #: kig/aboutdata.h:64
 #, kde-format
@@ -769,7 +770,7 @@ msgstr "David Vignoni"
 #: kig/aboutdata.h:78
 #, kde-format
 msgid "Responsible for the nice application SVG Icon."
-msgstr "Atbildīgs par jauko programmas SVG ikonu."
+msgstr "Atbildīgs par jauko lietotnes SVG ikonu."
 
 #: kig/aboutdata.h:80
 #, kde-format
@@ -1016,8 +1017,8 @@ msgid ""
 "\"https://bugs.kde.org/enter_bug.cgi?product=kig&bug_severity=wishlist"
 "\">KDE's bug tracking system</a>"
 msgstr ""
-"Jūs mēģinājāt atvērt dokumentu ar tipu „%1“. Diemžēl, „Kig“ neatbalsta šo "
-"formātu. Ja uzskatāt, kā šī formāta atbalstu būtu vērts ieviest, varat "
+"Jūs mēģinājāt atvērt dokumentu ar tipu „%1“. Diemžēl „Kig“ neatbalsta šo "
+"formātu. Ja uzskatāt, ka šī formāta atbalstu būtu vērts ieviest, varat "
 "izveidot jaunas iespējas lūgumu <a href=\"https://bugs.kde.org/enter_bug.cgi?"
 "product=kig&bug_severity=wishlist\">KDE kļūdu uzskaites sistēmā</a>"
 
@@ -1156,7 +1157,7 @@ msgstr "&Līnijas"
 #: kig/kigpartui.rc:62
 #, kde-format
 msgid "&Circles && Arcs"
-msgstr "&Riņķi un arkas"
+msgstr "&Riņķi un loki"
 
 #. i18n: ectx: Menu (new_poligon)
 #: kig/kigpartui.rc:73
@@ -1168,7 +1169,7 @@ msgstr "&Daudzstūri"
 #: kig/kigpartui.rc:85
 #, kde-format
 msgid "&Vectors && Segments"
-msgstr "&Vektori un segmenti"
+msgstr "&Vektori un nogriežņi"
 
 #. i18n: ectx: Menu (new_conic)
 #: kig/kigpartui.rc:94
@@ -1258,13 +1259,13 @@ msgstr "Līnijas"
 #: kig/kigpartui.rc:242
 #, kde-format
 msgid "Vectors && Segments"
-msgstr "Vektori un segmenti"
+msgstr "Vektori un nogriežņi"
 
 #. i18n: ectx: ToolBar (circle_toolbar)
 #: kig/kigpartui.rc:250
 #, kde-format
 msgid "Circles && Arcs"
-msgstr "Riņķi un arkas"
+msgstr "Riņķi un loki"
 
 #. i18n: ectx: ToolBar (conic_toolbar)
 #: kig/kigpartui.rc:258
@@ -1330,8 +1331,8 @@ msgid ""
 "File to output the created native file to. '-' means output to stdout. "
 "Default is stdout as well."
 msgstr ""
-"Datne, kurā izvadīt izveidoto programmas dzimto datni. '-' nozīmē: izvadīt "
-"izvadi uz standarta izvadi. Noklusējums ir izvadīšana uz standarta izvadi."
+"Datne, kurā izvadīt izveidoto „Kig“ datni. „-“ nozīmē standarta izvadi. Arī "
+"noklusējums ir standarta izvade."
 
 #: kig/main.cpp:53
 #, kde-format
@@ -1356,22 +1357,22 @@ msgstr "Punkts, kura koordinātas tiek norādītas ar divām skaitliskām etiķe
 #: misc/builtin_stuff.cc:50
 #, kde-format
 msgid "Segment"
-msgstr "Segments"
+msgstr "Nogrieznis"
 
 #: misc/builtin_stuff.cc:50
 #, kde-format
 msgid "A segment constructed from its start and end point"
-msgstr "Segments, kas konstruēts no tā sākuma un beigu punkta"
+msgstr "Nogrieznis, kas konstruēts no tā sākuma un beigu punkta"
 
 #: misc/builtin_stuff.cc:56
 #, kde-format
 msgid "Segment Axis"
-msgstr "Segmenta ass"
+msgstr "Nogriežņa ass"
 
 #: misc/builtin_stuff.cc:57
 #, kde-format
 msgid "The perpendicular line through a given segment's mid point."
-msgstr "Perpendikulāra līnija, kas novilkta caur dotā segmenta viduspunktu."
+msgstr "Perpendikulāra līnija, kas novilkta caur dotā nogriežņa viduspunktu."
 
 #: misc/builtin_stuff.cc:63
 #, kde-format
@@ -1391,7 +1392,7 @@ msgstr "Puslīnija"
 #: misc/builtin_stuff.cc:70
 #, kde-format
 msgid "A half-line by its start point, and another point somewhere on it."
-msgstr "Līnija pēc sākumpunkta un cita punkta kaut kur uz tās."
+msgstr "Puslīnija pēc sākumpunkta un cita punkta kaut kur uz tās."
 
 #: misc/builtin_stuff.cc:77
 #, kde-format
@@ -1404,7 +1405,7 @@ msgid ""
 "A line constructed through a point, perpendicular to another line or segment."
 msgstr ""
 "Līnija, kas konstruēta caur punktu, perpendikulāra citai līnijai vai "
-"segmentam."
+"nogrieznim."
 
 #: misc/builtin_stuff.cc:85
 #, kde-format
@@ -1416,7 +1417,7 @@ msgstr "Paralēle"
 msgid ""
 "A line constructed through a point, and parallel to another line or segment"
 msgstr ""
-"Līnija, kas konstruēta caur punktu, paralēla citai līnijai vai segmentam"
+"Līnija, kas konstruēta caur punktu, paralēla citai līnijai vai nogrieznim"
 
 #: misc/builtin_stuff.cc:93
 #, kde-format
@@ -1466,7 +1467,7 @@ msgstr "Leņķa bisektrise"
 #: misc/builtin_stuff.cc:125
 #, kde-format
 msgid "The bisector of an angle"
-msgstr "Bisektrise leņķim"
+msgstr "Leņķa bisektrise"
 
 #: misc/builtin_stuff.cc:132
 #, kde-format
@@ -1567,19 +1568,21 @@ msgstr "Kubiskā līkne ar mezglu pēc sešiem punktiem"
 #: misc/builtin_stuff.cc:196
 #, kde-format
 msgid "A cubic curve with a nodal point at the origin through six points"
-msgstr "Kubiskā līkne cauri sešiem punktiem, ar mezgla punktu sākumpunktā"
+msgstr ""
+"Kubiskā līkne ar mezgla punktu koordinātu sākumpunktā, kas iet caur sešiem "
+"punktiem"
 
 #: misc/builtin_stuff.cc:202
 #, kde-format
 msgid "Cubic Curve with Cusp by Four Points"
-msgstr "Kubiskā līkne pēc četriem punktiem, ar ragu"
+msgstr "Kubiskā līkne ar smaili pēc četriem punktiem"
 
 #: misc/builtin_stuff.cc:203
 #, kde-format
 msgid "A cubic curve with a horizontal cusp at the origin through four points"
 msgstr ""
-"Kubiskā līkne cauri četriem punktiem, ar horizontālu ragu koordinātu "
-"sākumpunktā"
+"Kubiskā līkne ar horizontālu smaili koordinātu sākumpunktā, kas iet caur "
+"četriem punktiem"
 
 #: misc/builtin_stuff.cc:209
 #, kde-format
@@ -1624,7 +1627,7 @@ msgstr "Vienādsānu hiperbola, kas konstruēta caur četriem punktiem"
 #: misc/builtin_stuff.cc:242
 #, kde-format
 msgid "Construct the midpoint of this segment"
-msgstr "Konstruēt šī segmenta viduspunktu"
+msgstr "Konstruēt šī nogriežņa viduspunktu"
 
 #: misc/builtin_stuff.cc:246 objects/line_imp.cc:114
 #, kde-format
@@ -1634,12 +1637,12 @@ msgstr "Viduspunkts"
 #: misc/builtin_stuff.cc:246
 #, kde-format
 msgid "The midpoint of a segment or two other points"
-msgstr "Segmenta vai divu citu punktu viduspunkts"
+msgstr "Nogriežņa vai divu citu punktu viduspunkts"
 
 #: misc/builtin_stuff.cc:264
 #, kde-format
 msgid "Construct the golden ratio point of this segment"
-msgstr "Konstruēt šī segmenta zelta griezumu"
+msgstr "Konstruēt šī segmenta zelta griezuma punktu"
 
 #: misc/builtin_stuff.cc:273 objects/line_imp.cc:115
 #, kde-format
@@ -1649,7 +1652,7 @@ msgstr "Zelta griezuma punkts"
 #: misc/builtin_stuff.cc:274
 #, kde-format
 msgid "The golden ratio point of a segment or two other points"
-msgstr "Segmenta vai divu citu punktu zelta griezums"
+msgstr "Segmenta vai divu citu punktu zelta griezuma punkts"
 
 #: misc/builtin_stuff.cc:281
 #, kde-format
@@ -1669,7 +1672,7 @@ msgstr "Vektoru summa"
 #: misc/builtin_stuff.cc:285
 #, kde-format
 msgid "Construct the vector sum of two vectors."
-msgstr "Konstruēt vektoru summu diviem vektoriem."
+msgstr "Konstruēt divu vektoru summu."
 
 #: misc/builtin_stuff.cc:290
 #, kde-format
@@ -1714,7 +1717,7 @@ msgstr "Konstruēt konusa šķēluma loku ar dotu centru cauri trim punktiem."
 #: misc/builtin_stuff.cc:315
 #, kde-format
 msgid "Conic Arc by Five Points"
-msgstr "Konusa šķēlums pēc pieciem punktiem"
+msgstr "Konusa šķēluma loks pēc pieciem punktiem"
 
 #: misc/builtin_stuff.cc:316
 #, kde-format
@@ -1750,7 +1753,7 @@ msgstr "Translēt"
 #: misc/builtin_stuff.cc:349
 #, kde-format
 msgid "The translation of an object by a vector"
-msgstr "Objekta translācija pēc tā vektora"
+msgstr "Objekta translācija par vektoru"
 
 #: misc/builtin_stuff.cc:354
 #, kde-format
@@ -1791,7 +1794,8 @@ msgstr "Mērogot"
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of a segment"
-msgstr "Mērogot objektu pār punktu pēc attiecības, kas dota kā segmenta garums"
+msgstr ""
+"Mērogot objektu pār punktu pēc attiecības, kas dota kā nogriežņa garums"
 
 #: misc/builtin_stuff.cc:376
 #, kde-format
@@ -1803,12 +1807,12 @@ msgstr "Mērogot pār līniju"
 msgid ""
 "An object scaled over a line, by the ratio given by the length of a segment"
 msgstr ""
-"Objekts mērogots pār līniju pēc attiecības, kas dota kā segmenta garums"
+"Objekts mērogots pār līniju pēc attiecības, kas dota kā nogriežņa garums"
 
 #: misc/builtin_stuff.cc:383
 #, kde-format
 msgid "Scale (ratio given by two segments)"
-msgstr "Mērogot (attiecība norādīta ar diviem segmentiem)"
+msgstr "Mērogot (attiecība norādīta ar diviem nogriežņiem)"
 
 #: misc/builtin_stuff.cc:384
 #, kde-format
@@ -1816,12 +1820,13 @@ msgid ""
 "Scale an object over a point, by the ratio given by the length of two "
 "segments"
 msgstr ""
-"Mērogot objektu pāri punktam pēc attiecības, kas dota kā divu segmentu garums"
+"Mērogot objektu pāri punktam pēc attiecības, kas dota kā divu nogriežņu "
+"garums"
 
 #: misc/builtin_stuff.cc:390
 #, kde-format
 msgid "Scale over Line (ratio given by two segments)"
-msgstr "Mērogot pāri līnijai (attiecība norādīta ar diviem segmentiem)"
+msgstr "Mērogot pāri līnijai (attiecība norādīta ar diviem nogriežņiem)"
 
 #: misc/builtin_stuff.cc:391
 #, kde-format
@@ -1829,13 +1834,13 @@ msgid ""
 "An object scaled over a line, by the ratio given by the length of two "
 "segments"
 msgstr ""
-"Objekts mērogots pāri līnijai pēc attiecības, kas dota kā divu segmentu "
+"Objekts mērogots pāri līnijai pēc attiecības, kas dota kā divu nogriežņu "
 "garums"
 
 #: misc/builtin_stuff.cc:397
 #, kde-format
 msgid "Apply Similitude"
-msgstr "Pielietot līdzināšanu"
+msgstr "Lietot līdzības transformāciju"
 
 #: misc/builtin_stuff.cc:398
 #, kde-format
@@ -1843,7 +1848,8 @@ msgid ""
 "Apply a similitude to an object (the sequence of a scaling and rotation "
 "around a center)"
 msgstr ""
-"Pielietot līdzināšanu objektam (secīga mērogošana un rotācija ap centru)"
+"Lietot objektam līdzības transformāciju (mērogošana un rotācija ap centru, "
+"viena pēc otras)"
 
 #: misc/builtin_stuff.cc:404
 #, kde-format
@@ -1856,7 +1862,7 @@ msgid ""
 "The harmonic homology with a given center and a given axis (this is a "
 "projective transformation)"
 msgstr ""
-"Harmoniskā homoloģija ar doto centru un asīm (šī ir projektīvā "
+"Harmoniskā homoloģija ar doto centru un doto asi (šī ir projektīvā "
 "transformācija)"
 
 #: misc/builtin_stuff.cc:419
@@ -1896,7 +1902,7 @@ msgstr "Konstruēt trīsstūri pēc tā trīs virsotnēm."
 #: misc/builtin_stuff.cc:476
 #, kde-format
 msgid "Convex Hull"
-msgstr "Konveksa čaula"
+msgstr "Konveksā čaula"
 
 #: misc/builtin_stuff.cc:477
 #, kde-format
@@ -1972,7 +1978,7 @@ msgstr "Pārbauda, vai divas dotās līnijas ir ortogonālas"
 #: misc/builtin_stuff.cc:537
 #, kde-format
 msgid "Collinear Test"
-msgstr "Kolineāritātes tests"
+msgstr "Kolinearitātes tests"
 
 #: misc/builtin_stuff.cc:537
 #, kde-format
@@ -1992,7 +1998,7 @@ msgstr "Pārbauda, vai dotais punkts pieder dotajai līknei"
 #: misc/builtin_stuff.cc:545
 #, kde-format
 msgid "In Polygon Test"
-msgstr "Daudzstūra tests"
+msgstr "Piederības daudzstūrim tests"
 
 #: misc/builtin_stuff.cc:545
 #, kde-format
@@ -2030,7 +2036,7 @@ msgid ""
 "Test whether a given point have the same distance from a given point and "
 "from another given point"
 msgstr ""
-"Pārbaudīt, vai dotajam punktam ir vienāds attālums no dotā punkta un cita "
+"Pārbauda, vai dotajam punktam ir vienāds attālums no dotā punkta un cita "
 "dotā punkta"
 
 #: misc/builtin_stuff.cc:565
@@ -2051,7 +2057,7 @@ msgstr "Punkta projekcija"
 #: misc/builtin_stuff.cc:584
 #, kde-format
 msgid "Project a point on a line"
-msgstr "Projicēt šo punktu uz līnijas"
+msgstr "Projicēt punktu uz līniju"
 
 #: misc/builtin_stuff.cc:612 modes/popup/scriptactionsprovider.cc:54
 #, kde-format
@@ -2069,7 +2075,7 @@ msgid ""
 "Enter coordinates in the following format: \"x;y\",\n"
 "where x is the x coordinate, and y is the y coordinate."
 msgstr ""
-"Ievadiet koordinātes šādā formātā: „x,y“,\n"
+"Ievadiet koordinātes šādā formātā: „x;y“,\n"
 "kur x ir x koordināte un y ir y koordināte."
 
 #: misc/coordinate_system.cpp:330
@@ -2078,7 +2084,7 @@ msgid ""
 "Enter coordinates in the following format: <b>\"x;y\"</b>,<br />where x is "
 "the x coordinate, and y is the y coordinate."
 msgstr ""
-"Ievadiet koordinātes šādā formātā: <b>„x,y“</b>,<br />kur x ir x koordināte "
+"Ievadiet koordinātes šādā formātā: <b>„x;y“</b>,<br />kur x ir x koordināte "
 "un y ir y koordināte."
 
 #: misc/coordinate_system.cpp:372
@@ -2143,7 +2149,7 @@ msgid ""
 "A normal point, i.e. one that is either independent or attached to a line, "
 "circle, segment."
 msgstr ""
-"Normāls punkts, t.i., tāds, kas ir vai nu neatkarīgs, vai arī saistīts ar "
+"Parasts punkts, t. i., tāds, kas ir vai nu neatkarīgs, vai arī saistīts ar "
 "līniju, riņķi, segmentu."
 
 #: misc/guiaction.cc:116
@@ -2179,7 +2185,7 @@ msgstr "Fiksēts punkts"
 #: misc/guiaction.cc:211
 #, kde-format
 msgid "Enter the coordinates for the new point."
-msgstr "Ievadīt jaunā punkta koordinātas."
+msgstr "Ievadiet jaunā punkta koordinātas."
 
 #: misc/guiaction.cc:235
 #, kde-format
@@ -2195,13 +2201,13 @@ msgstr "Skaitliska vērtība"
 #: misc/kigcoordinateprecisiondialog.ui:9
 #, kde-format
 msgid "&Use default coordinate precision"
-msgstr "Li&etot noklusēto koordināšu precizitāti"
+msgstr "Li&etot noklusējuma koordinātu precizitāti"
 
 #. i18n: ectx: property (text), widget (QLabel, m_precisionLabel)
 #: misc/kigcoordinateprecisiondialog.ui:16
 #, kde-format
 msgid "&Specify coordinate precision:"
-msgstr "&Norādīt koordināšu precizitāti:"
+msgstr "&Norādīt koordinātu precizitāti:"
 
 #: misc/kiginputdialog.cc:125
 #, kde-format
@@ -2212,7 +2218,7 @@ msgstr "Iestatīt leņķa izmēru"
 #: misc/kiginputdialog.cc:140
 #, kde-format
 msgid "Insert the new size of this angle:"
-msgstr "Ievietojiet šī leņķa jauno izmēru:"
+msgstr "Ievadiet šī leņķa jauno izmēru:"
 
 #: misc/kiginputdialog.cc:148
 #, kde-format
@@ -2251,7 +2257,7 @@ msgid ""
 "the new format."
 msgstr ""
 "Šī datne ir izveidota ar ļoti vecu „Kig“ versiju (pirms 0.4). Šī formāta "
-"atbalsts nesenajās „Kig“ versijās ir izņemts. Varat mēģināt importēt šo "
+"atbalsts nesenajās „Kig“ versijās ir noņemts. Varat mēģināt importēt šo "
 "makrokomandu, izmantojot iepriekšējo „Kig“ versiju (0.4 līdz 0.6) un tad to "
 "eksportēt jaunajā formātā."
 
@@ -2268,7 +2274,7 @@ msgid ""
 "or perhaps you are using an older Kig version."
 msgstr ""
 "Šī „Kig“ datne izmanto objektu ar tipu „%1“, ko šī „Kig“ versija neatbalsta. "
-"Iespējams, jūsu izmantotā „Kig“ kompilācija nesatur šī objektu tipa atbalstu "
+"Iespējams, jūsu izmantotā „Kig“ kompilācija nesatur šī objekta tipa atbalstu "
 "vai arī lietojat vecāku „Kig“ versiju."
 
 #: misc/special_constructors.cc:274
@@ -2283,7 +2289,7 @@ msgid ""
 "defined for non-intersecting conics."
 msgstr ""
 "Līnijas, kas konstruētas caur divu konusa šķēlumu krustojumu vietām. Tās ir "
-"definētas arī konusu šķēlumiem, kas nekrustojas."
+"definētas arī konusa šķēlumiem, kas nekrustojas."
 
 #: misc/special_constructors.cc:327 misc/special_constructors.cc:411
 #, kde-format
@@ -2295,8 +2301,8 @@ msgid ""
 "Select the moving point, which will be moved around while drawing the "
 "locus..."
 msgstr ""
-"Izvēlieties kustīgo punktu, kas koordinātu punkta zīmēšanas laikā tiks "
-"pārvietots apkārt..."
+"Izvēlieties kustīgo punktu, kas ģeometriskās vietas zīmēšanas laikā tiks "
+"pārvietots..."
 
 #: misc/special_constructors.cc:328
 msgid "Following Point"
@@ -2306,17 +2312,19 @@ msgstr "Sekojošais punkts"
 msgid ""
 "Select the following point, whose locations the locus will be drawn "
 "through..."
-msgstr "Atlasiet sekojošo punkta, caur kuru tiks zīmēts koordinātu punkts..."
+msgstr ""
+"Izvēlieties sekojošo punktu, caur kura atrašanās vietām tiks zīmēta "
+"ģeometriskā vieta..."
 
 #: misc/special_constructors.cc:331
 #, kde-format
 msgid "Locus"
-msgstr "Koordinātu punkts"
+msgstr "Ģeometriskā vieta"
 
 #: misc/special_constructors.cc:331
 #, kde-format
 msgid "A locus"
-msgstr "Koordinātu punkts"
+msgstr "Ģeometriskā vieta"
 
 #: misc/special_constructors.cc:413
 #, kde-format
@@ -2354,7 +2362,7 @@ msgstr "Izvēlieties punktu, kurš būs jaunā daudzstūra virsotne..."
 #: misc/special_constructors.cc:589
 #, kde-format
 msgid "Open Polygon (Polygonal Line)"
-msgstr "Atvērtais daudzstūris (daudzstūru līnija)"
+msgstr "Atvērts daudzstūris (lauzta līnija)"
 
 #: misc/special_constructors.cc:589
 #, kde-format
@@ -2373,12 +2381,12 @@ msgstr ""
 #: misc/special_constructors.cc:624
 #, kde-format
 msgid "Construct a polygonal line with this vertex"
-msgstr "Konstruēt daudzstūru līniju ar šo virsotni"
+msgstr "Konstruēt lauztu līniju ar šo virsotni"
 
 #: misc/special_constructors.cc:629
 #, kde-format
 msgid "Select a point to be a vertex of the new polygonal line..."
-msgstr "Izvēlieties punktu, kurš būs jaunās daudzstūra līnijas virsotne..."
+msgstr "Izvēlieties punktu, kurš būs jaunās lauztās līnijas virsotne..."
 
 #: misc/special_constructors.cc:658 misc/special_constructors.cc:718
 msgid "Polygon"
@@ -2500,7 +2508,7 @@ msgstr "Konstruēt Bezjē līkni, norādot tās kontrolpunktus un pozitīvos sva
 #: misc/special_constructors.cc:1202
 #, kde-format
 msgid "... assign this weight to last selected control point"
-msgstr "... piesaistīt šo svaru pēdējam izvēlētajam kontrolpunktam"
+msgstr "... piešķirt šo svaru pēdējam atlasītajam kontrolpunktam"
 
 #: misc/special_constructors.cc:1205
 #, kde-format
@@ -2550,8 +2558,8 @@ msgid ""
 "The unique affinity that maps three points (or a triangle) onto three other "
 "points (or a triangle)"
 msgstr ""
-"Unikāla afinitāte, kas attēlo trīs punktus (vai trīsstūri) uz trim citiem "
-"punktiem (vai trīsstūra)"
+"Vienīgā afinitāte, kas attēlo trīs punktus (vai trīsstūri) uz trim citiem "
+"punktiem (vai trīsstūri)"
 
 #: misc/special_constructors.cc:1419
 #, kde-format
@@ -2564,8 +2572,8 @@ msgid ""
 "The unique projective transformation that maps four points (or a "
 "quadrilateral) onto four other points (or a quadrilateral)"
 msgstr ""
-"Unikāla projektīvā transformācija, kas attēlo četrus punktus (vai četrstūri) "
-"uz četriem citiem punktiem (vai četrstūra)"
+"Vienīgā projektīvā transformācija, kas attēlo četrus punktus (vai četrstūri) "
+"uz četriem citiem punktiem (vai četrstūri)"
 
 #: misc/special_constructors.cc:1447
 #, kde-format
@@ -2580,62 +2588,62 @@ msgstr "Punkta, līnijas vai riņķa inversija attiecībā pret riņķi"
 #: misc/special_constructors.cc:1505
 #, kde-format
 msgid "Measure Transport"
-msgstr "Mēra transports"
+msgstr "Mēra pārnešana"
 
 #: misc/special_constructors.cc:1510
 #, kde-format
 msgid "Transport the measure of a segment or arc over a line or circle."
-msgstr "Transportēt segmenta vai loka mēru pār līniju vai riņķi."
+msgstr "Pārnest nogriežņa vai loka mēru uz līniju vai riņķi."
 
 #: misc/special_constructors.cc:1612 objects/special_calcers.cc:9
 #, kde-format
 msgid "Segment to transport"
-msgstr "Transportējamais segments"
+msgstr "Pārnesamais nogrieznis"
 
 #: misc/special_constructors.cc:1614
 #, kde-format
 msgid "Arc to transport"
-msgstr "Transportējamais loks"
+msgstr "Pārnesamais loks"
 
 #: misc/special_constructors.cc:1616
 #, kde-format
 msgid "Value to transport"
-msgstr "Transportējamā vērtība"
+msgstr "Pārnesamā vērtība"
 
 #: misc/special_constructors.cc:1618
 #, kde-format
 msgid "Transport a measure on this line"
-msgstr "Transportēt mēru uz šo līniju"
+msgstr "Pārnest mēru uz šo līniju"
 
 #: misc/special_constructors.cc:1620 objects/special_calcers.cc:7
 #, kde-format
 msgid "Transport a measure on this circle"
-msgstr "Transportēt mēru uz šo riņķi"
+msgstr "Pārnest mēru uz šo riņķi"
 
 #: misc/special_constructors.cc:1623
 #, kde-format
 msgid "Start transport from this point of the circle"
-msgstr "Sākt transportu no šī riņķa punkta"
+msgstr "Sākt pārnešanu no šī riņķa punkta"
 
 #: misc/special_constructors.cc:1625
 #, kde-format
 msgid "Start transport from this point of the line"
-msgstr "Sākt transportu no šī līnijas punkta"
+msgstr "Sākt pārnešanu no šī līnijas punkta"
 
 #: misc/special_constructors.cc:1627
 #, kde-format
 msgid "Start transport from this point of the curve"
-msgstr "Sākt transportu no šī līknes punkta"
+msgstr "Sākt pārnešanu no šī līknes punkta"
 
 #: misc/special_constructors.cc:1637
 #, kde-format
 msgid "Select a segment, arc or numeric label to be transported..."
-msgstr "Izvēlieties segmentu, loku vai skaitlisku etiķeti, ko transportēt..."
+msgstr "Izvēlieties nogriezni, loku vai skaitlisku etiķeti, ko pārnest..."
 
 #: misc/special_constructors.cc:1641
 #, kde-format
 msgid "Select a destination line or circle..."
-msgstr "Izvēlieties mērķa līniju vai riņķi..."
+msgstr "Izvēlieties galamērķa līniju vai riņķi..."
 
 #: misc/special_constructors.cc:1645
 #, kde-format
@@ -2684,7 +2692,7 @@ msgstr "Krustot šo konusa šķēlumu"
 #: misc/special_constructors.cc:1770
 #, kde-format
 msgid "Intersect this Segment"
-msgstr "Krustot šo segmentu"
+msgstr "Krustot šo nogriezni"
 
 #: misc/special_constructors.cc:1772
 #, kde-format
@@ -2714,7 +2722,7 @@ msgstr "Krustot šo daudzstūri"
 #: misc/special_constructors.cc:1782
 #, kde-format
 msgid "Intersect this Polygonal"
-msgstr "Krustot šo daudzstūri"
+msgstr "Krustot šo lauzto līniju"
 
 #: misc/special_constructors.cc:1788
 #, kde-format
@@ -2729,7 +2737,7 @@ msgstr "ar šo konusa šķēlumu"
 #: misc/special_constructors.cc:1792
 #, kde-format
 msgid "with this Segment"
-msgstr "ar šo segmentu"
+msgstr "ar šo nogriezni"
 
 #: misc/special_constructors.cc:1794
 #, kde-format
@@ -2759,7 +2767,7 @@ msgstr "ar šo daudzstūri"
 #: misc/special_constructors.cc:1804
 #, kde-format
 msgid "with this Polygonal"
-msgstr "ar šo daudzstūri"
+msgstr "ar šo lauzto līniju"
 
 #: misc/special_constructors.cc:1814
 msgid "Construct midpoint of this point and another one"
@@ -2768,9 +2776,7 @@ msgstr "Konstruēt šī un cita punkta viduspunktu"
 #: misc/special_constructors.cc:1815
 msgid ""
 "Select the first of the points of which you want to construct the midpoint..."
-msgstr ""
-"Izvēlieties pirmo no diviem punktiem, no kura vēlaties konstruēt "
-"viduspunktu..."
+msgstr "Izvēlieties pirmo no punktiem, kuru viduspunktu vēlaties konstruēt..."
 
 #: misc/special_constructors.cc:1818
 msgid "Construct the midpoint of this point and another one"
@@ -2778,32 +2784,31 @@ msgstr "Konstruēt šī un cita punkta viduspunktu"
 
 #: misc/special_constructors.cc:1819
 msgid "Select the other of the points of which to construct the midpoint..."
-msgstr ""
-"Izvēlieties otro no diviem punktiem, no kura vēlaties konstruēt "
-"viduspunktu..."
+msgstr "Izvēlieties otru no punktiem, kuru viduspunktu vēlaties konstruēt..."
 
 #: misc/special_constructors.cc:1869
 msgid "Construct golden ratio point of this point and another one"
-msgstr "Konstruēt šī un cita punkta zelta griezumu"
+msgstr "Konstruēt šī un cita punkta zelta griezuma punktu"
 
 #: misc/special_constructors.cc:1870
 msgid ""
 "Select the first of the points of which you want to construct the golden "
 "ratio point..."
 msgstr ""
-"Izvēlieties pirmo no diviem punktiem, no kura vēlaties zelta griezumu..."
+"Izvēlieties pirmo no punktiem, kuru zelta griezuma punktu vēlaties "
+"konstruēt..."
 
 #: misc/special_constructors.cc:1873
 msgid "Construct the golden ratio point of this point and another one"
-msgstr "Konstruēt šī un cita punkta zelta griezumu"
+msgstr "Konstruēt šī un cita punkta zelta griezuma punktu"
 
 #: misc/special_constructors.cc:1874
 msgid ""
 "Select the other of the points of which to construct the golden ratio "
 "point..."
 msgstr ""
-"Izvēlieties otru no diviem punktiem, no kura vēlaties konstruēt zelta "
-"griezuma punktu..."
+"Izvēlieties otru no punktiem, kuru zelta griezuma punktu vēlaties "
+"konstruēt..."
 
 #: misc/special_constructors.cc:1979
 #, kde-format
@@ -2818,47 +2823,47 @@ msgstr "Izvēlieties otro krustojamo objektu..."
 #: misc/special_constructors.cc:1985
 #, kde-format
 msgid "Tangent"
-msgstr "Tangenss"
+msgstr "Pieskare"
 
 #: misc/special_constructors.cc:1985
 #, kde-format
 msgid "The line tangent to a curve"
-msgstr "Līnijas tangenss līknei"
+msgstr "Līknes pieskare"
 
 #: misc/special_constructors.cc:2008
 #, kde-format
 msgid "Tangent to This Circle"
-msgstr "Tangenss šim riņķim"
+msgstr "Pieskare šim riņķim"
 
 #: misc/special_constructors.cc:2010
 #, kde-format
 msgid "Tangent to This Conic"
-msgstr "Tangenss šim konusa šķēlumam"
+msgstr "Pieskare šim konusa šķēlumam"
 
 #: misc/special_constructors.cc:2012
 #, kde-format
 msgid "Tangent to This Arc"
-msgstr "Tangenss šim lokam"
+msgstr "Pieskare šim lokam"
 
 #: misc/special_constructors.cc:2014
 #, kde-format
 msgid "Tangent to This Cubic Curve"
-msgstr "Tangenss šajai kubiskajai līknei"
+msgstr "Pieskare šai kubiskajai līknei"
 
 #: misc/special_constructors.cc:2016
 #, kde-format
 msgid "Tangent to This Curve"
-msgstr "Tangenss šajai līknei"
+msgstr "Pieskare šai līknei"
 
 #: misc/special_constructors.cc:2018
 #, kde-format
 msgid "Tangent at This Point"
-msgstr "Tangenss šajā punktā"
+msgstr "Pieskare šajā punktā"
 
 #: misc/special_constructors.cc:2038
 #, kde-format
 msgid "Center Of Curvature"
-msgstr "Izliekuma centrs"
+msgstr "Liekuma centrs"
 
 #: misc/special_constructors.cc:2038
 #, kde-format
@@ -2868,22 +2873,22 @@ msgstr "Līknes oskulācijas riņķa centra punkts"
 #: misc/special_constructors.cc:2058
 #, kde-format
 msgid "Center of Curvature of This Conic"
-msgstr "Šī konusa šķēluma izliekuma centrs"
+msgstr "Šī konusa šķēluma liekuma centrs"
 
 #: misc/special_constructors.cc:2060
 #, kde-format
 msgid "Center of Curvature of This Cubic Curve"
-msgstr "Šīs kubiskās līknes izliekuma centrs"
+msgstr "Šīs kubiskās līknes liekuma centrs"
 
 #: misc/special_constructors.cc:2062
 #, kde-format
 msgid "Center of Curvature of This Curve"
-msgstr "Šīs līknes izliekuma centrs"
+msgstr "Šīs līknes liekuma centrs"
 
 #: misc/special_constructors.cc:2064
 #, kde-format
 msgid "Center of Curvature at This Point"
-msgstr "Izliekuma centrs šajā punktā"
+msgstr "Liekuma centrs šajā punktā"
 
 #: misc/unit.cc:105
 #, kde-format
@@ -3039,7 +3044,7 @@ msgid ""
 "There are '%n' parts in the text that you have not selected a value for. "
 "Please remove them or select enough arguments."
 msgstr ""
-"Tekstā ir „%n“ daļas, kurām nav norādīta vērtība. Izņemiet tās vai "
+"Tekstā ir „%n“ daļas, kurām nav norādīta vērtība. Noņemiet tās vai "
 "izvēlieties pietiekami daudz argumentu."
 
 #: modes/label.cc:373
@@ -3304,7 +3309,7 @@ msgstr "I&estatīt krāsu"
 #: modes/popup/popup.cc:120
 #, kde-format
 msgid "Set &Pen Width"
-msgstr "Iestatīt zīmuļa &platumu"
+msgstr "Iestatīt līnijas &platumu"
 
 #: modes/popup/popup.cc:121
 #, kde-format
@@ -3339,9 +3344,9 @@ msgid ""
 "If you want to show variable parts, then put %1, %2, ... at the appropriate "
 "places (e.g. \"This segment is %1 units long.\")."
 msgstr ""
-"Šeit ievadiet jūsu etiķetes tekstu un nospiediet „Tālāk“.\n"
-"Ja vēlaties attēlot mainīgo daļas, tad liekat %1, %2, ... attiecīgajās "
-"vietās (piemēram, „Šī segmenta garums ir %1 vienības.“)."
+"Šeit ievadiet etiķetes tekstu un nospiediet „Tālāk“.\n"
+"Ja vēlaties attēlot mainīgās daļas, ievietojiet %1, %2, ... attiecīgajās "
+"vietās (piemēram, „Šī nogriežņa garums ir %1 vienības.“)."
 
 #: modes/textlabelwizard.cc:52
 #, kde-format
@@ -3368,7 +3373,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Construct Label"
-msgstr "Konstrukcijas etiķete"
+msgstr "Konstruēt etiķeti"
 
 #: modes/typesdialog.cpp:133
 #, kde-format
@@ -3414,7 +3419,7 @@ msgstr[2] "Vai tiešām vēlaties dzēst šos %1 tipus?"
 #: modes/typesdialog.cpp:427
 #, kde-format
 msgid "Are You Sure?"
-msgstr "Vai esat pārliecināts?"
+msgstr "Vai tiešām?"
 
 #: modes/typesdialog.cpp:453
 #, kde-format
@@ -3444,7 +3449,7 @@ msgstr "Visas datnes (*)"
 #: modes/typesdialog.cpp:481
 #, kde-format
 msgid "Import Types"
-msgstr "Importēt Tipus"
+msgstr "Importēt tipus"
 
 #: modes/typesdialog.cpp:514
 #, kde-format
@@ -3473,8 +3478,8 @@ msgid ""
 "This is a list of the current macro types... You can select, edit, delete, "
 "export and import them..."
 msgstr ""
-"Šis ir pieejamo makrokomadu tipu saraksts... Jūs varat tos atzīmēŧ, dzēst, "
-"eksportēt un importēt..."
+"Šis ir pašreizējo makrokomandu tipu saraksts... Jūs varat tos atlasīt, "
+"rediģēt, dzēst, eksportēt un importēt..."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, buttonEdit)
 #: modes/typeswidget.ui:99
@@ -3640,7 +3645,7 @@ msgstr "Izvēlēties šo Bezjē līkni"
 #: objects/bezier_imp.cc:203
 #, kde-format
 msgid "Select Bézier Curve %1"
-msgstr "Izvēlieties Bezjē līkni %1"
+msgstr "Izvēlēties Bezjē līkni %1"
 
 #: objects/bezier_imp.cc:204
 msgid "Remove a Bézier Curve"
@@ -3751,7 +3756,7 @@ msgstr "Izvēlēties šo racionālo Bezjē līkni"
 #: objects/bezier_imp.cc:492
 #, kde-format
 msgid "Select Rational Bézier Curve %1"
-msgstr "Izvēlieties racionālo Bezjē līkni %1"
+msgstr "Izvēlēties racionālo Bezjē līkni %1"
 
 #: objects/bezier_imp.cc:493
 msgid "Remove a Rational Bézier Curve"
@@ -3873,7 +3878,7 @@ msgstr ""
 
 #: objects/bezier_type.cc:328
 msgid "Construct a quadratic rational Bézier curve with this control point"
-msgstr "Konstruēt Bezjē kvadrātisko līkni ar šo kontrolpunktu"
+msgstr "Konstruēt racionālo Bezjē kvadrātisko līkni ar šo kontrolpunktu"
 
 #: objects/bezier_type.cc:329 objects/bezier_type.cc:434
 msgid ""
@@ -3897,7 +3902,7 @@ msgstr "virkne"
 
 #: objects/bogus_imp.cc:291
 msgid "double"
-msgstr "dubults"
+msgstr "reāls skaitlis"
 
 #: objects/bogus_imp.cc:307
 msgid "int"
@@ -3905,7 +3910,7 @@ msgstr "vesels skaitlis"
 
 #: objects/bogus_imp.cc:387
 msgid "Test Result"
-msgstr "Pārbaudīt rezultātu"
+msgstr "Pārbaudes rezultāts"
 
 #: objects/centerofcurvature_type.cc:22 objects/tangent_type.cc:22
 #, kde-format
@@ -3919,11 +3924,11 @@ msgstr "Izvēlieties punktu uz līknes..."
 #: objects/circle_imp.cc:133 objects/polygon_imp.cc:290
 #: objects/polygon_imp.cc:304
 msgid "Surface"
-msgstr "Virsma"
+msgstr "Laukums"
 
 #: objects/circle_imp.cc:134
 msgid "Circumference"
-msgstr "Perimetrs"
+msgstr "Apkārtmērs"
 
 #: objects/circle_imp.cc:135 objects/other_imp.cc:392
 msgid "Radius"
@@ -4301,16 +4306,16 @@ msgid ""
 "Select the first of the two conics of which you want to construct the "
 "radical line..."
 msgstr ""
-"Izvēlieties pirmo no diviem konusa šķēlumiem, no kuriem vēlaties konstruēt "
-"radikāllīniju..."
+"Izvēlieties pirmo no diviem konusa šķēlumiem, kuru radikāllīniju vēlaties "
+"konstruēt..."
 
 #: objects/conic_types.cc:493
 msgid ""
 "Select the other of the two conic of which you want to construct the radical "
 "line..."
 msgstr ""
-"Izvēlieties otro no diviem konusa šķēlumiem, no kuriem vēlaties konstruēt "
-"radikāllīniju..."
+"Izvēlieties otru no diviem konusa šķēlumiem, kuru radikāllīniju vēlaties "
+"konstruēt..."
 
 #: objects/conic_types.cc:604
 #, kde-format
@@ -4407,7 +4412,7 @@ msgstr "Paslēpt līkni"
 #: objects/curve_imp.cc:344
 #, kde-format
 msgid "Possibly transcendental curve"
-msgstr "Iespējami transcendenta līkne"
+msgstr "Iespējams, transcendenta līkne"
 
 #: objects/intersection_types.cc:152 objects/intersection_types.cc:153
 #: objects/intersection_types.cc:217
@@ -4420,7 +4425,7 @@ msgstr "Krustot ar šo kubisko līkni"
 
 #: objects/intersection_types.cc:526
 msgid "Intersect with this arc"
-msgstr "Krustot šo loku"
+msgstr "Krustot ar šo loku"
 
 #: objects/inversion_type.cc:19
 msgid "Invert with respect to this circle"
@@ -4456,11 +4461,11 @@ msgstr "Izvēlieties līniju, kuru invertēt..."
 
 #: objects/inversion_type.cc:381
 msgid "Compute the inversion of this segment"
-msgstr "Izskaitļot šī segmenta inversiju"
+msgstr "Izskaitļot šī nogriežņa inversiju"
 
 #: objects/inversion_type.cc:381
 msgid "Select the segment to invert..."
-msgstr "Izvēlieties segmentu, kuru invertēt..."
+msgstr "Izvēlieties nogriezni, kuru invertēt..."
 
 #: objects/inversion_type.cc:469
 msgid "Compute the inversion of this circle"
@@ -4480,7 +4485,7 @@ msgstr "Izvēlieties loku, kuru invertēt..."
 
 #: objects/line_imp.cc:86
 msgid "Slope"
-msgstr "Slīpne"
+msgstr "Slīpums"
 
 #: objects/line_imp.cc:87
 msgid "Equation"
@@ -4541,44 +4546,44 @@ msgstr "Paslēpt līniju"
 
 #: objects/line_imp.cc:576
 msgid "segment"
-msgstr "segments"
+msgstr "nogrieznis"
 
 #: objects/line_imp.cc:577
 msgid "Select this segment"
-msgstr "Izvēlēties šo segmentu"
+msgstr "Izvēlēties šo nogriezni"
 
 #: objects/line_imp.cc:578
 #, kde-format
 msgid "Select segment %1"
-msgstr "Izvēlēties segmentu %1"
+msgstr "Izvēlēties nogriezni %1"
 
 #: objects/line_imp.cc:579
 msgid "Remove a Segment"
-msgstr "Noņemt segmentu"
+msgstr "Noņemt nogriezni"
 
 #: objects/line_imp.cc:580
 msgid "Add a Segment"
-msgstr "Pievienot segmentu"
+msgstr "Pievienot nogriezni"
 
 #: objects/line_imp.cc:581
 msgid "Move a Segment"
-msgstr "Pārvietot segmentu"
+msgstr "Pārvietot nogriezni"
 
 #: objects/line_imp.cc:582
 msgid "Attach to this segment"
-msgstr "Piesaistīt šim segmentam"
+msgstr "Piesaistīt šim nogrieznim"
 
 #: objects/line_imp.cc:583
 msgid "Show a Segment"
-msgstr "Rādīt segmentu"
+msgstr "Rādīt nogriezni"
 
 #: objects/line_imp.cc:584
 msgid "Hide a Segment"
-msgstr "Paslēpt segmentu"
+msgstr "Paslēpt nogriezni"
 
 #: objects/line_imp.cc:592
 msgid "half-line"
-msgstr "Puslīnija"
+msgstr "puslīnija"
 
 #: objects/line_imp.cc:593
 msgid "Select this half-line"
@@ -4615,19 +4620,19 @@ msgstr "Paslēpt puslīniju"
 
 #: objects/line_type.cc:22
 msgid "Construct a segment starting at this point"
-msgstr "Konstruēt segmentu, kas sākas šajā punktā"
+msgstr "Konstruēt nogriezni, kas sākas šajā punktā"
 
 #: objects/line_type.cc:22
 msgid "Select the start point of the new segment..."
-msgstr "Izvēlieties jaunā segmenta sākumpunktu..."
+msgstr "Izvēlieties jaunā nogriežņa sākumpunktu..."
 
 #: objects/line_type.cc:23
 msgid "Construct a segment ending at this point"
-msgstr "Konstruēt segmentu, kas beidzas šajā punktā"
+msgstr "Konstruēt nogriezni, kas beidzas šajā punktā"
 
 #: objects/line_type.cc:23
 msgid "Select the end point of the new segment..."
-msgstr "Izvēlieties jaunā segmenta beigu punktu..."
+msgstr "Izvēlieties jaunā nogriežņa beigu punktu..."
 
 #: objects/line_type.cc:47
 msgid "Construct a line through this point"
@@ -4659,11 +4664,11 @@ msgstr "Izvēlieties punktu, caur kuru ies puslīnija..."
 
 #: objects/line_type.cc:104
 msgid "Construct the axis of this segment"
-msgstr "Konstruēt šī segmenta asis"
+msgstr "Konstruēt šī nogriežņa asi"
 
 #: objects/line_type.cc:104
 msgid "Select the segment of which you want to draw the axis..."
-msgstr "Izvēlieties segmentu, kuram vēlaties zīmēt asis..."
+msgstr "Izvēlieties nogriezni, kuram vēlaties zīmēt asi..."
 
 #: objects/line_type.cc:155
 msgid "Construct a line parallel to this line"
@@ -4701,7 +4706,7 @@ msgstr "Iestatīt ga&rumu..."
 #: objects/line_type.cc:241
 #, kde-format
 msgid "Set Segment Length"
-msgstr "Iestatīt segmenta garumu"
+msgstr "Iestatīt nogriežņa garumu"
 
 #: objects/line_type.cc:241
 #, kde-format
@@ -4711,7 +4716,7 @@ msgstr "Izvēlieties jauno garumu: "
 #: objects/line_type.cc:249
 #, kde-format
 msgid "Resize Segment"
-msgstr "Mainīt segmenta izmēru"
+msgstr "Mainīt nogriežņa garumu"
 
 #: objects/line_type.cc:255
 msgid "Construct a line by this vector"
@@ -4731,40 +4736,40 @@ msgstr "Izvēlieties jaunās puslīnijas virzienā esošu vektoru..."
 
 #: objects/locus_imp.cc:186
 msgid "locus"
-msgstr "koordinātu punkts"
+msgstr "ģeometriskā vieta"
 
 #: objects/locus_imp.cc:187
 msgid "Select this locus"
-msgstr "Izvēlēties šo koordinātu punktu"
+msgstr "Izvēlēties šo ģeometrisko vietu"
 
 #: objects/locus_imp.cc:188
 #, kde-format
 msgid "Select locus %1"
-msgstr "Izvēlēties koordinātu punktu %1"
+msgstr "Izvēlēties ģeometrisko vietu %1"
 
 #: objects/locus_imp.cc:189
 msgid "Remove a Locus"
-msgstr "Noņemt koordinātu punktu"
+msgstr "Noņemt ģeometrisko vietu"
 
 #: objects/locus_imp.cc:190
 msgid "Add a Locus"
-msgstr "Pievienot koordinātu punktu"
+msgstr "Pievienot ģeometrisko vietu"
 
 #: objects/locus_imp.cc:191
 msgid "Move a Locus"
-msgstr "Pārvietot koordinātu punktu"
+msgstr "Pārvietot ģeometrisko vietu"
 
 #: objects/locus_imp.cc:192
 msgid "Attach to this locus"
-msgstr "Piesaistīt šim koordinātu punktam"
+msgstr "Piesaistīt šai ģeometriskajai vietai"
 
 #: objects/locus_imp.cc:193
 msgid "Show a Locus"
-msgstr "Rādīt koordinātu punktu"
+msgstr "Rādīt ģeometrisko vietu"
 
 #: objects/locus_imp.cc:194
 msgid "Hide a Locus"
-msgstr "Paslēpt koordinātu punktu"
+msgstr "Paslēpt ģeometrisko vietu"
 
 #: objects/object_imp.cc:41
 msgid "Object Type"
@@ -4837,7 +4842,7 @@ msgstr "Leņķis"
 
 #: objects/other_imp.cc:396
 msgid "Sector Surface"
-msgstr "Sektora virsma"
+msgstr "Sektora laukums"
 
 #: objects/other_imp.cc:397
 msgid "Arc Length"
@@ -4976,12 +4981,12 @@ msgstr "punkts"
 
 #: objects/point_imp.cc:154
 msgid "Select this point"
-msgstr "Atlasīt šo punktu"
+msgstr "Izvēlēties šo punktu"
 
 #: objects/point_imp.cc:155
 #, kde-format
 msgid "Select point %1"
-msgstr "Atlasīt punktu %1"
+msgstr "Izvēlēties punktu %1"
 
 #: objects/point_imp.cc:156
 msgid "Remove a Point"
@@ -5016,14 +5021,14 @@ msgid ""
 "Select the first of the two points of which you want to construct the "
 "midpoint..."
 msgstr ""
-"Atlasiet pirmo no diviem punktiem, no kura vēlaties konstruēt viduspunktu..."
+"Izvēlieties pirmo no diviem punktiem, kuru viduspunktu vēlaties konstruēt..."
 
 #: objects/point_type.cc:247
 msgid ""
 "Select the other of the two points of which you want to construct the "
 "midpoint..."
 msgstr ""
-"Atlasiet otro no diviem punktiem, no kura vēlaties konstruēt viduspunktu..."
+"Izvēlieties otru no diviem punktiem, kuru viduspunktu vēlaties konstruēt..."
 
 #: objects/point_type.cc:274 objects/point_type.cc:278
 msgid "Construct the golden ratio point of this point and another point"
@@ -5034,16 +5039,16 @@ msgid ""
 "Select the first of the two points of which you want to construct the golden "
 "ratio point..."
 msgstr ""
-"Atlasiet pirmo no diviem punktiem, no kura vēlaties konstruēt zelta griezuma "
-"punktu..."
+"Izvēlieties pirmo no diviem punktiem, kuru zelta griezuma punktu vēlaties "
+"konstruēt..."
 
 #: objects/point_type.cc:279
 msgid ""
 "Select the other of the two points of which you want to construct the golden "
 "ratio point..."
 msgstr ""
-"Atlasiet otro no diviem punktiem, no kura vēlaties konstruēt zelta griezuma "
-"punktu..."
+"Izvēlieties otru no diviem punktiem, kuru zelta griezuma punktu vēlaties "
+"konstruēt..."
 
 #: objects/point_type.cc:386
 #, kde-format
@@ -5068,7 +5073,7 @@ msgstr "Iestatīt koordināti"
 #: objects/point_type.cc:413
 #, kde-format
 msgid "Enter the new coordinate."
-msgstr "Ievadīt jauno koordināti."
+msgstr "Ievadiet jauno koordināti."
 
 #: objects/point_type.cc:452
 #, kde-format
@@ -5083,11 +5088,11 @@ msgstr "Izvēlieties jauno parametru: "
 #: objects/point_type.cc:458
 #, kde-format
 msgid "Change Parameter of Constrained Point"
-msgstr "Mainīt piespiedu punkta parametru"
+msgstr "Mainīt piesaistīta punkta parametru"
 
 #: objects/point_type.cc:743
 msgid "Select the circle on which to transport a measure..."
-msgstr "Izvēlieties riņķi, uz kura transportēt mēru..."
+msgstr "Izvēlieties riņķi, uz kuru pārnest mēru..."
 
 #: objects/point_type.cc:744
 msgid "Select a point on the circle..."
@@ -5095,7 +5100,7 @@ msgstr "Izvēlieties punktu uz riņķa..."
 
 #: objects/point_type.cc:745
 msgid "Select the segment to transport on the circle..."
-msgstr "Izvēlieties uz riņķa traansportējamo segmentu..."
+msgstr "Izvēlieties nogriezni, ko pārnest uz riņķi..."
 
 #: objects/point_type.cc:794
 msgid "Select a number/length as x coordinate of the point..."
@@ -5107,11 +5112,11 @@ msgstr "Izvēlieties skaitli/garumu kā punkta y koordināti..."
 
 #: objects/point_type.cc:820
 msgid "Select a point to project onto a line..."
-msgstr "Izvēlieties punktu, ko projicēt kā līniju..."
+msgstr "Izvēlieties punktu, ko projicēt uz līniju..."
 
 #: objects/point_type.cc:821
 msgid "Line where the projected point will lie..."
-msgstr "Līniju, kurā punkts ir projicēts, atradīsies..."
+msgstr "Līnija, uz kuras atradīsies projicētais punkts..."
 
 #: objects/polygon_imp.cc:288 objects/polygon_imp.cc:302
 #: objects/polygon_imp.cc:316
@@ -5124,11 +5129,11 @@ msgstr "Perimetrs"
 
 #: objects/polygon_imp.cc:291
 msgid "Boundary Polygonal"
-msgstr "Robežas daudzstūris"
+msgstr "Robežas lauztā līnija"
 
 #: objects/polygon_imp.cc:292
 msgid "Open Boundary Polygonal"
-msgstr "Atvērt robežas daudzstūri"
+msgstr "Atvērta robežas lauztā līnija"
 
 #: objects/polygon_imp.cc:293 objects/polygon_imp.cc:307
 msgid "Center of Mass of the Vertices"
@@ -5144,7 +5149,7 @@ msgstr "Daudzstūra iekšpusē"
 
 #: objects/polygon_imp.cc:306
 msgid "Open Polygonal Curve"
-msgstr "Atvērta daudzstūru līkne"
+msgstr "Atvērta lauzta līnija"
 
 #: objects/polygon_imp.cc:319
 msgid "Associated Polygon"
@@ -5152,7 +5157,7 @@ msgstr "Asociētais daudzstūris"
 
 #: objects/polygon_imp.cc:320
 msgid "Closed Polygonal Curve"
-msgstr "Slēgta daudzstūru līkne"
+msgstr "Slēgta lauzta līnija"
 
 #: objects/polygon_imp.cc:612 objects/polygon_imp.cc:628
 msgid "polygon"
@@ -5193,77 +5198,77 @@ msgstr "Paslēpt daudzstūri"
 
 #: objects/polygon_imp.cc:645
 msgid "closed polygonal curve"
-msgstr "slēgta daudzstūru līkne"
+msgstr "slēgta lauzta līnija"
 
 #: objects/polygon_imp.cc:646
 msgid "Select this closed polygonal curve"
-msgstr "Izvēlēties šo slēgto daudzstūru līkni"
+msgstr "Izvēlēties šo slēgto lauzto līniju"
 
 #: objects/polygon_imp.cc:647
 #, kde-format
 msgid "Select closed polygonal curve %1"
-msgstr "Izvēlēties slēgto daudzstūru līkni %1"
+msgstr "Izvēlēties slēgto lauzto līniju %1"
 
 #: objects/polygon_imp.cc:648
 msgid "Remove a closed polygonal curve"
-msgstr "Noņemt slēgto daudzstūru līkni"
+msgstr "Noņemt slēgto lauzto līniju"
 
 #: objects/polygon_imp.cc:649
 msgid "Add a closed polygonal curve"
-msgstr "Pievienot slēgto daudzstūru līkni"
+msgstr "Pievienot slēgto lauzto līniju"
 
 #: objects/polygon_imp.cc:650
 msgid "Move a closed polygonal curve"
-msgstr "Pārvietot slēgto daudzstūru līkni"
+msgstr "Pārvietot slēgto lauzto līniju"
 
 #: objects/polygon_imp.cc:651
 msgid "Attach to this closed polygonal curve"
-msgstr "Piesaistīt šajai slēgtajai daudzstūru līknei"
+msgstr "Piesaistīt šai slēgtajai lauztajai līnijai"
 
 #: objects/polygon_imp.cc:652
 msgid "Show a closed polygonal curve"
-msgstr "Rādīt slēgto daudzstūru līkni"
+msgstr "Rādīt slēgto lauzto līniju"
 
 #: objects/polygon_imp.cc:653
 msgid "Hide a closed polygonal curve"
-msgstr "Paslēpt slēgto daudzstūru līkni"
+msgstr "Paslēpt slēgto lauzto līniju"
 
 #: objects/polygon_imp.cc:662
 msgid "polygonal curve"
-msgstr "daudzstūru līkne"
+msgstr "lauzta līnija"
 
 #: objects/polygon_imp.cc:663
 msgid "Select this polygonal curve"
-msgstr "Izvēlēties šo daudzstūru līkni"
+msgstr "Izvēlēties šo lauzto līniju"
 
 #: objects/polygon_imp.cc:664
 #, kde-format
 msgid "Select polygonal curve %1"
-msgstr "Izvēlēties daudzstūru līkni %1"
+msgstr "Izvēlēties lauzto līniju %1"
 
 #: objects/polygon_imp.cc:665
 msgid "Remove a polygonal curve"
-msgstr "Noņemt daudzstūru līkni"
+msgstr "Noņemt lauzto līniju"
 
 #: objects/polygon_imp.cc:666
 msgid "Add a polygonal curve"
-msgstr "Pievienot daudzstūru līkni"
+msgstr "Pievienot lauzto līniju"
 
 #: objects/polygon_imp.cc:667
 msgid "Move a polygonal curve"
-msgstr "Pārvietot daudzstūru līkni"
+msgstr "Pārvietot lauzto līniju"
 
 #: objects/polygon_imp.cc:668
 msgid "Attach to this polygonal curve"
-msgstr "Piesaistīt šajai daudzstūru līknei"
+msgstr "Piesaistīt šai lauztajai līnijai"
 
 #: objects/polygon_imp.cc:669
 msgid "Show a polygonal curve"
-msgstr "Rādīt daudzstūru līkni"
+msgstr "Rādīt lauzto līniju"
 
 #: objects/polygon_imp.cc:670
 msgid "Hide a polygonal curve"
-msgstr "Paslēpt daudzstūru līkni"
+msgstr "Paslēpt lauzto līniju"
 
 #: objects/polygon_imp.cc:679
 msgid "triangle"
@@ -5365,21 +5370,21 @@ msgstr "Izvēlieties līniju, kuru vēlaties krustot ar daudzstūri..."
 
 #: objects/polygon_type.cc:590 objects/polygon_type.cc:623
 msgid "Intersect this polygonal curve with a line"
-msgstr "Krustot šo daudzstūru līkni ar līniju"
+msgstr "Krustot šo lauzto līniju ar līniju"
 
 #: objects/polygon_type.cc:591 objects/polygon_type.cc:624
 msgid ""
 "Select the polygonal curve of which you want the intersection with a line..."
-msgstr "Izvēlieties daudzstūru līkni, kuru vēlaties krustot ar līniju..."
+msgstr "Izvēlieties lauzto līniju, kuru vēlaties krustot ar līniju..."
 
 #: objects/polygon_type.cc:594 objects/polygon_type.cc:627
 msgid "Intersect this line with a polygonal curve"
-msgstr "Krustot šo līniju ar daudzstūru līkni"
+msgstr "Krustot šo līniju ar lauzto līniju"
 
 #: objects/polygon_type.cc:595 objects/polygon_type.cc:628
 msgid ""
 "Select the line of which you want the intersection with a polygonal curve..."
-msgstr "Izvēlieties līniju, kuru vēlaties krustot ar daudzstūru līkni..."
+msgstr "Izvēlieties līniju, kuru vēlaties krustot ar lauzto līniju..."
 
 #: objects/polygon_type.cc:788
 msgid "Intersect this polygon with another polygon"
@@ -5416,11 +5421,11 @@ msgstr "Izvēlieties daudzstūri, kuram vēlaties konstruēt malas..."
 
 #: objects/polygon_type.cc:1022
 msgid "Construct the convex hull of this polygon"
-msgstr "Konstruēt šī daudzstūra konveksa čaulu"
+msgstr "Konstruēt šī daudzstūra konvekso čaulu"
 
 #: objects/polygon_type.cc:1023
 msgid "Select the polygon of which you want to construct the convex hull..."
-msgstr "Izvēlieties daudzstūri, kuram vēlaties konveksa čaulu..."
+msgstr "Izvēlieties daudzstūri, kuram vēlaties konstruēt konvekso čaulu..."
 
 #: objects/special_calcers.cc:8
 #, kde-format
@@ -5429,7 +5434,7 @@ msgstr "Projicēt šo punktu uz riņķa"
 
 #: objects/tangent_type.cc:23
 msgid "Select the point for the tangent to go through..."
-msgstr "Izvēlieties punktu, caur kuru ies tangenss..."
+msgstr "Izvēlieties punktu, caur kuru ies pieskare..."
 
 #: objects/tests_type.cc:18
 msgid "Is this line parallel?"
@@ -5527,7 +5532,7 @@ msgstr "Izvēlieties punktu, kuru vēlaties pārbaudīt..."
 
 #: objects/tests_type.cc:138
 msgid "Check whether the point is on this curve"
-msgstr "Pārbaudīt, vai punkts ir uz šis līknes"
+msgstr "Pārbaudīt, vai punkts ir uz šīs līknes"
 
 #: objects/tests_type.cc:138
 msgid "Select the curve that the point might be on..."
@@ -5652,7 +5657,7 @@ msgstr "Pārbaudīt, vai šis objekts eksistē"
 
 #: objects/tests_type.cc:352
 msgid "Select the object for the existence check..."
-msgstr "Izvēlieties objektu, kura eksistenci vēlaties pārbaudīt...."
+msgstr "Izvēlieties objektu, kura eksistenci vēlaties pārbaudīt..."
 
 #: objects/tests_type.cc:375
 #, kde-format
@@ -5674,12 +5679,12 @@ msgstr "etiķete"
 
 #: objects/text_imp.cc:138
 msgid "Select this label"
-msgstr "Atlasiet šo etiķeti"
+msgstr "Izvēlēties šo etiķeti"
 
 #: objects/text_imp.cc:139
 #, kde-format
 msgid "Select label %1"
-msgstr "Atlasiet etiķeti %1"
+msgstr "Izvēlēties etiķeti %1"
 
 #: objects/text_imp.cc:140
 msgid "Remove a Label"
@@ -5923,8 +5928,7 @@ msgstr "Mērogot pēc šī garuma"
 msgid ""
 "Select a length or a segment whose length is the factor of the scaling..."
 msgstr ""
-"Izvēlieties garumu vai arī segmentu, kura garums ir mērogošanas "
-"koeficients..."
+"Izvēlieties garumu vai nogriezni, kura garums ir mērogošanas koeficients..."
 
 #: objects/transform_types.cc:201 objects/transform_types.cc:290
 msgid "Scale this length..."
@@ -5977,7 +5981,7 @@ msgid ""
 "Select the half line of the projective rotation that you want to apply to "
 "the object"
 msgstr ""
-"Izvēlieties projektīvās rotācijas puslīniju, ko vēlaties pielietot objektam"
+"Izvēlieties projektīvās rotācijas puslīniju, ko vēlaties lietot objektam"
 
 #: objects/transform_types.cc:341
 msgid "Projectively rotate by this angle"
@@ -5987,8 +5991,7 @@ msgstr "Projektīvi rotēt par šādu leņķi"
 msgid ""
 "Select the angle of the projective rotation that you want to apply to the "
 "object"
-msgstr ""
-"Izvēlieties projektīvās rotācijas leņķi, ko vēlaties pielietot objektam"
+msgstr "Izvēlieties projektīvās rotācijas leņķi, ko vēlaties lietot objektam"
 
 #: objects/transform_types.cc:376
 msgid "Harmonic Homology of this object"
@@ -6018,7 +6021,7 @@ msgstr "Izvēlieties harmoniskās homoloģijas asi..."
 
 #: objects/transform_types.cc:408 objects/transform_types.cc:449
 msgid "Generic affinity of this object"
-msgstr "Objekta vispārējā tieksme"
+msgstr "Objekta vispārējā afinitāte"
 
 #: objects/transform_types.cc:409
 msgid "Map this triangle"
@@ -6026,11 +6029,11 @@ msgstr "Attēlot šo trīsstūri"
 
 #: objects/transform_types.cc:409
 msgid "Select the triangle that has to be transformed onto a given triangle..."
-msgstr "Izvēlieties trīsstūri, kas jātransformē uz dotā trīsstūra..."
+msgstr "Izvēlieties trīsstūri, kas jātransformē uz doto trīsstūri..."
 
 #: objects/transform_types.cc:411
 msgid "onto this other triangle"
-msgstr "uz šī cita trīsstūra"
+msgstr "uz šo citu trīsstūri"
 
 #: objects/transform_types.cc:412
 msgid ""
@@ -6045,7 +6048,7 @@ msgstr "Pirmais no 3 sākuma punktiem"
 #: objects/transform_types.cc:450
 msgid ""
 "Select the first of the three starting points of the generic affinity..."
-msgstr "Izvēlieties pirmo no trim vispārējās tieksmes sākuma punktiem..."
+msgstr "Izvēlieties pirmo no trim vispārējās afinitātes sākuma punktiem..."
 
 #: objects/transform_types.cc:452
 msgid "Second of 3 starting points"
@@ -6054,7 +6057,7 @@ msgstr "Otrais no 3 sākuma punktiem"
 #: objects/transform_types.cc:453
 msgid ""
 "Select the second of the three starting points of the generic affinity..."
-msgstr "Izvēlieties otro no trim vispārējās tieksmes sākuma punktiem..."
+msgstr "Izvēlieties otro no trim vispārējās afinitātes sākuma punktiem..."
 
 #: objects/transform_types.cc:455
 msgid "Third of 3 starting points"
@@ -6063,7 +6066,7 @@ msgstr "Trešais no 3 sākuma punktiem"
 #: objects/transform_types.cc:455
 msgid ""
 "Select the third of the three starting points of the generic affinity..."
-msgstr "Izvēlieties trešo no trim vispārējās tieksmes sākuma punktiem..."
+msgstr "Izvēlieties trešo no trim vispārējās afinitātes sākuma punktiem..."
 
 #: objects/transform_types.cc:457 objects/transform_types.cc:570
 msgid "Transformed position of first point"
@@ -6071,7 +6074,7 @@ msgstr "Pirmā punkta transformētā pozīcija"
 
 #: objects/transform_types.cc:458
 msgid "Select the first of the three end points of the generic affinity..."
-msgstr "Izvēlieties pirmo no trim vispārējās tieksmes beigu punktiem..."
+msgstr "Izvēlieties pirmo no trim vispārējās afinitātes beigu punktiem..."
 
 #: objects/transform_types.cc:461 objects/transform_types.cc:574
 msgid "Transformed position of second point"
@@ -6079,7 +6082,7 @@ msgstr "Otrā punkta transformētā pozīcija"
 
 #: objects/transform_types.cc:462
 msgid "Select the second of the three end points of the generic affinity..."
-msgstr "Izvēlieties otro no trim vispārējās tieksmes beigu punktiem..."
+msgstr "Izvēlieties otro no trim vispārējās afinitātes beigu punktiem..."
 
 #: objects/transform_types.cc:465 objects/transform_types.cc:578
 msgid "Transformed position of third point"
@@ -6087,7 +6090,7 @@ msgstr "Trešā punkta transformētā pozīcija"
 
 #: objects/transform_types.cc:466
 msgid "Select the third of the three end points of the generic affinity..."
-msgstr "Izvēlieties trešo no trim vispārējās tieksmes beigu punktiem..."
+msgstr "Izvēlieties trešo no trim vispārējās afinitātes beigu punktiem..."
 
 #: objects/transform_types.cc:508 objects/transform_types.cc:552
 msgid "Generic projective transformation of this object"
@@ -6101,11 +6104,11 @@ msgstr "Attēlot šo četrstūri"
 msgid ""
 "Select the quadrilateral that has to be transformed onto a given "
 "quadrilateral..."
-msgstr "Izvēlieties četrstūri, kas jātransformē uz dotā četrstūra..."
+msgstr "Izvēlieties četrstūri, kas jātransformē uz doto četrstūri..."
 
 #: objects/transform_types.cc:514
 msgid "onto this other quadrilateral"
-msgstr "uz šī cita četrstūra"
+msgstr "uz šo citu četrstūri"
 
 #: objects/transform_types.cc:515
 msgid ""
@@ -6185,7 +6188,7 @@ msgstr "Izveidot šī objekta ēnu"
 
 #: objects/transform_types.cc:624
 msgid "Select the object of which you want to construct the shadow..."
-msgstr "Izvēlieties objektu, no kura vēlaties konstruēt ēnu..."
+msgstr "Izvēlieties objektu, kura ēnu vēlaties konstruēt..."
 
 #: objects/transform_types.cc:626
 msgid "Cast a shadow from this light source"
@@ -6209,40 +6212,39 @@ msgstr "Transformēt šo objektu"
 
 #: objects/transform_types.cc:810
 msgid "Transform using this transformation"
-msgstr "Transformēt izmantojot šo transformāciju"
+msgstr "Transformēt, izmantojot šo transformāciju"
 
 #: objects/transform_types.cc:883
 msgid "Apply a similitude to this object"
-msgstr "Pielietot līdzināšanu šim objektam"
+msgstr "Lietot šim objektam līdzības transformāciju"
 
 #: objects/transform_types.cc:884
 msgid "Apply a similitude with this center"
-msgstr "Pielietot līdzināšanu ar šo centru"
+msgstr "Lietot līdzības transformāciju ar šo centru"
 
 #: objects/transform_types.cc:884
 msgid "Select the center for the similitude..."
-msgstr "Izvēlieties centru līdzināšanai..."
+msgstr "Izvēlieties līdzības transformācijas centru..."
 
 #: objects/transform_types.cc:886
 msgid "Apply a similitude mapping this point onto another point"
-msgstr "Pielietot līdzināšanu, attēlojot šo punktu uz citu punktu"
+msgstr "Lietot līdzības transformāciju, kas attēlo šo punktu uz citu punktu"
 
 #: objects/transform_types.cc:887
 msgid "Select the point which the similitude should map onto another point..."
 msgstr ""
-"Izvēlieties punktu, kuru līdzināšanas operācijai vajadzētu attēlot uz otra "
-"punkta..."
+"Izvēlieties punktu, kuru līdzības transformācijai jāattēlo uz citu punktu..."
 
 #: objects/transform_types.cc:890
 msgid "Apply a similitude mapping a point onto this point"
-msgstr "Pielietot līdzināšanu, attēlojot punktu uz šī punkta"
+msgstr "Lietot līdzības transformāciju, kas attēlo kādu punktu uz šo punktu"
 
 #: objects/transform_types.cc:891
 msgid ""
 "Select the point onto which the similitude should map the first point..."
 msgstr ""
-"Izvēlieties punktu, uz kura līdzināšanas operācijai vajadzētu attēlot otru "
-"punktu..."
+"Izvēlieties punktu, uz kuru līdzības transformācijai jāattēlo pirmais "
+"punkts..."
 
 #: objects/vector_type.cc:12
 msgid "Construct a vector from this point"
@@ -6268,7 +6270,7 @@ msgstr "Konstruēt šī un vēl viena vektora summu."
 msgid ""
 "Select the first of the two vectors of which you want to construct the sum..."
 msgstr ""
-"Izvēlieties pirmo no diviem vektoriem, no kura vēlaties konstruēt summu..."
+"Izvēlieties pirmo no diviem vektoriem, kuru summu vēlaties konstruēt..."
 
 #: objects/vector_type.cc:48
 msgid "Construct the vector sum of this vector and the other one."
@@ -6277,8 +6279,7 @@ msgstr "Konstruēt šī un otra vektora summu."
 #: objects/vector_type.cc:49
 msgid ""
 "Select the other of the two vectors of which you want to construct the sum..."
-msgstr ""
-"Izvēlieties otro no diviem vektoriem, no kura vēlaties konstruēt summu..."
+msgstr "Izvēlieties otru no diviem vektoriem, kuru summu vēlaties konstruēt..."
 
 #: objects/vector_type.cc:51
 msgid "Construct the vector sum starting at this point."
@@ -6300,7 +6301,7 @@ msgid ""
 "Select the argument objects (if any)\n"
 "in the Kig window and press \"Next\"."
 msgstr ""
-"Atlasiet argumentu objektus\n"
+"Atlasiet argumentu objektus (ja tādi ir)\n"
 "„Kig“ logā un nospiediet „Tālāk“."
 
 #: scripting/newscriptwizard.cc:62
@@ -6334,7 +6335,7 @@ msgid ""
 "Please fix the script and click the Finish button again."
 msgstr ""
 "„Python“ interpretators jūsu skripta izpildes laikā atrada kļūdu. Izlabojiet "
-"skriptu un noklikšķiniet pogu „Pabeigt“."
+"skriptu un vēlreiz noklikšķiniet uz pogas „Pabeigt“."
 
 #: scripting/script_mode.cc:184 scripting/script_mode.cc:318
 #, kde-format
@@ -6342,7 +6343,7 @@ msgid ""
 "The Python Interpreter generated the following error output:\n"
 "%1"
 msgstr ""
-"„Python“ Interpretators ģenerēja šādu kļūdas izvadi:\n"
+"„Python“ interpretators ģenerēja šādu kļūdas izvadi:\n"
 "%1"
 
 #: scripting/script_mode.cc:187
@@ -6353,8 +6354,8 @@ msgid ""
 "script, and click the Finish button again."
 msgstr ""
 "Šķiet, ka jūsu skriptā ir kļūda. „Python“ interpretators neziņoja par "
-"kļūdām, tomēr skripts neģenerē derīgu objektu. Izlabojiet skriptu un "
-"noklikšķiniet uz pogas „Pabeig“."
+"kļūdām, tomēr skripts neģenerē derīgu objektu. Izlabojiet skriptu un vēlreiz "
+"noklikšķiniet uz pogas „Pabeigt“."
 
 #: scripting/script_mode.cc:286
 #, kde-format
@@ -6503,11 +6504,6 @@ msgstr ""
 #~ "uznirstošās izvēlnes, lai sāktu konstruēt riņķi pēc trim punktiem.</p>\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>Kig can extends its object set using external macros. You can find "
-#~| "some\n"
-#~| "interesting macros on the Kig website:\n"
-#~| "<a href=\"http://edu.kde.org/kig\">http://edu.kde.org/kig</a>.</p>\n"
 #~ msgid ""
 #~ "<p>Kig can extends its object set using external macros. You can find "
 #~ "some\n"
@@ -6555,22 +6551,18 @@ msgstr ""
 #~ msgstr "Konstruēt šī un cita punkta viduspunktu"
 
 #, fuzzy
-#~| msgid "Construct the midpoint of this point and another point"
 #~ msgid "Construct the axis of the segment with this and another point"
 #~ msgstr "Konstruēt šī un cita punkta viduspunktu"
 
 #, fuzzy
-#~| msgid "Select the first of the two other points..."
 #~ msgid "Select the first of the two points..."
 #~ msgstr "Izvēlieties pirmo no diviem punktiem..."
 
 #, fuzzy
-#~| msgid "Construct a segment starting at this point"
 #~ msgid "Construct the axis of the segment with the previous and this point"
 #~ msgstr "Konstruēt segmentu, kas sākas šajā punktā"
 
 #, fuzzy
-#~| msgid "Select the first of the two other points..."
 #~ msgid "Select the second of the two points..."
 #~ msgstr "Izvēlieties pirmo no diviem punktiem..."
 
