@@ -2,7 +2,7 @@
 <KigMacroFile Number="1" Version="0.7.1" >
  <Macro>
   <Name>Cubic-Tangent Other Intersection</Name>
-  <Description>Construct the other intersection of a tanget to a cubic</Description>
+  <Description>Construct the other intersection of a tangent to a cubic</Description>
   <ActionName>objects_new_cubictangentotherintersection</ActionName>
   <IconFileName>intersection</IconFileName>
   <Construction>

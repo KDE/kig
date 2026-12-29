@@ -199,7 +199,7 @@ CubicInvariantsSJ CubicCartesianData::invariantsSJ() const
         printf ("S = %lg with square %16.13lg; coeff0 gives a square value of %16.13lg\n", S, S*S, Ssq);
     }
 
-    return CubicInvariantsSJ (S, J);;
+    return CubicInvariantsSJ (S, J);
 }
 
 bool CubicCartesianData::isReducible() const

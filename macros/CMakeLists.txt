@@ -6,6 +6,8 @@ install(FILES
    osculating_circle.kigt
    square.kigt
    vector_difference.kigt
+   inflection_points_of_cubic.kigt
+   cubic_tangent_other_intersection.kigt
    DESTINATION ${KDE_INSTALL_DATADIR}/kig/builtin-macros)
 
 
