@@ -188,15 +188,17 @@ CubicInvariantsSJ CubicCartesianData::invariantsSJ() const
     }
 
     if (fabs(coeff3)/fabs(coeff4) > 1e-6) {
-        printf ("WARNING: coefficient of degree 3 should be zero\n");
-        printf ("coeff3: %lg vs coeff4: %lg\n", coeff3, coeff4);
+        qWarning() << "WARNING: coefficient of degree 3 should be zero";
+        qWarning() << "coeff3:" << coeff3 << "vs coeff4:" << coeff4;
     }
     double S = -coeff2/(24*coeff4);
     double J = -coeff1/(8*coeff4);
     double Ssq = -coeff0/(48*coeff4);
     if (fabs(Ssq - S*S)/fabs(Ssq) > 1e-5) {
-        printf ("WARNING: coefficients 0 and 2 do not represent the same invariant S\n");
-        printf ("S = %lg with square %16.13lg; coeff0 gives a square value of %16.13lg\n", S, S*S, Ssq);
+        qWarning() << "WARNING: coefficients 0 and 2 do not represent the same invariant S";
+        qWarning() << "S =" << S << "with square" << S*S << ";  coeff0 gives a square value of" << Ssq;
+        //printf ("WARNING: coefficients 0 and 2 do not represent the same invariant S\n");
+        //printf ("S = %lg with square %16.13lg; coeff0 gives a square value of %16.13lg\n", S, S*S, Ssq);
     }
 
     return CubicInvariantsSJ (S, J);
