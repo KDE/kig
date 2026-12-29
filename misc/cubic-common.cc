@@ -54,7 +54,7 @@ CubicInvariantsSJ CubicInvariantsSJ::invalidData ()
 
 bool CubicInvariantsSJ::valid() const
 {
-    return (std::isnan(getS()) || std::isnan(getJ()));
+    return (!(std::isnan(getS()) || std::isnan(getJ())));
 }
 
 /*
@@ -992,10 +992,16 @@ LineData CubicCartesianData::calcLineComponent () const
 
     if (! valid()) return LineData (Coordinate::invalidCoord(), Coordinate::invalidCoord());
 
+    /*
+     * p0 is just a random point, where confidently the gradient is nonzero
+     */
     p0 = Coordinate (1.66686371674838634351319382802422638684669374417523, 2.72664658449165854633215225265153894151473146446498);
     //calcCubicNabla (degcubic, p0, dir);
     dir = calcNabla (p0);
 
+    /*
+     * q0 is a point NOT belonging to the descent direction through p0
+     */
     q0 = Coordinate (p0.x - dir.y, p0.y + dir.x);
 
     line1 = LineData(p0, p0+dir);
@@ -1009,8 +1015,14 @@ LineData CubicCartesianData::calcLineComponent () const
         pdum = calcCubicLineIntersect(*this, line2, i, isvalid);
         if (isvalid) {q = pdum; count2++;}
     }
-    if (count1 != 1) printf ("ERROR: found %d intersections with first line\n", count1);
-    if (count2 != 1) printf ("ERROR: found %d intersections with second line\n", count2);
+    if (count1 != 1 || count2 != 1)
+    {
+        //if (count1 != 1) printf ("ERROR: found %d intersections with first line\n", count1);
+        if (count1 != 1) qWarning() << "ERROR: found" << count1 <<  "intersections with first line";
+        //if (count2 != 1) printf ("ERROR: found %d intersections with second line\n", count2);
+        if (count2 != 1) qWarning() << "ERROR: found" << count2 <<  "intersections with second line";
+        return LineData (Coordinate::invalidCoord(), Coordinate::invalidCoord());
+    }
 
     return LineData(p, q);
 }
