@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-12-05 21:34+0300\n"
+"PO-Revision-Date: 2026-12-30 00:51+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -28,7 +28,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -87,31 +87,31 @@ msgstr "İki köşesi verilen eşkenar üçgen"
 
 #, kde-format
 msgid "Evolute"
-msgstr "Evrim"
+msgstr "Evolüt"
 
 #, kde-format
 msgid "Evolute of a curve"
-msgstr "Bir eğrinin evrimi"
+msgstr "Bir eğrinin evolütü"
 
 #, kde-format
 msgid "Evolute of this curve"
-msgstr "Bu eğrinin evrimi"
+msgstr "Bu eğrinin evolütü"
 
 #, kde-format
 msgid "Osculating Circle"
-msgstr "Salınım Çemberi"
+msgstr "Oskülatör Çember"
 
 #, kde-format
 msgid "Osculating circle of a curve at a point"
-msgstr "Bir noktada bir eğrinin salınan çemberi"
+msgstr "Bir eğrinin bir noktadaki oskülatör çemberi"
 
 #, kde-format
 msgid "Osculating circle of this curve"
-msgstr "Bu eğrinin salınan çemberi"
+msgstr "Bu eğrinin oskülatör çemberi"
 
 #, kde-format
 msgid "Osculating circle at this point"
-msgstr "Bu noktada salınan çember"
+msgstr "Bu noktadaki oskülatör çember"
 
 #, kde-format
 msgid "Select the point..."
@@ -164,12 +164,12 @@ msgstr "İçindeki vektör farkını oluşturmak için nokta seç…"
 #: filters/asyexporter.cc:29
 #, kde-format
 msgid "Export to &Asymptote..."
-msgstr "&Asimptot Olarak Dışa Aktar…"
+msgstr "&Asymptote Olarak Dışa Aktar…"
 
 #: filters/asyexporter.cc:34
 #, kde-format
 msgid "&Asymptote..."
-msgstr "&Asimptot…"
+msgstr "&Asymptote…"
 
 #: filters/asyexporter.cc:45
 #, kde-format
@@ -467,7 +467,7 @@ msgstr "Tikz/PGF"
 #: filters/latexexporteroptionswidget.ui:46
 #, kde-format
 msgid "Asymptote"
-msgstr "Asimptot"
+msgstr "Asymptote"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: filters/latexexporteroptionswidget.ui:56
@@ -575,7 +575,7 @@ msgstr "“%1” SVG dosyasına kaydederken bir hata oluştu"
 #: filters/xfigexporter.cc:46
 #, kde-format
 msgid "Export to &XFig file"
-msgstr "X&Fig Dosyası Olarak Dışa Dktar"
+msgstr "X&Fig Dosyası Olarak Dışa Aktar"
 
 #: filters/xfigexporter.cc:51
 #, kde-format
@@ -638,7 +638,7 @@ msgid ""
 "Did a lot of important work all around Kig, including, but not limited to "
 "conics, cubics, transformations and property tests support."
 msgstr ""
-"Kig üzerinde bir sürü önemli iş yaptı, bunlardan bazıları; koniler, "
+"Kig üzerinde bir sürü önemli iş yaptı, bunlardan bazıları; konikler, "
 "kübikler, dönüşümler ve özellik testleri desteği"
 
 #: kig/aboutdata.h:33
@@ -697,7 +697,7 @@ msgstr "Raoul Bourquin"
 #: kig/aboutdata.h:52
 #, kde-format
 msgid "Contributed the 'asymptote' export filter."
-msgstr "“Asimptot” dışa aktarma süzgeçine katkı vermiştir."
+msgstr "“Asymptote” dışa aktarma süzgecine katkı vermiştir."
 
 #: kig/aboutdata.h:54
 #, kde-format
@@ -863,7 +863,7 @@ msgstr "Yapımı Yinele"
 #: kig/kig_part.cpp:238
 #, kde-format
 msgid "Repeat the last construction (with new data)"
-msgstr "Son yapımıı yinele (yeni veriyle)"
+msgstr "Son yapımı yinele (yeni veriyle)"
 
 #: kig/kig_part.cpp:241 modes/popup/builtindocumentactionsprovider.cc:22
 #, kde-format
@@ -1057,7 +1057,7 @@ msgstr "Dosyanın üstüne yazılsın mı?"
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Geometry"
-msgstr "Yazdırma Boyutları"
+msgstr "Geometriyi Yazdır"
 
 #: kig/kig_part.cpp:918
 #, kde-format
@@ -1170,13 +1170,13 @@ msgstr "&Vektörler ve Bölütler"
 #: kig/kigpartui.rc:94
 #, kde-format
 msgid "Co&nics && Cubics"
-msgstr "Ko&nikler ve Küpler"
+msgstr "Ko&nikler ve Kübikler"
 
 #. i18n: ectx: Menu (new_moreconics)
 #: kig/kigpartui.rc:101
 #, kde-format
 msgid "More Conics"
-msgstr "Daha Çok Koni"
+msgstr "Daha Çok Konik"
 
 #. i18n: ectx: Menu (new_cubic)
 #: kig/kigpartui.rc:116
@@ -1266,7 +1266,7 @@ msgstr "Çemberler ve Yaylar"
 #: kig/kigpartui.rc:258
 #, kde-format
 msgid "Conics"
-msgstr "Koniler"
+msgstr "Konikler"
 
 #. i18n: ectx: ToolBar (bezier_toolbar)
 #: kig/kigpartui.rc:267
@@ -1467,22 +1467,22 @@ msgstr "Bir açının açıortayı"
 #: misc/builtin_stuff.cc:132
 #, kde-format
 msgid "Conic by Five Points"
-msgstr "Beş Noktası Verilen Koni"
+msgstr "Beş Noktası Verilen Konik"
 
 #: misc/builtin_stuff.cc:133
 #, kde-format
 msgid "A conic constructed through five points"
-msgstr "5 noktadan geçecek şekilde oluşturulmuş bir koni"
+msgstr "5 noktadan geçecek şekilde oluşturulmuş bir konik"
 
 #: misc/builtin_stuff.cc:139
 #, kde-format
 msgid "Hyperbola by Asymptotes && Point"
-msgstr "Asimptot Noktası ve Noktası Verilen Hiperbol"
+msgstr "Asimptotları ve Noktası Verilen Hiperbol"
 
 #: misc/builtin_stuff.cc:140
 #, kde-format
 msgid "A hyperbola with given asymptotes through a point"
-msgstr "Asimptot Noktası Verilen Hiperbol"
+msgstr "Asimptotları verilen, bir noktadan geçen hiperbol"
 
 #: misc/builtin_stuff.cc:146
 #, kde-format
@@ -1508,12 +1508,12 @@ msgstr ""
 #: misc/builtin_stuff.cc:160
 #, kde-format
 msgid "Conic by Directrix, Focus && Point"
-msgstr "Doğrultman, Odak ve Noktadan oluşan Koni"
+msgstr "Doğrultman, Odak ve Noktaya Göre Konik"
 
 #: misc/builtin_stuff.cc:161
 #, kde-format
 msgid "A conic with given directrix and focus, through a point"
-msgstr "Verilen doğrultman ve odak kullanarak nokta üzstünde oluşacak bir koni"
+msgstr "Doğrultmanı ve odağı verilen, bir noktadan geçen konik"
 
 #: misc/builtin_stuff.cc:167
 #, kde-format
@@ -1543,7 +1543,7 @@ msgstr "Bir Doğrunun Polar Noktası"
 #: misc/builtin_stuff.cc:182
 #, kde-format
 msgid "The polar point of a line with respect to a conic."
-msgstr "Koniye göre olan bir doğrunun kutup noktası."
+msgstr "Koniğe göre olan bir doğrunun kutup noktası."
 
 #: misc/builtin_stuff.cc:188
 #, kde-format
@@ -1553,12 +1553,12 @@ msgstr "Bir Noktanın Polar Doğrusu"
 #: misc/builtin_stuff.cc:189
 #, kde-format
 msgid "The polar line of a point with respect to a conic."
-msgstr "Koniye göre bir noktasının kutup doğrusu."
+msgstr "Koniğe göre bir noktasının kutup doğrusu."
 
 #: misc/builtin_stuff.cc:195
 #, kde-format
 msgid "Cubic Curve with Node by Six Points"
-msgstr "Altı Nokta ile belirtilmiş Düğümlü Kubik Eğri"
+msgstr "Altı Nokta ile belirtilmiş Düğümlü Kübik Eğri"
 
 #: misc/builtin_stuff.cc:196
 #, kde-format
@@ -1568,22 +1568,22 @@ msgstr "Altı nokta üzerine bir düğüm noktası olan kübik eğri"
 #: misc/builtin_stuff.cc:202
 #, kde-format
 msgid "Cubic Curve with Cusp by Four Points"
-msgstr "Dört Nokta ile belirtilmiş Uçlu Kubik Eğri"
+msgstr "Dört Nokta ile belirtilmiş Uçlu Kübik Eğri"
 
 #: misc/builtin_stuff.cc:203
 #, kde-format
 msgid "A cubic curve with a horizontal cusp at the origin through four points"
-msgstr "Dört nokta üzerinde yatay uçlu bir kubik eğri"
+msgstr "Dört nokta üzerinde yatay uçlu bir kübik eğri"
 
 #: misc/builtin_stuff.cc:209
 #, kde-format
 msgid "Cubic Function by Four Points"
-msgstr "Dört Nokta ile belirtilmiş Kubik Fonksiyon"
+msgstr "Dört Nokta ile belirtilmiş Kübik Fonksiyon"
 
 #: misc/builtin_stuff.cc:210
 #, kde-format
 msgid "A cubic function through four points"
-msgstr "Dört noktalı bir kubik fonksyion"
+msgstr "Dört noktalı bir kübik fonksiyon"
 
 #: misc/builtin_stuff.cc:215
 #, kde-format
@@ -1658,7 +1658,7 @@ msgstr "Verilen iki noktadan bir vektör çizin."
 #: misc/builtin_stuff.cc:285
 #, kde-format
 msgid "Vector Sum"
-msgstr "Bileşle Vektör"
+msgstr "Vektör Toplamı"
 
 #: misc/builtin_stuff.cc:285
 #, kde-format
@@ -1699,22 +1699,22 @@ msgstr "Üç noktadan geçen yay çiz."
 #: misc/builtin_stuff.cc:308
 #, kde-format
 msgid "Conic Arc by Center and Three Points"
-msgstr "Merkezi ve Üç Noktası verilen Koni Yayı"
+msgstr "Merkezi ve Üç Noktası verilen Konik Yayı"
 
 #: misc/builtin_stuff.cc:309
 #, kde-format
 msgid "Construct a conic arc with given center through three points."
-msgstr "Üç noktası ve merkez noktası ile bir koni yayı oluştur."
+msgstr "Üç noktası ve merkez noktası ile bir konik yayı oluştur."
 
 #: misc/builtin_stuff.cc:315
 #, kde-format
 msgid "Conic Arc by Five Points"
-msgstr "Beş Noktası Verilen Koni Yayı"
+msgstr "Beş Noktası Verilen Konik Yayı"
 
 #: misc/builtin_stuff.cc:316
 #, kde-format
 msgid "Construct a conic arc through five points."
-msgstr "Beş noktadan geçen bir koni yayı oluştur."
+msgstr "Beş noktadan geçen bir konik yayı oluştur."
 
 #: misc/builtin_stuff.cc:322
 #, kde-format
@@ -1730,7 +1730,7 @@ msgstr "Merkeziyle ve verilen açısıyla verilen noktadan başlayan bir yay çi
 #: misc/builtin_stuff.cc:330
 #, kde-format
 msgid "Parabola by Directrix && Focus"
-msgstr "Doğrultman ve Odağı verile Parabol"
+msgstr "Doğrultman ve Odağı Verilen Parabol"
 
 #: misc/builtin_stuff.cc:331
 #, kde-format
@@ -1740,12 +1740,12 @@ msgstr "Doğrultmanı ve odağıyla tanımlanan bir parabol"
 #: misc/builtin_stuff.cc:349
 #, kde-format
 msgid "Translate"
-msgstr "Dönüştür"
+msgstr "Ötele"
 
 #: misc/builtin_stuff.cc:349
 #, kde-format
 msgid "The translation of an object by a vector"
-msgstr "Bir nesneyi vektöre göre dönüştürme"
+msgstr "Bir nesnenin bir vektör boyunca ötelenmesi"
 
 #: misc/builtin_stuff.cc:354
 #, kde-format
@@ -1770,7 +1770,7 @@ msgstr "Bir doğruya göre yansıtılan bir nesne"
 #: misc/builtin_stuff.cc:364
 #, kde-format
 msgid "Rotate"
-msgstr "Çevir"
+msgstr "Döndür"
 
 #: misc/builtin_stuff.cc:364
 #, kde-format
@@ -1780,7 +1780,7 @@ msgstr "Bir nokta etrafında bir açıyla döndürülen bir nesne"
 #: misc/builtin_stuff.cc:369
 #, kde-format
 msgid "Scale"
-msgstr "Ölçek"
+msgstr "Ölçekle"
 
 #: misc/builtin_stuff.cc:370
 #, kde-format
@@ -1793,7 +1793,7 @@ msgstr ""
 #: misc/builtin_stuff.cc:376
 #, kde-format
 msgid "Scale over Line"
-msgstr "Doğru üzerinde ölçeklendir"
+msgstr "Doğru Üzerinde Ölçekle"
 
 #: misc/builtin_stuff.cc:377
 #, kde-format
@@ -1806,7 +1806,7 @@ msgstr ""
 #: misc/builtin_stuff.cc:383
 #, kde-format
 msgid "Scale (ratio given by two segments)"
-msgstr "Ölçekle (iki dilim oranında)"
+msgstr "Ölçekle (oran iki bölütle verilir)"
 
 #: misc/builtin_stuff.cc:384
 #, kde-format
@@ -1820,7 +1820,7 @@ msgstr ""
 #: misc/builtin_stuff.cc:390
 #, kde-format
 msgid "Scale over Line (ratio given by two segments)"
-msgstr "Doğru üzerinde Ölçekle (iki bölüt oranında)"
+msgstr "Doğru Üzerinde Ölçekle (oran iki bölütle verilir)"
 
 #: misc/builtin_stuff.cc:391
 #, kde-format
@@ -1915,7 +1915,7 @@ msgstr "Verilmiş üç noktası ile ikinci dereceden Bézier oluştur."
 #: misc/builtin_stuff.cc:494
 #, kde-format
 msgid "Bézier Cubic by its Control Points"
-msgstr "Denetim Noktalarına Göre Bézier Küpü"
+msgstr "Denetim Noktalarına Göre Bézier Kübiği"
 
 #: misc/builtin_stuff.cc:495
 #, kde-format
@@ -1994,7 +1994,7 @@ msgstr "Çokgenlik Testi"
 #: misc/builtin_stuff.cc:545
 #, kde-format
 msgid "Test whether a given polygon contains a given point"
-msgstr "Verilen birçokgenin verilen bir noktayı içerip içermediğini test edin"
+msgstr "Verilen bir çokgenin verilen bir noktayı içerip içermediğini test edin"
 
 #: misc/builtin_stuff.cc:549
 #, kde-format
@@ -2004,7 +2004,7 @@ msgstr "Dışbükey Çokgen Testi"
 #: misc/builtin_stuff.cc:549
 #, kde-format
 msgid "Test whether a given polygon is convex"
-msgstr "Verilen birçokgenin dışbükey olup olmadığını test et"
+msgstr "Verilen bir çokgenin dışbükey olup olmadığını test et"
 
 #: misc/builtin_stuff.cc:553
 #, kde-format
@@ -2014,7 +2014,7 @@ msgstr "Varlık Testi"
 #: misc/builtin_stuff.cc:553
 #, kde-format
 msgid "Test whether a given object is constructible"
-msgstr "Verilen nesnenin oluşuturulabilir olup olmadığını test et"
+msgstr "Verilen nesnenin oluşturulabilir olup olmadığını test et"
 
 #: misc/builtin_stuff.cc:558
 #, kde-format
@@ -2038,7 +2038,7 @@ msgstr "Vektör Eşitlik Testi"
 #: misc/builtin_stuff.cc:565
 #, kde-format
 msgid "Test whether two vectors are equal"
-msgstr "Verilen iki doğrunun eşit olup olmadığını test et"
+msgstr "İki vektörün eşit olup olmadığını sına"
 
 #: misc/builtin_stuff.cc:583
 #, kde-format
@@ -2120,7 +2120,7 @@ msgstr "Polar Koordinat Sistemine Geç"
 #, kde-format
 msgctxt "Translators: Degrees"
 msgid "Deg"
-msgstr "Açı"
+msgstr "Derece"
 
 #: misc/goniometry.cc:96
 #, kde-format
@@ -2161,7 +2161,7 @@ msgstr "Metin Etiketi"
 #: misc/guiaction.cc:188
 #, kde-format
 msgid "Construct a Point by its Coordinates"
-msgstr "Koordinlatları Verilen Noktayı Çiz"
+msgstr "Koordinatları Verilen Noktayı Çiz"
 
 #: misc/guiaction.cc:198
 #, kde-format
@@ -2186,7 +2186,7 @@ msgstr "Sayısal bir Değer Oluştur"
 #: misc/guiaction.cc:245
 #, kde-format
 msgid "Numeric Value"
-msgstr "Sayısak Değer"
+msgstr "Sayısal Değer"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_defaultCheckBox)
 #: misc/kigcoordinateprecisiondialog.ui:9
@@ -2236,7 +2236,7 @@ msgstr "“%1” makro dosyası açılamadı"
 #: misc/lists.cc:291
 #, kde-format
 msgid "Kig cannot open the macro file \"%1\"."
-msgstr "Kig “%1” macro dosyasını açamadı."
+msgstr "Kig “%1” makro dosyasını açamadı."
 
 #: misc/lists.cc:292
 #, kde-format
@@ -2270,7 +2270,7 @@ msgstr ""
 #: misc/special_constructors.cc:274
 #, kde-format
 msgid "Radical Lines for Conics"
-msgstr "Konilerin Kuvvet Doğrultuları"
+msgstr "Koniklerin Kuvvet Doğrultuları"
 
 #: misc/special_constructors.cc:275
 #, kde-format
@@ -2278,7 +2278,7 @@ msgid ""
 "The lines constructed through the intersections of two conics.  This is also "
 "defined for non-intersecting conics."
 msgstr ""
-"Bu doğrular, iki koniğin kesişimlerinden oluşurlar.  Bu kesişmeyen koniler "
+"Bu doğrular, iki koniğin kesişimlerinden oluşurlar.  Bu kesişmeyen konikler "
 "için de tanımlıdır."
 
 #: misc/special_constructors.cc:327 misc/special_constructors.cc:411
@@ -2290,7 +2290,8 @@ msgstr "Hareket Noktası"
 msgid ""
 "Select the moving point, which will be moved around while drawing the "
 "locus..."
-msgstr "Konum çizilirken etrafında döndürülecek olan, hareket noktasını çizin…"
+msgstr ""
+"Geometrik yer çizilirken hareket ettirilecek olan hareketli noktayı seçin…"
 
 #: misc/special_constructors.cc:328
 msgid "Following Point"
@@ -2300,17 +2301,17 @@ msgstr "Takip Noktası"
 msgid ""
 "Select the following point, whose locations the locus will be drawn "
 "through..."
-msgstr "Konumun çizileceği takip noktasını seç…"
+msgstr "Geometrik yerin, konumları üzerinden çizileceği izleyen noktayı seçin…"
 
 #: misc/special_constructors.cc:331
 #, kde-format
 msgid "Locus"
-msgstr "Konum"
+msgstr "Geometrik Yer"
 
 #: misc/special_constructors.cc:331
 #, kde-format
 msgid "A locus"
-msgstr "Bir konum"
+msgstr "Bir geometrik yer"
 
 #: misc/special_constructors.cc:413
 #, kde-format
@@ -2415,12 +2416,12 @@ msgstr "Verilen merkez noktası ve köşe ile bir düzgün çokgen oluştur"
 #: misc/special_constructors.cc:939
 #, kde-format
 msgid "Construct a regular polygon with this center"
-msgstr "Bu merkezle düzgün birçokgen oluştur"
+msgstr "Bu merkezle düzgün bir çokgen oluştur"
 
 #: misc/special_constructors.cc:943
 #, kde-format
 msgid "Construct a regular polygon with this vertex"
-msgstr "Bu köşeyle düzgün birçokgen oluştur"
+msgstr "Bu köşeyle düzgün bir çokgen oluştur"
 
 #: misc/special_constructors.cc:954
 #, kde-format
@@ -2585,37 +2586,37 @@ msgstr "Taşınacak bölüt"
 #: misc/special_constructors.cc:1614
 #, kde-format
 msgid "Arc to transport"
-msgstr "Dönüştürülecek yay"
+msgstr "Taşınacak yay"
 
 #: misc/special_constructors.cc:1616
 #, kde-format
 msgid "Value to transport"
-msgstr "Dönüştürülecek değer"
+msgstr "Taşınacak değer"
 
 #: misc/special_constructors.cc:1618
 #, kde-format
 msgid "Transport a measure on this line"
-msgstr "Bu doğru üzerinde bir ölçüyü dönüştür"
+msgstr "Bir ölçüyü bu doğru üzerine taşı"
 
 #: misc/special_constructors.cc:1620 objects/special_calcers.cc:7
 #, kde-format
 msgid "Transport a measure on this circle"
-msgstr "Bu çember üstünde bir ölçüyü dönüştür"
+msgstr "Bir ölçüyü bu çember üzerine taşı"
 
 #: misc/special_constructors.cc:1623
 #, kde-format
 msgid "Start transport from this point of the circle"
-msgstr "Bu çemberin bu noktasından dönüştürmeye başla"
+msgstr "Taşımaya çemberin bu noktasından başla"
 
 #: misc/special_constructors.cc:1625
 #, kde-format
 msgid "Start transport from this point of the line"
-msgstr "Bu doğrunun bu noktasından dönüştürmeye başla"
+msgstr "Taşımaya doğrunun bu noktasından başla"
 
 #: misc/special_constructors.cc:1627
 #, kde-format
 msgid "Start transport from this point of the curve"
-msgstr "Bu eğrinin bu noktasından dönüştürmeye başla"
+msgstr "Taşımaya eğrinin bu noktasından başla"
 
 #: misc/special_constructors.cc:1637
 #, kde-format
@@ -2634,7 +2635,7 @@ msgstr "Doğru/Çember üstünde bir başlangıç noktası seç…"
 
 #: misc/special_constructors.cc:1682 objects/intersection_types.cc:19
 msgid "Intersect with this conic"
-msgstr "Bu koni ile kesiştir"
+msgstr "Bu konik ile kesiştir"
 
 #: misc/special_constructors.cc:1683 misc/special_constructors.cc:1686
 #: objects/intersection_types.cc:17
@@ -2644,7 +2645,7 @@ msgstr "Bu doğru ile kesiştir"
 #: misc/special_constructors.cc:1685 objects/intersection_types.cc:150
 #: objects/intersection_types.cc:215
 msgid "Intersect with this cubic"
-msgstr "Bu kubik ile kesiştir"
+msgstr "Bu kübik ile kesiştir"
 
 #: misc/special_constructors.cc:1688 misc/special_constructors.cc:1689
 #: objects/intersection_types.cc:443 objects/intersection_types.cc:444
@@ -2669,7 +2670,7 @@ msgstr "Bu Çemberi Kesiştir"
 #: misc/special_constructors.cc:1768
 #, kde-format
 msgid "Intersect this Conic"
-msgstr "Bu Koniyi Kesiştir"
+msgstr "Bu Koniği Kesiştir"
 
 #: misc/special_constructors.cc:1770
 #, kde-format
@@ -2714,7 +2715,7 @@ msgstr "bu Çember ile"
 #: misc/special_constructors.cc:1790
 #, kde-format
 msgid "with this Conic"
-msgstr "bu Koni ile"
+msgstr "bu Konik ile"
 
 #: misc/special_constructors.cc:1792
 #, kde-format
@@ -2856,7 +2857,7 @@ msgstr "Bu Koniğin Eğriliğinin Merkezi"
 #: misc/special_constructors.cc:2060
 #, kde-format
 msgid "Center of Curvature of This Cubic Curve"
-msgstr "Bu Kubik Eğrinin Eğriliğinin Merkezi"
+msgstr "Bu Kübik Eğrinin Eğriliğinin Merkezi"
 
 #: misc/special_constructors.cc:2062
 #, kde-format
@@ -3563,35 +3564,35 @@ msgstr "Yeni yayın açısını seç…"
 
 #: objects/arc_type.cc:203
 msgid "Construct a conic arc starting at this point"
-msgstr "Bu noktadan başlayan bir koni yayı oluştur"
+msgstr "Bu noktadan başlayan bir konik yayı oluştur"
 
 #: objects/arc_type.cc:204
 msgid "Select the start point of the new conic arc..."
-msgstr "Yeni koni yayının başlangıç noktasını seç…"
+msgstr "Yeni konik yayının başlangıç noktasını seç…"
 
 #: objects/arc_type.cc:205
 msgid "Construct a conic arc through this point"
-msgstr "Bu noktadan geçen bir koni yayı oluştur"
+msgstr "Bu noktadan geçen bir konik yayı oluştur"
 
 #: objects/arc_type.cc:206
 msgid "Select a point for the new conic arc to go through..."
-msgstr "Teğetin üzerinden geçeceği koni yayını seç…"
+msgstr "Yeni konik yayının geçeceği bir nokta seçin…"
 
 #: objects/arc_type.cc:207
 msgid "Construct a conic arc ending at this point"
-msgstr "Bu noktada biten bir koni yayı oluştur"
+msgstr "Bu noktada biten bir konik yayı oluştur"
 
 #: objects/arc_type.cc:208
 msgid "Select the end point of the new conic arc..."
-msgstr "Yeni koni yayının bitiş noktasını seç…"
+msgstr "Yeni konik yayının bitiş noktasını seç…"
 
 #: objects/arc_type.cc:211
 msgid "Construct an conic arc with this center"
-msgstr "Bu merkez ile bir koni yayı çiz"
+msgstr "Bu merkez ile bir konik yayı çiz"
 
 #: objects/arc_type.cc:211
 msgid "Select the center of the new conic arc..."
-msgstr "Yeni koni yayının merkezini seç…"
+msgstr "Yeni konik yayının merkezini seç…"
 
 #: objects/bezier_imp.cc:119 objects/bezier_imp.cc:408
 msgid "Number of control points"
@@ -3987,7 +3988,7 @@ msgstr "Yarıçap uzunluğunu seç…"
 
 #: objects/conic_imp.cc:73
 msgid "Conic Type"
-msgstr "Koni Türü"
+msgstr "Konik Türü"
 
 #: objects/conic_imp.cc:75
 msgid "First Focus"
@@ -4034,7 +4035,7 @@ msgstr "[%1 merkez]"
 
 #: objects/conic_imp.cc:378
 msgid "conic"
-msgstr "koni"
+msgstr "konik"
 
 #: objects/conic_imp.cc:379
 msgid "Select this conic"
@@ -4051,7 +4052,7 @@ msgstr "Bir Koniği Kaldır"
 
 #: objects/conic_imp.cc:382
 msgid "Add a Conic"
-msgstr "Bir Koni Ekle"
+msgstr "Bir Konik Ekle"
 
 #: objects/conic_imp.cc:383
 msgid "Move a Conic"
@@ -4063,15 +4064,15 @@ msgstr "Bu koniğe iliştir"
 
 #: objects/conic_imp.cc:385
 msgid "Show a Conic"
-msgstr "Bir Koni Göster"
+msgstr "Bir Konik Göster"
 
 #: objects/conic_imp.cc:386
 msgid "Hide a Conic"
-msgstr "Bir Koni Gizle"
+msgstr "Bir Konik Gizle"
 
 #: objects/conic_imp.cc:524
 msgid "Supporting Conic"
-msgstr "Koni Destekleme"
+msgstr "Destekleyen Konik"
 
 #: objects/conic_imp.cc:525 objects/line_imp.cc:117 objects/other_imp.cc:399
 msgid "First End Point"
@@ -4083,56 +4084,56 @@ msgstr "İkinci Bitiş Noktası"
 
 #: objects/conic_imp.cc:603
 msgid "conic arc"
-msgstr "koni yayı"
+msgstr "konik yayı"
 
 #: objects/conic_imp.cc:604
 msgid "Select this conic arc"
-msgstr "Bu koni yayını seç"
+msgstr "Bu konik yayını seç"
 
 #: objects/conic_imp.cc:605
 #, kde-format
 msgid "Select conic arc %1"
-msgstr "%1. koni yayını seç"
+msgstr "%1. konik yayını seç"
 
 #: objects/conic_imp.cc:606
 msgid "Remove a Conic Arc"
-msgstr "Bir Koni Yayını Sil"
+msgstr "Bir Konik Yayını Sil"
 
 #: objects/conic_imp.cc:607
 msgid "Add a Conic Arc"
-msgstr "Bir Koni Yayı Ekle"
+msgstr "Bir Konik Yayı Ekle"
 
 #: objects/conic_imp.cc:608
 msgid "Move a Conic Arc"
-msgstr "Bir Koni Yayını Taşı"
+msgstr "Bir Konik Yayını Taşı"
 
 #: objects/conic_imp.cc:609
 msgid "Attach to this conic arc"
-msgstr "Bu koni yayına iliştir"
+msgstr "Bu konik yayına iliştir"
 
 #: objects/conic_imp.cc:610
 msgid "Show a Conic Arc"
-msgstr "Bir Koni Yayı Göster"
+msgstr "Bir Konik Yayı Göster"
 
 #: objects/conic_imp.cc:611
 msgid "Hide a Conic Arc"
-msgstr "Bir Koni Yayını Gizle"
+msgstr "Bir Konik Yayını Gizle"
 
 #: objects/conic_types.cc:18 objects/conic_types.cc:63
 #: objects/conic_types.cc:181
 msgid "Construct a conic through this point"
-msgstr "Bu noktadan geçen bir koni oluştur"
+msgstr "Bu noktadan geçen bir konik oluştur"
 
 #: objects/conic_types.cc:21 objects/conic_types.cc:22
 #: objects/conic_types.cc:23 objects/conic_types.cc:24
 #: objects/conic_types.cc:25 objects/conic_types.cc:63
 #: objects/conic_types.cc:181
 msgid "Select a point for the new conic to go through..."
-msgstr "Yeni koni üzerinden geçeceği noktayı seç…"
+msgstr "Yeni konik üzerinden geçeceği noktayı seç…"
 
 #: objects/conic_types.cc:61 objects/conic_types.cc:62
 msgid "Construct a conic with this asymptote"
-msgstr "Bu asimptota sahip bir koni oluştur"
+msgstr "Bu asimptota sahip bir konik oluştur"
 
 #: objects/conic_types.cc:61
 msgid "Select the first asymptote of the new conic..."
@@ -4186,7 +4187,7 @@ msgstr "Yeni hiperbolün üzerinden geçeceği noktayı seç…"
 
 #: objects/conic_types.cc:179
 msgid "Construct a conic with this line as directrix"
-msgstr "Doğrultman olarak bu satırla bir koni oluştur"
+msgstr "Doğrultmanı bu doğru olan bir konik oluştur"
 
 #: objects/conic_types.cc:179
 msgid "Select the directrix of the new conic..."
@@ -4194,7 +4195,7 @@ msgstr "Yeni koniğin doğrultmanını seç…"
 
 #: objects/conic_types.cc:180
 msgid "Construct a conic with this point as focus"
-msgstr "Bu noktayı odak kabul eden bir koni oluştur"
+msgstr "Bu noktayı odak kabul eden bir konik oluştur"
 
 #: objects/conic_types.cc:180
 msgid "Select the focus of the new conic..."
@@ -4211,7 +4212,7 @@ msgstr "Yeni parabolün üzerinden geçeceği noktayı seç…"
 
 #: objects/conic_types.cc:257
 msgid "Construct a polar point wrt. this conic"
-msgstr "Bu koniğin bir kutup noktasını oluştur"
+msgstr "Bu koniğe göre bir kutup noktası oluştur"
 
 #: objects/conic_types.cc:258 objects/conic_types.cc:298
 msgid "Select the conic wrt. which you want to construct a polar point..."
@@ -4227,7 +4228,7 @@ msgstr "Kutup noktasını oluşturmak istediğiniz doğruyu seç…"
 
 #: objects/conic_types.cc:297
 msgid "Construct a polar line wrt. this conic"
-msgstr "Bu koniğin bir kutup noktasını oluştur"
+msgstr "Bu koniğe göre bir kutup doğrusu oluştur"
 
 #: objects/conic_types.cc:301
 msgid "Construct the polar line of this point"
@@ -4259,11 +4260,11 @@ msgstr "Yeni parabolün odağını seç…"
 
 #: objects/conic_types.cc:453
 msgid "Construct the asymptotes of this conic"
-msgstr "Bu koniğin asimptotunu oluştur"
+msgstr "Bu koniğin asimptotlarını oluştur"
 
 #: objects/conic_types.cc:454
 msgid "Select the conic of which you want to construct the asymptotes..."
-msgstr "Asimptotunu oluşturmak istediğiniz koniği seç…"
+msgstr "Asimptotlarını oluşturmak istediğiniz koniği seçin…"
 
 #: objects/conic_types.cc:489
 msgid "Construct the radical lines of this conic"
@@ -4273,13 +4274,13 @@ msgstr "Bu koniğin kuvvet doğrularını oluştur"
 msgid ""
 "Select the first of the two conics of which you want to construct the "
 "radical line..."
-msgstr "Kuvvet doğrusunu oluşturmak istediğiniz iki koniden ilkini seç…"
+msgstr "Kuvvet doğrusunu oluşturmak istediğiniz iki konikten ilkini seç…"
 
 #: objects/conic_types.cc:493
 msgid ""
 "Select the other of the two conic of which you want to construct the radical "
 "line..."
-msgstr "Kuvvet doğrusunu oluşturmak istediğiniz iki koniden diğerini seç…"
+msgstr "Kuvvet doğrusunu oluşturmak istediğiniz iki konikten diğerini seç…"
 
 #: objects/conic_types.cc:604
 #, kde-format
@@ -4289,7 +4290,7 @@ msgstr "Kuvvet Doğrularını Değiştir"
 #: objects/conic_types.cc:619
 #, kde-format
 msgid "Switch Conic Radical Lines"
-msgstr "Koni Kuvvet Doğrularını Değiştir"
+msgstr "Konik Kuvvet Doğrularını Değiştir"
 
 #: objects/cubic_imp.cc:346
 msgid "cubic curve"
@@ -4393,7 +4394,7 @@ msgstr "Bu yay ile kesiştir"
 
 #: objects/inversion_type.cc:19
 msgid "Invert with respect to this circle"
-msgstr "Bu çemberi açıyla ters çevir"
+msgstr "Bu çembere göre evir"
 
 #: objects/inversion_type.cc:20
 msgid "Select the circle we want to invert against..."
@@ -4700,40 +4701,40 @@ msgstr "Yeni ışının yönünde bir vektör seç…"
 
 #: objects/locus_imp.cc:186
 msgid "locus"
-msgstr "konum"
+msgstr "geometrik yer"
 
 #: objects/locus_imp.cc:187
 msgid "Select this locus"
-msgstr "Bu konumu seç"
+msgstr "Bu geometrik yeri seç"
 
 #: objects/locus_imp.cc:188
 #, kde-format
 msgid "Select locus %1"
-msgstr "%1 konumunu seç"
+msgstr "%1 geometrik yerini seç"
 
 #: objects/locus_imp.cc:189
 msgid "Remove a Locus"
-msgstr "Bir Konum Kaldır"
+msgstr "Bir Geometrik Yer Kaldır"
 
 #: objects/locus_imp.cc:190
 msgid "Add a Locus"
-msgstr "Bir Konum Ekle"
+msgstr "Bir Geometrik Yer Ekle"
 
 #: objects/locus_imp.cc:191
 msgid "Move a Locus"
-msgstr "Bir Konum Sil"
+msgstr "Bir Geometrik Yeri Taşı"
 
 #: objects/locus_imp.cc:192
 msgid "Attach to this locus"
-msgstr "Bu konuma iliştir"
+msgstr "Bu geometrik yere iliştir"
 
 #: objects/locus_imp.cc:193
 msgid "Show a Locus"
-msgstr "Bir Konum Göster"
+msgstr "Bir Geometrik Yer Göster"
 
 #: objects/locus_imp.cc:194
 msgid "Hide a Locus"
-msgstr "Bir Konumu Gizle"
+msgstr "Bir Geometrik Yeri Gizle"
 
 #: objects/object_imp.cc:41
 msgid "Object Type"
@@ -5320,7 +5321,7 @@ msgstr "Bir doğruyla kesişimini istediğiniz çokgeni seç…"
 
 #: objects/polygon_type.cc:474
 msgid "Intersect this line with a polygon"
-msgstr "Bu doğruyu birçokgen ile kesiştir"
+msgstr "Bu doğruyu bir çokgen ile kesiştir"
 
 #: objects/polygon_type.cc:475
 msgid "Select the line of which you want the intersection with a polygon..."
@@ -5508,7 +5509,7 @@ msgstr "Bu eğri noktayı içermiyor."
 
 #: objects/tests_type.cc:180
 msgid "Check whether this point is in a polygon"
-msgstr "Bu noktanın birçokgen üzerinde olup olmadığını kontrol et"
+msgstr "Bu noktanın bir çokgen üzerinde olup olmadığını kontrol et"
 
 #: objects/tests_type.cc:181
 msgid "Check whether the point is in this polygon"
@@ -5791,19 +5792,19 @@ msgstr "Gösterilen Değeri Değiştir"
 
 #: objects/transform_types.cc:21
 msgid "Translate this object"
-msgstr "Bu nesneyi dönüştür"
+msgstr "Bu nesneyi ötele"
 
 #: objects/transform_types.cc:21
 msgid "Select the object to translate..."
-msgstr "Çevirmek için nesneyi seç…"
+msgstr "Ötelenecek nesneyi seçin…"
 
 #: objects/transform_types.cc:22
 msgid "Translate by this vector"
-msgstr "Bu vektöre göre dönüştür"
+msgstr "Bu vektör boyunca ötele"
 
 #: objects/transform_types.cc:22
 msgid "Select the vector to translate by..."
-msgstr "Çevirmek için vektörü seç…"
+msgstr "Öteleme vektörünü seçin…"
 
 #: objects/transform_types.cc:53 objects/transform_types.cc:85
 msgid "Reflect this object"
@@ -5831,7 +5832,7 @@ msgstr "Kendine göre yansıtılacak doğruyu seç…"
 
 #: objects/transform_types.cc:117
 msgid "Rotate this object"
-msgstr "Bu nesneyi çevir"
+msgstr "Bu nesneyi döndür"
 
 #: objects/transform_types.cc:117
 msgid "Select the object to rotate..."
@@ -5849,7 +5850,7 @@ msgstr "Döndürmenin merkez noktasını seç…"
 #. kli18n( "Select the angle of the rotation..." ), false }
 #: objects/transform_types.cc:121
 msgid "Rotate by this angle"
-msgstr "Bu açıya göre çevir"
+msgstr "Bu açıyla döndür"
 
 #: objects/transform_types.cc:121
 msgid "Select the angle of the rotation..."
@@ -5913,7 +5914,7 @@ msgstr "Bu doğru üzerinde ölçeklendir"
 
 #: objects/transform_types.cc:247 objects/transform_types.cc:285
 msgid "Select the line to scale over"
-msgstr "Üzerinede ölçeklendirilecek doğruyu seç"
+msgstr "Üzerinde ölçeklenecek doğruyu seçin"
 
 #: objects/transform_types.cc:335
 msgid "Projectively rotate this object"
@@ -6044,7 +6045,7 @@ msgstr "Genel benzerliğin üç son noktasının üçüncüsünü seç…"
 
 #: objects/transform_types.cc:508 objects/transform_types.cc:552
 msgid "Generic projective transformation of this object"
-msgstr "Bu nesnenin genel yansıntma dönüştürmesi"
+msgstr "Bu nesnenin genel izdüşümsel dönüşümü"
 
 #: objects/transform_types.cc:510
 msgid "Map this quadrilateral"
@@ -6124,7 +6125,7 @@ msgstr "Genel yansıtmanın dört bitiş noktasından dördüncüsünü seç…"
 
 #: objects/transform_types.cc:624
 msgid "Cast the shadow of this object"
-msgstr "Bu nesnenin gölgesini çevir"
+msgstr "Bu nesnenin gölgesini düşür"
 
 #: objects/transform_types.cc:624
 msgid "Select the object of which you want to construct the shadow..."
@@ -6132,7 +6133,7 @@ msgstr "Gölgesini oluşturmak istediğiniz nesneyi seç…"
 
 #: objects/transform_types.cc:626
 msgid "Cast a shadow from this light source"
-msgstr "Bu ışık kaynağından bir gölge çevir"
+msgstr "Bu ışık kaynağından bir gölge düşür"
 
 #: objects/transform_types.cc:627
 msgid "Select the light source from which the shadow should originate..."
@@ -6140,7 +6141,7 @@ msgstr "Kendisinden oluşacak olan gölgeden bir ışık kaynağı seç…"
 
 #: objects/transform_types.cc:629
 msgid "Cast a shadow on the horizon represented by this line"
-msgstr "Bu doğru tarafından ufuk olacak bir gölge çevir"
+msgstr "Bu doğrunun temsil ettiği ufka bir gölge düşür"
 
 #: objects/transform_types.cc:629
 msgid "Select the horizon for the shadow..."
