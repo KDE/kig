@@ -197,8 +197,6 @@ CubicInvariantsSJ CubicCartesianData::invariantsSJ() const
     if (fabs(Ssq - S*S)/fabs(Ssq) > 1e-5) {
         qWarning() << "WARNING: coefficients 0 and 2 do not represent the same invariant S";
         qWarning() << "S =" << S << "with square" << S*S << ";  coeff0 gives a square value of" << Ssq;
-        //printf ("WARNING: coefficients 0 and 2 do not represent the same invariant S\n");
-        //printf ("S = %lg with square %16.13lg; coeff0 gives a square value of %16.13lg\n", S, S*S, Ssq);
     }
 
     return CubicInvariantsSJ (S, J);
@@ -235,8 +233,6 @@ bool CubicCartesianData::isSingular(const CubicInvariantsSJ &SJ) const
     J = SJ.getJ();
     delta = SJ.getDelta();
 
-    // printf ("S = %lf, J = %lf, delta = %lf\n", S, J, delta);
-    // printf ("error: %lg\n", fabs(delta)/J/J);
     if (fabs (J) < 1e-8 && fabs(S) < 1e-8) return (true);
     if (fabs (J) < 1e-8) return (false);
     if (fabs(delta)/J/J < 1e-8) return (true);
@@ -1017,9 +1013,7 @@ LineData CubicCartesianData::calcLineComponent () const
     }
     if (count1 != 1 || count2 != 1)
     {
-        //if (count1 != 1) printf ("ERROR: found %d intersections with first line\n", count1);
         if (count1 != 1) qWarning() << "ERROR: found" << count1 <<  "intersections with first line";
-        //if (count2 != 1) printf ("ERROR: found %d intersections with second line\n", count2);
         if (count2 != 1) qWarning() << "ERROR: found" << count2 <<  "intersections with second line";
         return LineData (Coordinate::invalidCoord(), Coordinate::invalidCoord());
     }

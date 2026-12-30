@@ -77,7 +77,6 @@ public:
     CubicCartesianData calcHessian(const bool donormalize) const;
     CubicInvariantsSJ invariantsSJ () const;
     CubicCartesianData calcDegenerateCubic(const int sign, const bool donormalize) const;
-    // CubicCartesianData calcDegenerateCubic(const int sign) const;
     LineData calcLineComponent () const;
     bool isReducible () const;
     bool isSingular () const;
@@ -101,7 +100,6 @@ public:
      * Constructs a new CubicInvariantsSJ, with invariants S and J
      * \endif
      */
-    //explicit CubicInvariantsSJ();
     /**
      * Constructor. Construct a new CubicInvariantsSJ, with the given
      * values as invariants.
