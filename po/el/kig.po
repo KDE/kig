@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"POT-Creation-Date: 2027-01-01 00:55+0000\n"
 "PO-Revision-Date: 2021-06-16 18:00+0300\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -72,6 +72,45 @@ msgstr ""
 "κύκλου..."
 
 #, kde-format
+msgid "Cubic-Tangent Other Intersection"
+msgstr ""
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the other intersection of a tangent to a cubic"
+msgstr "Κατασκευή της διευθύνουσας αυτής της κωνικής τομής"
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the intersection to this cubic"
+msgstr "Κατασκευή της διευθύνουσας αυτής της κωνικής τομής"
+
+#, fuzzy, kde-format
+#| msgid "Compute the inversion of this line"
+msgid "Construct the intersection to this tangent line"
+msgstr "Υπολογισμός της αντιστροφής αυτής της ευθείας"
+
+#, fuzzy, kde-format
+#| msgid "Construct a vector to this point"
+msgid "Construct the intersection related to this tangent point"
+msgstr "Κατασκευή ενός διανύσματος σε αυτό το σημείο"
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the cubic for the intersection point..."
+msgstr "Επιλέξτε το δεύτερο πολύγωνο για την τομή..."
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the line for the intersection point..."
+msgstr "Επιλέξτε το δεύτερο πολύγωνο για την τομή..."
+
+#, fuzzy, kde-format
+#| msgid "Select the point to invert..."
+msgid "Select the point of tangency..."
+msgstr "Επιλέξτε το σημείο για αντιστροφή..."
+
+#, kde-format
 msgid "Equilateral Triangle"
 msgstr "Ισόπλευρο τρίγωνο"
 
@@ -90,6 +129,28 @@ msgstr "Εξέλιξη μιας καμπύλης"
 #, kde-format
 msgid "Evolute of this curve"
 msgstr "Η εξέλιξη αυτής της καμπύλης"
+
+#, fuzzy, kde-format
+#| msgid "Reflect in Point"
+msgid "Real Inflection Points of Cubic"
+msgstr "Αντανάκλαση σε σημείο"
+
+#, fuzzy, kde-format
+#| msgid "Construct the golden ratio point of this segment"
+msgid "Construct the three real inflection points of a generic cubic"
+msgstr "Κατασκευή της χρυσής τομής αυτού του ευθύγραμμου τμήματος"
+
+#, fuzzy, kde-format
+#| msgid "Construct the radical lines of this conic"
+msgid "Construct the three real flexes of this cubic"
+msgstr "Κατασκευή των ριζικών ευθειών αυτής της κωνικής τομής"
+
+#, fuzzy, kde-format
+#| msgid "Select the conic of which you want to construct the directrix..."
+msgid "Select the cubic of which to construct the inflection points..."
+msgstr ""
+"Επιλέξτε την κωνική τομή για την οποία επιθυμείτε την κατασκευή της "
+"διευθύνουσας..."
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1211,121 +1272,121 @@ msgid "Cu&bics"
 msgstr "&Κυβικές καμπύλες"
 
 #. i18n: ectx: Menu (new_bezier)
-#: kig/kigpartui.rc:124
+#: kig/kigpartui.rc:127
 #, kde-format
 msgid "&Bézier curves"
 msgstr "Καμπύλες &Bézier"
 
 #. i18n: ectx: Menu (new_angle)
-#: kig/kigpartui.rc:134
+#: kig/kigpartui.rc:137
 #, kde-format
 msgid "&Angles"
 msgstr "&Γωνίες"
 
 #. i18n: ectx: Menu (new_transformation)
-#: kig/kigpartui.rc:139
+#: kig/kigpartui.rc:142
 #, kde-format
 msgid "&Transformations"
 msgstr "&Μετασχηματισμοί"
 
 #. i18n: ectx: Menu (new_differentialgeometry)
-#: kig/kigpartui.rc:157
+#: kig/kigpartui.rc:160
 #, kde-format
 msgid "&Differential geometry"
 msgstr "&Διαφορική γεωμετρία"
 
 #. i18n: ectx: Menu (new_test)
-#: kig/kigpartui.rc:164
+#: kig/kigpartui.rc:167
 #, kde-format
 msgid "T&ests"
 msgstr "Έ&λεγχοι"
 
 #. i18n: ectx: Menu (new_other)
-#: kig/kigpartui.rc:175
+#: kig/kigpartui.rc:178
 #, kde-format
 msgid "&Other"
 msgstr "Άλλ&α"
 
 #. i18n: ectx: Menu (types)
-#: kig/kigpartui.rc:189
+#: kig/kigpartui.rc:192
 #, kde-format
 msgid "&Types"
 msgstr "&Τύποι"
 
 #. i18n: ectx: Menu (tools)
-#: kig/kigpartui.rc:194
+#: kig/kigpartui.rc:197
 #, kde-format
 msgid "&Tools"
 msgstr "Ερ&γαλεία"
 
 #. i18n: ectx: ToolBar (mainToolBar)
-#: kig/kigpartui.rc:207 kig/kigui.rc:24
+#: kig/kigpartui.rc:210 kig/kigui.rc:24
 #, kde-format
 msgid "Main Toolbar"
 msgstr "Κύρια γραμμή εργαλείων"
 
 #. i18n: ectx: ToolBar (points_toolbar)
-#: kig/kigpartui.rc:221
+#: kig/kigpartui.rc:224
 #, kde-format
 msgid "Points"
 msgstr "Σημεία"
 
 #. i18n: ectx: ToolBar (line_toolbar)
-#: kig/kigpartui.rc:232
+#: kig/kigpartui.rc:235
 #, kde-format
 msgid "Lines"
 msgstr "Ευθείες"
 
 #. i18n: ectx: ToolBar (vectseg_toolbar)
-#: kig/kigpartui.rc:242
+#: kig/kigpartui.rc:245
 #, kde-format
 msgid "Vectors && Segments"
 msgstr "Διανύσματα && Ευθύγραμμα τμήματα"
 
 #. i18n: ectx: ToolBar (circle_toolbar)
-#: kig/kigpartui.rc:250
+#: kig/kigpartui.rc:253
 #, kde-format
 msgid "Circles && Arcs"
 msgstr "Κύκλοι && Τόξα"
 
 #. i18n: ectx: ToolBar (conic_toolbar)
-#: kig/kigpartui.rc:258
+#: kig/kigpartui.rc:261
 #, kde-format
 msgid "Conics"
 msgstr "Κωνικές τομές"
 
 #. i18n: ectx: ToolBar (bezier_toolbar)
-#: kig/kigpartui.rc:267
+#: kig/kigpartui.rc:270
 #, kde-format
 msgid "Bézier Curves"
 msgstr "Καμπύλες Bézier"
 
 #. i18n: ectx: ToolBar (angles_toolbar)
-#: kig/kigpartui.rc:277
+#: kig/kigpartui.rc:280
 #, kde-format
 msgid "Angles"
 msgstr "Γωνίες"
 
 #. i18n: ectx: ToolBar (transformation_toolbar)
-#: kig/kigpartui.rc:282
+#: kig/kigpartui.rc:285
 #, kde-format
 msgid "Transformations"
 msgstr "Μετασχηματισμοί"
 
 #. i18n: ectx: ToolBar (tests_toolbar)
-#: kig/kigpartui.rc:296
+#: kig/kigpartui.rc:299
 #, kde-format
 msgid "Tests"
 msgstr "Έλεγχοι"
 
 #. i18n: ectx: ToolBar (rest_toolbar)
-#: kig/kigpartui.rc:308
+#: kig/kigpartui.rc:311
 #, kde-format
 msgid "Other Objects"
 msgstr "Άλλα αντικείμενα"
 
 #. i18n: ectx: ToolBar (view_toolbar)
-#: kig/kigpartui.rc:316
+#: kig/kigpartui.rc:319
 #, kde-format
 msgid "View"
 msgstr "Προβολή"
@@ -1617,145 +1678,182 @@ msgstr "Κυβική καμπύλη από τέσσερα σημεία"
 msgid "A cubic function through four points"
 msgstr "Μια κυβική συνάρτηση που περνά από τέσσερα σημεία"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:216
+#, kde-format
+msgid "Cubic-cubic weighted interpolation by numeric label"
+msgstr ""
+
+#: misc/builtin_stuff.cc:217
+#, kde-format
+msgid "A cubic interpolating two other cubics"
+msgstr ""
+
+#: misc/builtin_stuff.cc:223
+#, fuzzy, kde-format
+#| msgid "Cubic Curve by Nine Points"
+msgid "Elliptic curve by two points"
+msgstr "Κυβική καμπύλη από εννιά σημεία"
+
+#: misc/builtin_stuff.cc:224
+#, fuzzy, kde-format
+#| msgid "A cubic curve constructed through nine points"
+msgid "An elliptic curve in Weierstrass form through two given points"
+msgstr "Μια κυβική καμπύλη ορισμένη από εννιά σημεία"
+
+#: misc/builtin_stuff.cc:230
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid "Elliptic curve by two numeric labels"
+msgstr ""
+"Ένα σημείο του οποίο οι συντεταγμένες δίνονται από δύο αριθμητικές ετικέτες"
+
+#: misc/builtin_stuff.cc:231
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid ""
+"An elliptic curve in Weierstrass form, parameters given by two numeric labels"
+msgstr ""
+"Ένα σημείο του οποίο οι συντεταγμένες δίνονται από δύο αριθμητικές ετικέτες"
+
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "Directrix of a Conic"
 msgstr "Διευθύνουσα μια κωνικής τομής"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "The directrix line of a conic."
 msgstr "Η διευθύνουσα ευθεία μια κωνικής τομής."
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "Angle by Three Points"
 msgstr "Γωνία από τρία σημεία"
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "An angle defined by three points"
 msgstr "Μια γωνία ορισμένη από τρία σημεία"
 
-#: misc/builtin_stuff.cc:224
+#: misc/builtin_stuff.cc:245
 #, kde-format
 msgid "Equilateral Hyperbola by Four Points"
 msgstr "Ισοσκελής υπερβολή από τέσσερα σημεία"
 
-#: misc/builtin_stuff.cc:225
+#: misc/builtin_stuff.cc:246
 #, kde-format
 msgid "An equilateral hyperbola constructed through four points"
 msgstr "Μια ισοσκελής υπερβολή που περνά από τέσσερα σημεία"
 
-#: misc/builtin_stuff.cc:242
+#: misc/builtin_stuff.cc:263
 #, kde-format
 msgid "Construct the midpoint of this segment"
 msgstr "Κατασκευή του μέσου αυτού του ευθύγραμμου τμήματος"
 
-#: misc/builtin_stuff.cc:246 objects/line_imp.cc:114
+#: misc/builtin_stuff.cc:267 objects/line_imp.cc:114
 #, kde-format
 msgid "Mid Point"
 msgstr "Μέσο"
 
-#: misc/builtin_stuff.cc:246
+#: misc/builtin_stuff.cc:267
 #, kde-format
 msgid "The midpoint of a segment or two other points"
 msgstr "Το μέσο ενός ευθύγραμμου τμήματος ή δύο άλλων σημείων"
 
-#: misc/builtin_stuff.cc:264
+#: misc/builtin_stuff.cc:285
 #, kde-format
 msgid "Construct the golden ratio point of this segment"
 msgstr "Κατασκευή της χρυσής τομής αυτού του ευθύγραμμου τμήματος"
 
-#: misc/builtin_stuff.cc:273 objects/line_imp.cc:115
+#: misc/builtin_stuff.cc:294 objects/line_imp.cc:115
 #, kde-format
 msgid "Golden Ratio Point"
 msgstr "Χρυσή τομή"
 
-#: misc/builtin_stuff.cc:274
+#: misc/builtin_stuff.cc:295
 #, kde-format
 msgid "The golden ratio point of a segment or two other points"
 msgstr "Η χρυσή τομή ενός ευθύγραμμου τμήματος ή δύο άλλων σημείων"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Vector"
 msgstr "Διάνυσμα"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Construct a vector from two given points."
 msgstr "Κατασκευή ενός διανύσματος από δύο δοσμένα σημεία."
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Vector Sum"
 msgstr "Άθροισμα διανυσμάτων"
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Construct the vector sum of two vectors."
 msgstr "Κατασκευή του αθροίσματος δύο διανυσμάτων."
 
-#: misc/builtin_stuff.cc:290
+#: misc/builtin_stuff.cc:311
 #, kde-format
 msgid "Line by Vector"
 msgstr "Ευθεία από διάνυσμα"
 
-#: misc/builtin_stuff.cc:291
+#: misc/builtin_stuff.cc:312
 #, kde-format
 msgid "Construct the line by a given vector though a given point."
 msgstr ""
 "Κατασκευή της ευθείας με δοσμένο το διάνυσμα μέσω ενός δοσμένου σημείου."
 
-#: misc/builtin_stuff.cc:297
+#: misc/builtin_stuff.cc:318
 #, kde-format
 msgid "Half-Line by Vector"
 msgstr "Ημιευθεία από διάνυσμα"
 
-#: misc/builtin_stuff.cc:298
+#: misc/builtin_stuff.cc:319
 #, kde-format
 msgid "Construct the half-line by a given vector starting at given point."
 msgstr ""
 "Κατασκευή της ημιευθείας με δοσμένο το διάνυσμα ξεκινώντας από ένα δοσμένο "
 "σημείο."
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Arc by Three Points"
 msgstr "Τόξο από τρία σημεία"
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Construct an arc through three points."
 msgstr "Κατασκευή του τόξου που περνά από τρία σημεία."
 
-#: misc/builtin_stuff.cc:308
+#: misc/builtin_stuff.cc:329
 #, kde-format
 msgid "Conic Arc by Center and Three Points"
 msgstr "Κωνικό τόξο από κέντρο και τρία σημεία"
 
-#: misc/builtin_stuff.cc:309
+#: misc/builtin_stuff.cc:330
 #, kde-format
 msgid "Construct a conic arc with given center through three points."
 msgstr "Κατασκευή ενός κωνικού τόξου με δοσμένο το κέντρο και τρία σημεία."
 
-#: misc/builtin_stuff.cc:315
+#: misc/builtin_stuff.cc:336
 #, kde-format
 msgid "Conic Arc by Five Points"
 msgstr "Κωνική τομή από πέντε σημεία"
 
-#: misc/builtin_stuff.cc:316
+#: misc/builtin_stuff.cc:337
 #, kde-format
 msgid "Construct a conic arc through five points."
 msgstr "Κατασκευή κωνικού τόξου που περνά από πέντε σημεία."
 
-#: misc/builtin_stuff.cc:322
+#: misc/builtin_stuff.cc:343
 #, kde-format
 msgid "Arc by Center, Angle && Point"
 msgstr "Τόξο από κέντρο, γωνία && σημείο"
 
-#: misc/builtin_stuff.cc:323
+#: misc/builtin_stuff.cc:344
 #, kde-format
 msgid ""
 "Construct an arc by its center and a given angle, starting at a given point"
@@ -1763,62 +1861,62 @@ msgstr ""
 "Κατασκευή ενός τόξου από το κέντρο του και μια δοσμένη γωνία, ξεκινώντας από "
 "ένα δοσμένο σημείο"
 
-#: misc/builtin_stuff.cc:330
+#: misc/builtin_stuff.cc:351
 #, kde-format
 msgid "Parabola by Directrix && Focus"
 msgstr "Παραβολή από διευθύνουσα && εστία"
 
-#: misc/builtin_stuff.cc:331
+#: misc/builtin_stuff.cc:352
 #, kde-format
 msgid "A parabola defined by its directrix and focus"
 msgstr "Μια παραβολή ορισμένη από τη διευθύνουσα και την εστία της"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "Translate"
 msgstr "Μετατόπιση"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "The translation of an object by a vector"
 msgstr "Η μετατόπιση ενός αντικειμένου από ένα διάνυσμα"
 
-#: misc/builtin_stuff.cc:354
+#: misc/builtin_stuff.cc:375
 #, kde-format
 msgid "Reflect in Point"
 msgstr "Αντανάκλαση σε σημείο"
 
-#: misc/builtin_stuff.cc:355
+#: misc/builtin_stuff.cc:376
 #, kde-format
 msgid "An object reflected in a point"
 msgstr "Ένα αντικείμενο αντανακλώμενο σε ένα σημείο"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "Reflect in Line"
 msgstr "Αντανάκλαση σε ευθεία"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "An object reflected in a line"
 msgstr "Ένα αντικείμενο αντανακλώμενο σε μια ευθεία"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "Rotate"
 msgstr "Περιστροφή"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "An object rotated by an angle around a point"
 msgstr "Ένα αντικείμενο περιστραμμένο κατά μια γωνία γύρω από ένα σημείο"
 
-#: misc/builtin_stuff.cc:369
+#: misc/builtin_stuff.cc:390
 #, kde-format
 msgid "Scale"
 msgstr "Κλιμάκωση"
 
-#: misc/builtin_stuff.cc:370
+#: misc/builtin_stuff.cc:391
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of a segment"
@@ -1826,12 +1924,12 @@ msgstr ""
 "Κλιμάκωση ενός αντικειμένου σε ένα σημείο, με αναλογία δοσμένη από το μήκος "
 "του ευθύγραμμου τμήματος"
 
-#: misc/builtin_stuff.cc:376
+#: misc/builtin_stuff.cc:397
 #, kde-format
 msgid "Scale over Line"
 msgstr "Κλιμάκωση σε ευθεία"
 
-#: misc/builtin_stuff.cc:377
+#: misc/builtin_stuff.cc:398
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of a segment"
@@ -1839,12 +1937,12 @@ msgstr ""
 "Κλιμάκωση ενός αντικειμένου σε μια ευθεία, με αναλογία δοσμένη από το μήκος "
 "του ευθύγραμμου τμήματος"
 
-#: misc/builtin_stuff.cc:383
+#: misc/builtin_stuff.cc:404
 #, kde-format
 msgid "Scale (ratio given by two segments)"
 msgstr "Κλιμάκωση (αναλογία από δύο ευθύγραμμα τμήματα)"
 
-#: misc/builtin_stuff.cc:384
+#: misc/builtin_stuff.cc:405
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of two "
@@ -1853,12 +1951,12 @@ msgstr ""
 "Κλιμάκωση ενός αντικειμένου σε ένα σημείο, με αναλογία δοσμένη από το μήκος "
 "δύο ευθύγραμμων τμημάτων"
 
-#: misc/builtin_stuff.cc:390
+#: misc/builtin_stuff.cc:411
 #, kde-format
 msgid "Scale over Line (ratio given by two segments)"
 msgstr "Κλιμάκωση σε ευθεία (αναλογία από δύο ευθύγραμμα τμήματα)"
 
-#: misc/builtin_stuff.cc:391
+#: misc/builtin_stuff.cc:412
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of two "
@@ -1867,12 +1965,12 @@ msgstr ""
 "Κλιμάκωση ενός αντικειμένου σε μια ευθεία, με αναλογία δοσμένη από το μήκος "
 "δύο ευθύγραμμων τμημάτων"
 
-#: misc/builtin_stuff.cc:397
+#: misc/builtin_stuff.cc:418
 #, kde-format
 msgid "Apply Similitude"
 msgstr "Εφαρμογή ομοιότητας"
 
-#: misc/builtin_stuff.cc:398
+#: misc/builtin_stuff.cc:419
 #, kde-format
 msgid ""
 "Apply a similitude to an object (the sequence of a scaling and rotation "
@@ -1881,12 +1979,12 @@ msgstr ""
 "Εφαρμογή μιας ομοιότητας σε ένα αντικείμενο (η ακολουθία μιας κλιμάκωσης και "
 "μιας περιστροφής γύρω από ένα κέντρο)"
 
-#: misc/builtin_stuff.cc:404
+#: misc/builtin_stuff.cc:425
 #, kde-format
 msgid "Harmonic Homology"
 msgstr "Αρμονική ομολογία"
 
-#: misc/builtin_stuff.cc:405
+#: misc/builtin_stuff.cc:426
 #, kde-format
 msgid ""
 "The harmonic homology with a given center and a given axis (this is a "
@@ -1895,12 +1993,12 @@ msgstr ""
 "Η αρμονική ομολογία με ένα δοσμένο κέντρο και ένα δοσμένο άξονα (αυτός είναι "
 "μετασχηματισμός προβολής)"
 
-#: misc/builtin_stuff.cc:419
+#: misc/builtin_stuff.cc:440
 #, kde-format
 msgid "Draw Projective Shadow"
 msgstr "Σχεδίαση σκιάς προβολής"
 
-#: misc/builtin_stuff.cc:420
+#: misc/builtin_stuff.cc:441
 #, kde-format
 msgid ""
 "The shadow of an object with a given light source and projection plane "
@@ -1909,184 +2007,184 @@ msgstr ""
 "Η σκιά ενός αντικειμένου με δοσμένη την πηγή του φωτός και ένα επίπεδο "
 "προβολής (ορισμένο με μια ευθεία)"
 
-#: misc/builtin_stuff.cc:434
+#: misc/builtin_stuff.cc:455
 #, kde-format
 msgid "Asymptotes of a Hyperbola"
 msgstr "Ασύμπτωτες μιας υπερβολής"
 
-#: misc/builtin_stuff.cc:435
+#: misc/builtin_stuff.cc:456
 #, kde-format
 msgid "The two asymptotes of a hyperbola."
 msgstr "Οι δύο ασύμπτωτες μιας υπερβολής."
 
-#: misc/builtin_stuff.cc:449
+#: misc/builtin_stuff.cc:470
 #, kde-format
 msgid "Triangle by Its Vertices"
 msgstr "Τρίγωνο από τις κορυφές του"
 
-#: misc/builtin_stuff.cc:450
+#: misc/builtin_stuff.cc:471
 #, kde-format
 msgid "Construct a triangle given its three vertices."
 msgstr "Κατασκευή ενός τριγώνου με δοσμένες τις τρεις κορυφές του."
 
-#: misc/builtin_stuff.cc:476
+#: misc/builtin_stuff.cc:497
 #, kde-format
 msgid "Convex Hull"
 msgstr "Κυρτό σχήμα"
 
-#: misc/builtin_stuff.cc:477
+#: misc/builtin_stuff.cc:498
 #, kde-format
 msgid "A polygon that corresponds to the convex hull of another polygon"
 msgstr "Ένα πολύγωνο που αντιστοιχεί στο κυρτό σχήμα κάποιου άλλου πολυγώνου"
 
-#: misc/builtin_stuff.cc:487
+#: misc/builtin_stuff.cc:508
 #, kde-format
 msgid "Bézier Quadratic by its Control Points"
 msgstr "Τετραγωνική καμπύλη Bezier με τα σημεία ελέγχου"
 
-#: misc/builtin_stuff.cc:488
+#: misc/builtin_stuff.cc:509
 #, kde-format
 msgid "Construct a Bézier quadratic given its three control points."
 msgstr "Κατασκευή μιας τετραγωνικής Bezier με δοσμένα τρία σημεία."
 
-#: misc/builtin_stuff.cc:494
+#: misc/builtin_stuff.cc:515
 #, kde-format
 msgid "Bézier Cubic by its Control Points"
 msgstr "Κυβική καμπύλη Bezier με τα σημεία ελέγχου"
 
-#: misc/builtin_stuff.cc:495
+#: misc/builtin_stuff.cc:516
 #, kde-format
 msgid "Construct a Bézier cubic given its four control points."
 msgstr "Κατασκευή μιας κυβικής καμπύλης με δοσμένα τέσσερα σημεία."
 
-#: misc/builtin_stuff.cc:505
+#: misc/builtin_stuff.cc:526
 #, kde-format
 msgid "Rational Bézier Quadratic by its Control Points"
 msgstr "Rational καμπύλη Bezier με τα σημεία ελέγχου"
 
-#: misc/builtin_stuff.cc:506
+#: misc/builtin_stuff.cc:527
 #, kde-format
 msgid "Construct a Rational Bézier quadratic given its three control points."
 msgstr "Κατασκευή μιας Rational Bezier με δοσμένrα τρία σημεία."
 
-#: misc/builtin_stuff.cc:512
+#: misc/builtin_stuff.cc:533
 #, kde-format
 msgid "Rational Bézier Cubic by its Control Points"
 msgstr "Κυβική rational Bezier με τα σημεία ελέγχου"
 
-#: misc/builtin_stuff.cc:513
+#: misc/builtin_stuff.cc:534
 #, kde-format
 msgid "Construct a Rational Bézier cubic given its four control points."
 msgstr "Κατασκευή μιας Rational κυβικής Bezier με δοσμένrα τέσσερα σημεία."
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Parallel Test"
 msgstr "Έλεγχος παραλληλότητας"
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Test whether two given lines are parallel"
 msgstr "Ελέγχει αν δύο δοσμένες ευθείες είναι παράλληλες"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Orthogonal Test"
 msgstr "Ορθογώνιος έλεγχος"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Test whether two given lines are orthogonal"
 msgstr "Ελέγχει αν δύο δοσμένες ευθείες σχηματίζουν ορθή γωνία"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Collinear Test"
 msgstr "Συνευθειακός έλεγχος"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Test whether three given points are collinear"
 msgstr "Ελέγχει αν τρία δοσμένα σημεία είναι συνευθειακά"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Contains Test"
 msgstr "Έλεγχος περιεχόμενου"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Test whether a given curve contains a given point"
 msgstr "Έλεγχος αν μια δοσμένη καμπύλη περιέχει ένα δοσμένο σημείο"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "In Polygon Test"
 msgstr "Έλεγχος εντός πολυγώνου"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "Test whether a given polygon contains a given point"
 msgstr "Ελέγχει αν ένα δοσμένο πολύγωνο περιέχει ένα δοσμένο σημείο"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Convex Polygon Test"
 msgstr "Έλεγχος κυρτού σχήματος"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Test whether a given polygon is convex"
 msgstr "Ελέγχει αν ένα δοσμένο πολύγωνο είναι κυρτό"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Existence Test"
 msgstr "Έλεγχος ύπαρξης"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Test whether a given object is constructible"
 msgstr "Ελέγχει αν ένα δοσμένο αντικείμενο είναι κατασκευάσιμο"
 
-#: misc/builtin_stuff.cc:558
+#: misc/builtin_stuff.cc:579
 #, kde-format
 msgid "Distance Test"
 msgstr "Έλεγχος απόστασης"
 
-#: misc/builtin_stuff.cc:559
+#: misc/builtin_stuff.cc:580
 #, kde-format
 msgid ""
 "Test whether a given point have the same distance from a given point and "
 "from another given point"
 msgstr "Έλεγχος αν ένα δοσμένο σημείο ισαπέχει από δύο σημεία"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Vector Equality Test"
 msgstr "Έλεγχος ισότητας διανυσμάτων"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Test whether two vectors are equal"
 msgstr "Ελέγχει αν δύο διανύσματα είναι ίσα"
 
-#: misc/builtin_stuff.cc:583
+#: misc/builtin_stuff.cc:604
 #, kde-format
 msgid "Point Projection"
 msgstr "Προβολή σημείου"
 
-#: misc/builtin_stuff.cc:584
+#: misc/builtin_stuff.cc:605
 #, kde-format
 msgid "Project a point on a line"
 msgstr "Προβολή σημείου πάνω σε γραμμή"
 
-#: misc/builtin_stuff.cc:612 modes/popup/scriptactionsprovider.cc:54
+#: misc/builtin_stuff.cc:633 modes/popup/scriptactionsprovider.cc:54
 #, kde-format
 msgid "Python Script"
 msgstr "Σενάριο Python"
 
-#: misc/builtin_stuff.cc:612
+#: misc/builtin_stuff.cc:633
 #, kde-format
 msgid "Construct a new Python script."
 msgstr "Κατασκευή ενός νέου σεναρίου Python."
@@ -2694,7 +2792,7 @@ msgid "Intersect with this cubic"
 msgstr "Τομή με αυτή την κυβική καμπύλη"
 
 #: misc/special_constructors.cc:1688 misc/special_constructors.cc:1689
-#: objects/intersection_types.cc:443 objects/intersection_types.cc:444
+#: objects/intersection_types.cc:485 objects/intersection_types.cc:486
 msgid "Intersect with this circle"
 msgstr "Τομή με αυτόν τον κύκλο"
 
@@ -3663,7 +3761,7 @@ msgid "Control polygon"
 msgstr "Πολύγωνο ελέγχου"
 
 #: objects/bezier_imp.cc:121 objects/bezier_imp.cc:410
-#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:284
+#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:243
 #: objects/locus_imp.cc:93
 msgid "Cartesian Equation"
 msgstr "Καρτεσιανή εξίσωση"
@@ -4367,50 +4465,109 @@ msgstr "Εναλλαγή ριζικών ευθειών"
 msgid "Switch Conic Radical Lines"
 msgstr "Εναλλαγή κωνικών ριζικών ευθειών"
 
-#: objects/cubic_imp.cc:346
+#: objects/cubic_imp.cc:196
+#, kde-format
+msgid "Reducible cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:199
+#, kde-format
+msgid "Singular cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:201
+#, kde-format
+msgid "One circuit cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:244
+msgid "Cubic type"
+msgstr ""
+
+#: objects/cubic_imp.cc:245
+msgid "Hessian Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:246
+#, fuzzy
+#| msgid "Compute the inversion of this arc"
+msgid "Compute invariants S and J"
+msgstr "Υπολογισμός της αντιστροφής αυτού του τόξου"
+
+#: objects/cubic_imp.cc:247
+msgid "Compute number of real components (if nonsingular)"
+msgstr ""
+
+#: objects/cubic_imp.cc:248
+msgid "Hesse network Degenerate Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:249
+msgid "Line through real flexes"
+msgstr ""
+
+#: objects/cubic_imp.cc:344
 msgid "cubic curve"
 msgstr "κυβική καμπύλη"
 
-#: objects/cubic_imp.cc:347
+#: objects/cubic_imp.cc:345
 msgid "Select this cubic curve"
 msgstr "Επιλέξτε αυτή την κυβική καμπύλη"
 
-#: objects/cubic_imp.cc:348
+#: objects/cubic_imp.cc:346
 #, kde-format
 msgid "Select cubic curve %1"
 msgstr "Επιλέξτε την κυβική καμπύλη %1"
 
-#: objects/cubic_imp.cc:349
+#: objects/cubic_imp.cc:347
 msgid "Remove a Cubic Curve"
 msgstr "Αφαίρεση μιας κυβικής καμπύλης"
 
-#: objects/cubic_imp.cc:350
+#: objects/cubic_imp.cc:348
 msgid "Add a Cubic Curve"
 msgstr "Προσθήκη μιας κυβικής καμπύλης"
 
-#: objects/cubic_imp.cc:351
+#: objects/cubic_imp.cc:349
 msgid "Move a Cubic Curve"
 msgstr "Μετακίνηση μιας κυβικής καμπύλης"
 
-#: objects/cubic_imp.cc:352
+#: objects/cubic_imp.cc:350
 msgid "Attach to this cubic curve"
 msgstr "Σύνδεση σε αυτή την κυβική καμπύλη"
 
-#: objects/cubic_imp.cc:353
+#: objects/cubic_imp.cc:351
 msgid "Show a Cubic Curve"
 msgstr "Εμφάνιση μιας κυβικής καμπύλης"
 
-#: objects/cubic_imp.cc:354
+#: objects/cubic_imp.cc:352
 msgid "Hide a Cubic Curve"
 msgstr "Απόκρυψη μιας κυβικής καμπύλης"
 
-#: objects/cubic_type.cc:11
+#: objects/cubic_type.cc:12
 msgid "Construct a cubic curve through this point"
 msgstr "Κατασκευή μιας κυβικής καμπύλης διαμέσου αυτού του σημείου"
 
-#: objects/cubic_type.cc:12
+#: objects/cubic_type.cc:13
 msgid "Select a point for the new cubic to go through..."
 msgstr "Επιλέξτε ένα σημείο από το οποίο θα περνά η νέα κυβική καμπύλη..."
+
+#: objects/cubic_type.cc:196
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as the interpolation parameter"
+msgstr "Επιλέξτε έναν αριθμό/μήκος ως x συντεταγμένη του σημείου..."
+
+#: objects/cubic_type.cc:349
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as a coefficient of the curve..."
+msgstr "Επιλέξτε έναν αριθμό/μήκος ως x συντεταγμένη του σημείου..."
+
+#: objects/cubic_type.cc:350
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as b coefficient of the curve..."
+msgstr "Επιλέξτε έναν αριθμό/μήκος ως x συντεταγμένη του σημείου..."
 
 #: objects/curve_imp.cc:18
 msgid "curve"
@@ -4460,11 +4617,11 @@ msgstr "Πιθανότατα υπερβατική καμπύλη"
 msgid "Already computed intersection point"
 msgstr "Ήδη υπολογισμένο το σημείο τομής"
 
-#: objects/intersection_types.cc:372
+#: objects/intersection_types.cc:414
 msgid "Intersect with this cubic curve"
 msgstr "Τομή με αυτή την κυβική καμπύλη"
 
-#: objects/intersection_types.cc:526
+#: objects/intersection_types.cc:568
 msgid "Intersect with this arc"
 msgstr "Τομή με αυτό το τόξο"
 

@@ -1,6 +1,6 @@
 # Translation of kig.po to Slovenian
 # Copyright (C) 2003,2004, 2006 Free Software Foundation, Inc.
-# $Id$
+# $Id: kig.po 1756745 2027-01-01 01:47:10Z scripty $
 # $Source$
 #
 # Jure Repinc <jlp@holodeck1.com>, 2003, 2004, 2006.
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"POT-Creation-Date: 2027-01-01 00:55+0000\n"
 "PO-Revision-Date: 2024-03-25 06:35+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -71,6 +71,45 @@ msgid "Select the segment whose length gives the diameter of the new circle..."
 msgstr "Izberite daljico, ki bo določala premer nove krožnice ..."
 
 #, kde-format
+msgid "Cubic-Tangent Other Intersection"
+msgstr ""
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the other intersection of a tangent to a cubic"
+msgstr "Ustvari vodilko te stožnice"
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the intersection to this cubic"
+msgstr "Ustvari vodilko te stožnice"
+
+#, fuzzy, kde-format
+#| msgid "Compute the inversion of this line"
+msgid "Construct the intersection to this tangent line"
+msgstr "Izračunaj inverzijo te premice"
+
+#, fuzzy, kde-format
+#| msgid "Construct a vector to this point"
+msgid "Construct the intersection related to this tangent point"
+msgstr "Ustvari vektor do te točke"
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the cubic for the intersection point..."
+msgstr "Izberite drugi mnogokotnik za presek ..."
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the line for the intersection point..."
+msgstr "Izberite drugi mnogokotnik za presek ..."
+
+#, fuzzy, kde-format
+#| msgid "Select the point to invert..."
+msgid "Select the point of tangency..."
+msgstr "Izberite točko za inverzijo ..."
+
+#, kde-format
 msgid "Equilateral Triangle"
 msgstr "Enakostranični trikotnik"
 
@@ -89,6 +128,26 @@ msgstr "Evoluta krivulje"
 #, kde-format
 msgid "Evolute of this curve"
 msgstr "Evoluta te krivulje"
+
+#, fuzzy, kde-format
+#| msgid "Reflect in Point"
+msgid "Real Inflection Points of Cubic"
+msgstr "Zrcali skozi točko"
+
+#, fuzzy, kde-format
+#| msgid "Construct the golden ratio point of this segment"
+msgid "Construct the three real inflection points of a generic cubic"
+msgstr "Konstruiraj točko zlatega reza te daljice"
+
+#, fuzzy, kde-format
+#| msgid "Construct the radical lines of this conic"
+msgid "Construct the three real flexes of this cubic"
+msgstr "Ustvari potenčne premice te stožnice"
+
+#, fuzzy, kde-format
+#| msgid "Select the conic of which you want to construct the directrix..."
+msgid "Select the cubic of which to construct the inflection points..."
+msgstr "Izberite stožnico, za katero želite ustvariti vodilko ..."
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1194,121 +1253,121 @@ msgid "Cu&bics"
 msgstr "Ku&bnice"
 
 #. i18n: ectx: Menu (new_bezier)
-#: kig/kigpartui.rc:124
+#: kig/kigpartui.rc:127
 #, kde-format
 msgid "&Bézier curves"
 msgstr "&Bézierove krivulje"
 
 #. i18n: ectx: Menu (new_angle)
-#: kig/kigpartui.rc:134
+#: kig/kigpartui.rc:137
 #, kde-format
 msgid "&Angles"
 msgstr "K&oti"
 
 #. i18n: ectx: Menu (new_transformation)
-#: kig/kigpartui.rc:139
+#: kig/kigpartui.rc:142
 #, kde-format
 msgid "&Transformations"
 msgstr "P&reoblikovanja"
 
 #. i18n: ectx: Menu (new_differentialgeometry)
-#: kig/kigpartui.rc:157
+#: kig/kigpartui.rc:160
 #, kde-format
 msgid "&Differential geometry"
 msgstr "&Diferencialna geometrija"
 
 #. i18n: ectx: Menu (new_test)
-#: kig/kigpartui.rc:164
+#: kig/kigpartui.rc:167
 #, kde-format
 msgid "T&ests"
 msgstr "Pr&eizkusi"
 
 #. i18n: ectx: Menu (new_other)
-#: kig/kigpartui.rc:175
+#: kig/kigpartui.rc:178
 #, kde-format
 msgid "&Other"
 msgstr "Drug&o"
 
 #. i18n: ectx: Menu (types)
-#: kig/kigpartui.rc:189
+#: kig/kigpartui.rc:192
 #, kde-format
 msgid "&Types"
 msgstr "Vrs&te"
 
 #. i18n: ectx: Menu (tools)
-#: kig/kigpartui.rc:194
+#: kig/kigpartui.rc:197
 #, kde-format
 msgid "&Tools"
 msgstr "O&rodja"
 
 #. i18n: ectx: ToolBar (mainToolBar)
-#: kig/kigpartui.rc:207 kig/kigui.rc:24
+#: kig/kigpartui.rc:210 kig/kigui.rc:24
 #, kde-format
 msgid "Main Toolbar"
 msgstr "Glavna orodna vrstica"
 
 #. i18n: ectx: ToolBar (points_toolbar)
-#: kig/kigpartui.rc:221
+#: kig/kigpartui.rc:224
 #, kde-format
 msgid "Points"
 msgstr "Točke"
 
 #. i18n: ectx: ToolBar (line_toolbar)
-#: kig/kigpartui.rc:232
+#: kig/kigpartui.rc:235
 #, kde-format
 msgid "Lines"
 msgstr "Premice"
 
 #. i18n: ectx: ToolBar (vectseg_toolbar)
-#: kig/kigpartui.rc:242
+#: kig/kigpartui.rc:245
 #, kde-format
 msgid "Vectors && Segments"
 msgstr "Vektorji in daljice"
 
 #. i18n: ectx: ToolBar (circle_toolbar)
-#: kig/kigpartui.rc:250
+#: kig/kigpartui.rc:253
 #, kde-format
 msgid "Circles && Arcs"
 msgstr "Krožnice in loki"
 
 #. i18n: ectx: ToolBar (conic_toolbar)
-#: kig/kigpartui.rc:258
+#: kig/kigpartui.rc:261
 #, kde-format
 msgid "Conics"
 msgstr "Stožnice"
 
 #. i18n: ectx: ToolBar (bezier_toolbar)
-#: kig/kigpartui.rc:267
+#: kig/kigpartui.rc:270
 #, kde-format
 msgid "Bézier Curves"
 msgstr "Bézierove krivulje"
 
 #. i18n: ectx: ToolBar (angles_toolbar)
-#: kig/kigpartui.rc:277
+#: kig/kigpartui.rc:280
 #, kde-format
 msgid "Angles"
 msgstr "Koti"
 
 #. i18n: ectx: ToolBar (transformation_toolbar)
-#: kig/kigpartui.rc:282
+#: kig/kigpartui.rc:285
 #, kde-format
 msgid "Transformations"
 msgstr "Preoblikovanja"
 
 #. i18n: ectx: ToolBar (tests_toolbar)
-#: kig/kigpartui.rc:296
+#: kig/kigpartui.rc:299
 #, kde-format
 msgid "Tests"
 msgstr "Preizkusi"
 
 #. i18n: ectx: ToolBar (rest_toolbar)
-#: kig/kigpartui.rc:308
+#: kig/kigpartui.rc:311
 #, kde-format
 msgid "Other Objects"
 msgstr "Drugi predmeti"
 
 #. i18n: ectx: ToolBar (view_toolbar)
-#: kig/kigpartui.rc:316
+#: kig/kigpartui.rc:319
 #, kde-format
 msgid "View"
 msgstr "Pogled"
@@ -1589,227 +1648,262 @@ msgstr "Kubična funkcija s štirimi točkami"
 msgid "A cubic function through four points"
 msgstr "Kubična funkcija določena s štirimi točkami"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:216
+#, kde-format
+msgid "Cubic-cubic weighted interpolation by numeric label"
+msgstr ""
+
+#: misc/builtin_stuff.cc:217
+#, kde-format
+msgid "A cubic interpolating two other cubics"
+msgstr ""
+
+#: misc/builtin_stuff.cc:223
+#, fuzzy, kde-format
+#| msgid "Cubic Curve by Nine Points"
+msgid "Elliptic curve by two points"
+msgstr "Kubična krivulja z devetimi točkami"
+
+#: misc/builtin_stuff.cc:224
+#, fuzzy, kde-format
+#| msgid "A cubic curve constructed through nine points"
+msgid "An elliptic curve in Weierstrass form through two given points"
+msgstr "Kubična krivulja določena z devetimi točkami"
+
+#: misc/builtin_stuff.cc:230
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid "Elliptic curve by two numeric labels"
+msgstr "Točka, katere koordinate podajata dve številčni oznaki"
+
+#: misc/builtin_stuff.cc:231
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid ""
+"An elliptic curve in Weierstrass form, parameters given by two numeric labels"
+msgstr "Točka, katere koordinate podajata dve številčni oznaki"
+
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "Directrix of a Conic"
 msgstr "Vodilka stožnice"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "The directrix line of a conic."
 msgstr "Premica vodilka stožnice."
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "Angle by Three Points"
 msgstr "Kot s tremi točkami"
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "An angle defined by three points"
 msgstr "Kot določen s tremi točkami"
 
-#: misc/builtin_stuff.cc:224
+#: misc/builtin_stuff.cc:245
 #, kde-format
 msgid "Equilateral Hyperbola by Four Points"
 msgstr "Enakostranična hiperbola s štirimi točkami"
 
-#: misc/builtin_stuff.cc:225
+#: misc/builtin_stuff.cc:246
 #, kde-format
 msgid "An equilateral hyperbola constructed through four points"
 msgstr "Enakostranična hiperbola določena s štirimi točkami"
 
-#: misc/builtin_stuff.cc:242
+#: misc/builtin_stuff.cc:263
 #, kde-format
 msgid "Construct the midpoint of this segment"
 msgstr "Ustvari razpolovišče te daljice"
 
-#: misc/builtin_stuff.cc:246 objects/line_imp.cc:114
+#: misc/builtin_stuff.cc:267 objects/line_imp.cc:114
 #, kde-format
 msgid "Mid Point"
 msgstr "Točka v sredini"
 
-#: misc/builtin_stuff.cc:246
+#: misc/builtin_stuff.cc:267
 #, kde-format
 msgid "The midpoint of a segment or two other points"
 msgstr "Razpolovišče daljice ali dveh ostalih točk"
 
-#: misc/builtin_stuff.cc:264
+#: misc/builtin_stuff.cc:285
 #, kde-format
 msgid "Construct the golden ratio point of this segment"
 msgstr "Konstruiraj točko zlatega reza te daljice"
 
-#: misc/builtin_stuff.cc:273 objects/line_imp.cc:115
+#: misc/builtin_stuff.cc:294 objects/line_imp.cc:115
 #, kde-format
 msgid "Golden Ratio Point"
 msgstr "Točka zlatega reza"
 
-#: misc/builtin_stuff.cc:274
+#: misc/builtin_stuff.cc:295
 #, kde-format
 msgid "The golden ratio point of a segment or two other points"
 msgstr "Točka zlatega reza daljice ali dveh ostalih točk"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Vector"
 msgstr "Vektor"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Construct a vector from two given points."
 msgstr "Ustvari vektor iz dveh danih točk."
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Vector Sum"
 msgstr "Vsota vektorjev"
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Construct the vector sum of two vectors."
 msgstr "Ustvari vektor, ki je vsota dveh vektorjev."
 
-#: misc/builtin_stuff.cc:290
+#: misc/builtin_stuff.cc:311
 #, kde-format
 msgid "Line by Vector"
 msgstr "Premica z vektorjem"
 
-#: misc/builtin_stuff.cc:291
+#: misc/builtin_stuff.cc:312
 #, kde-format
 msgid "Construct the line by a given vector though a given point."
 msgstr "Ustvari premico v smeri danega vektorja in skozi dano točko."
 
-#: misc/builtin_stuff.cc:297
+#: misc/builtin_stuff.cc:318
 #, kde-format
 msgid "Half-Line by Vector"
 msgstr "Poltrak z vektorjem"
 
-#: misc/builtin_stuff.cc:298
+#: misc/builtin_stuff.cc:319
 #, kde-format
 msgid "Construct the half-line by a given vector starting at given point."
 msgstr "Ustvari poltrak v smeri danega vektorja in začetkom v dani točki."
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Arc by Three Points"
 msgstr "Lok s tremi točkami"
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Construct an arc through three points."
 msgstr "Ustvari lok skozi tri točke."
 
-#: misc/builtin_stuff.cc:308
+#: misc/builtin_stuff.cc:329
 #, kde-format
 msgid "Conic Arc by Center and Three Points"
 msgstr "Stožčasti lok s središčem in tremi točkami"
 
-#: misc/builtin_stuff.cc:309
+#: misc/builtin_stuff.cc:330
 #, kde-format
 msgid "Construct a conic arc with given center through three points."
 msgstr "Ustvari stožčasti lok določen s središčem in tremi točkami."
 
-#: misc/builtin_stuff.cc:315
+#: misc/builtin_stuff.cc:336
 #, kde-format
 msgid "Conic Arc by Five Points"
 msgstr "Stožčasti lok s petimi točkami"
 
-#: misc/builtin_stuff.cc:316
+#: misc/builtin_stuff.cc:337
 #, kde-format
 msgid "Construct a conic arc through five points."
 msgstr "Ustvari stožčasti lok skozi pet točk."
 
-#: misc/builtin_stuff.cc:322
+#: misc/builtin_stuff.cc:343
 #, kde-format
 msgid "Arc by Center, Angle && Point"
 msgstr "Lok s središčem, kotom in točko"
 
-#: misc/builtin_stuff.cc:323
+#: misc/builtin_stuff.cc:344
 #, kde-format
 msgid ""
 "Construct an arc by its center and a given angle, starting at a given point"
 msgstr "Ustvari lok s središčem in danim kotom, ki se začne v dani točki"
 
-#: misc/builtin_stuff.cc:330
+#: misc/builtin_stuff.cc:351
 #, kde-format
 msgid "Parabola by Directrix && Focus"
 msgstr "Parabola z vodilko in goriščem"
 
-#: misc/builtin_stuff.cc:331
+#: misc/builtin_stuff.cc:352
 #, kde-format
 msgid "A parabola defined by its directrix and focus"
 msgstr "Parabola, določena s svojo vodilko in goriščem"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "Translate"
 msgstr "Premakni"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "The translation of an object by a vector"
 msgstr "Premik predmeta za nek vektor"
 
-#: misc/builtin_stuff.cc:354
+#: misc/builtin_stuff.cc:375
 #, kde-format
 msgid "Reflect in Point"
 msgstr "Zrcali skozi točko"
 
-#: misc/builtin_stuff.cc:355
+#: misc/builtin_stuff.cc:376
 #, kde-format
 msgid "An object reflected in a point"
 msgstr "Zrcaljenje predmeta skozi točko"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "Reflect in Line"
 msgstr "Zrcali čez premico"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "An object reflected in a line"
 msgstr "Zrcaljenje predmeta čez premico"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "Rotate"
 msgstr "Zavrti"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "An object rotated by an angle around a point"
 msgstr "Vrtenje predmeta okoli točke za nek kot"
 
-#: misc/builtin_stuff.cc:369
+#: misc/builtin_stuff.cc:390
 #, kde-format
 msgid "Scale"
 msgstr "Umeri"
 
-#: misc/builtin_stuff.cc:370
+#: misc/builtin_stuff.cc:391
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of a segment"
 msgstr ""
 "Povečaj ali zmanjšaj predmet čez točko za razmerje dano z dolžino daljice"
 
-#: misc/builtin_stuff.cc:376
+#: misc/builtin_stuff.cc:397
 #, kde-format
 msgid "Scale over Line"
 msgstr "Umeri čez premico"
 
-#: misc/builtin_stuff.cc:377
+#: misc/builtin_stuff.cc:398
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of a segment"
 msgstr ""
 "Povečaj ali zmanjšaj predmet čez premico za razmerje dano z dolžino daljice"
 
-#: misc/builtin_stuff.cc:383
+#: misc/builtin_stuff.cc:404
 #, kde-format
 msgid "Scale (ratio given by two segments)"
 msgstr "Umeri (razmerje dano z dvema daljicama)"
 
-#: misc/builtin_stuff.cc:384
+#: misc/builtin_stuff.cc:405
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of two "
@@ -1818,12 +1912,12 @@ msgstr ""
 "Povečaj ali zmanjšaj predmet čez točko za razmerje dano z dolžinama dveh "
 "daljic"
 
-#: misc/builtin_stuff.cc:390
+#: misc/builtin_stuff.cc:411
 #, kde-format
 msgid "Scale over Line (ratio given by two segments)"
 msgstr "Umeri čez premico (razmerje dano z dvema daljicama)"
 
-#: misc/builtin_stuff.cc:391
+#: misc/builtin_stuff.cc:412
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of two "
@@ -1832,12 +1926,12 @@ msgstr ""
 "Povečaj ali zmanjšaj predmet čez premico za razmerje dano z dolžinama dveh "
 "daljic"
 
-#: misc/builtin_stuff.cc:397
+#: misc/builtin_stuff.cc:418
 #, kde-format
 msgid "Apply Similitude"
 msgstr "Uveljavi podobnost"
 
-#: misc/builtin_stuff.cc:398
+#: misc/builtin_stuff.cc:419
 #, kde-format
 msgid ""
 "Apply a similitude to an object (the sequence of a scaling and rotation "
@@ -1845,12 +1939,12 @@ msgid ""
 msgstr ""
 "Uveljavi podobnost predmeta z zaporedjem umerjanja in vrtenja okrog središča"
 
-#: misc/builtin_stuff.cc:404
+#: misc/builtin_stuff.cc:425
 #, kde-format
 msgid "Harmonic Homology"
 msgstr "Harmonična homologija"
 
-#: misc/builtin_stuff.cc:405
+#: misc/builtin_stuff.cc:426
 #, kde-format
 msgid ""
 "The harmonic homology with a given center and a given axis (this is a "
@@ -1859,12 +1953,12 @@ msgstr ""
 "Harmonična homologija z danim središčem in dano osjo (to je projekcijska "
 "transformacija)"
 
-#: misc/builtin_stuff.cc:419
+#: misc/builtin_stuff.cc:440
 #, kde-format
 msgid "Draw Projective Shadow"
 msgstr "Izriši senco projekcije"
 
-#: misc/builtin_stuff.cc:420
+#: misc/builtin_stuff.cc:441
 #, kde-format
 msgid ""
 "The shadow of an object with a given light source and projection plane "
@@ -1873,186 +1967,186 @@ msgstr ""
 "Senca predmeta za dan izvor svetlobe in ravnino projekcije (določene s "
 "premico)"
 
-#: misc/builtin_stuff.cc:434
+#: misc/builtin_stuff.cc:455
 #, kde-format
 msgid "Asymptotes of a Hyperbola"
 msgstr "Asimptoti hiperbole"
 
-#: misc/builtin_stuff.cc:435
+#: misc/builtin_stuff.cc:456
 #, kde-format
 msgid "The two asymptotes of a hyperbola."
 msgstr "Dve asimptoti hiperbole."
 
-#: misc/builtin_stuff.cc:449
+#: misc/builtin_stuff.cc:470
 #, kde-format
 msgid "Triangle by Its Vertices"
 msgstr "Trikotnik z danimi oglišči"
 
-#: misc/builtin_stuff.cc:450
+#: misc/builtin_stuff.cc:471
 #, kde-format
 msgid "Construct a triangle given its three vertices."
 msgstr "Ustvari trikotnik iz njegovih treh oglišč."
 
-#: misc/builtin_stuff.cc:476
+#: misc/builtin_stuff.cc:497
 #, kde-format
 msgid "Convex Hull"
 msgstr "Konveksna ogrinjača"
 
-#: misc/builtin_stuff.cc:477
+#: misc/builtin_stuff.cc:498
 #, kde-format
 msgid "A polygon that corresponds to the convex hull of another polygon"
 msgstr "Mnogokotnik, ki ustreza konveksni ogrinjači drugega mnogokotnika"
 
-#: misc/builtin_stuff.cc:487
+#: misc/builtin_stuff.cc:508
 #, kde-format
 msgid "Bézier Quadratic by its Control Points"
 msgstr "Bézierova kvadratnica z nadzornimi točkami"
 
-#: misc/builtin_stuff.cc:488
+#: misc/builtin_stuff.cc:509
 #, kde-format
 msgid "Construct a Bézier quadratic given its three control points."
 msgstr "Ustvari Bézierovo kvadratnico z danimi tremi nadzornimi točkami."
 
-#: misc/builtin_stuff.cc:494
+#: misc/builtin_stuff.cc:515
 #, kde-format
 msgid "Bézier Cubic by its Control Points"
 msgstr "Bézierova kubnica z nadzornimi točkami"
 
-#: misc/builtin_stuff.cc:495
+#: misc/builtin_stuff.cc:516
 #, kde-format
 msgid "Construct a Bézier cubic given its four control points."
 msgstr "Ustvari Bézierovo kubnico z danimi štirimi nadzornimi točkami."
 
-#: misc/builtin_stuff.cc:505
+#: misc/builtin_stuff.cc:526
 #, kde-format
 msgid "Rational Bézier Quadratic by its Control Points"
 msgstr "Racionalna Bézierova kvadratnica z nadzornimi točkami"
 
-#: misc/builtin_stuff.cc:506
+#: misc/builtin_stuff.cc:527
 #, kde-format
 msgid "Construct a Rational Bézier quadratic given its three control points."
 msgstr ""
 "Ustvari racionalno Bézierovo kvadratnico z danimi tremi nadzornimi točkami."
 
-#: misc/builtin_stuff.cc:512
+#: misc/builtin_stuff.cc:533
 #, kde-format
 msgid "Rational Bézier Cubic by its Control Points"
 msgstr "Racionalna Bézierova kubnica z nadzornimi točkami"
 
-#: misc/builtin_stuff.cc:513
+#: misc/builtin_stuff.cc:534
 #, kde-format
 msgid "Construct a Rational Bézier cubic given its four control points."
 msgstr ""
 "Ustvari racionalno Bézierovo kubnico z danimi štirimi nadzornimi točkami."
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Parallel Test"
 msgstr "Preizkus vzporednice"
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Test whether two given lines are parallel"
 msgstr "Preizkusi, ali sta dve dani premici vzporedni"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Orthogonal Test"
 msgstr "Preizkus pravokotnice"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Test whether two given lines are orthogonal"
 msgstr "Preveri, če sta dve dani premici pravokotni"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Collinear Test"
 msgstr "Preizkus kolinearnosti"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Test whether three given points are collinear"
 msgstr "Preizkusi, če so tri dane točke kolinearne"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Contains Test"
 msgstr "Preizkus vsebnosti"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Test whether a given curve contains a given point"
 msgstr "Preizkusi, če dana krivulja vsebuje dano točko"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "In Polygon Test"
 msgstr "Preizkus vsebnosti v mnogokotniku"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "Test whether a given polygon contains a given point"
 msgstr "Preizkusi, če dan mnogokotnik vsebuje dano točko"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Convex Polygon Test"
 msgstr "Preizkus konveksnosti mnogokotnika"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Test whether a given polygon is convex"
 msgstr "Preizkusi, če je dan mnogokotnik konveksen"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Existence Test"
 msgstr "Preizkus obstoja"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Test whether a given object is constructible"
 msgstr "Preizkusi, če je mogoče ustvariti dan predmet"
 
-#: misc/builtin_stuff.cc:558
+#: misc/builtin_stuff.cc:579
 #, kde-format
 msgid "Distance Test"
 msgstr "Preizkus oddaljenosti"
 
-#: misc/builtin_stuff.cc:559
+#: misc/builtin_stuff.cc:580
 #, kde-format
 msgid ""
 "Test whether a given point have the same distance from a given point and "
 "from another given point"
 msgstr "Preizkusi, če je neka točka enako oddaljena od ene in druge dane točke"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Vector Equality Test"
 msgstr "Enakost vektorjev"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Test whether two vectors are equal"
 msgstr "Preizkusi, če sta dva vektorja enaka"
 
-#: misc/builtin_stuff.cc:583
+#: misc/builtin_stuff.cc:604
 #, kde-format
 msgid "Point Projection"
 msgstr "Projekcija točke"
 
-#: misc/builtin_stuff.cc:584
+#: misc/builtin_stuff.cc:605
 #, kde-format
 msgid "Project a point on a line"
 msgstr "Projiciraj točko na premico"
 
-#: misc/builtin_stuff.cc:612 modes/popup/scriptactionsprovider.cc:54
+#: misc/builtin_stuff.cc:633 modes/popup/scriptactionsprovider.cc:54
 #, kde-format
 msgid "Python Script"
 msgstr "Skript v Pythonu"
 
-#: misc/builtin_stuff.cc:612
+#: misc/builtin_stuff.cc:633
 #, kde-format
 msgid "Construct a new Python script."
 msgstr "Ustvari nov skript v Pythonu."
@@ -2651,7 +2745,7 @@ msgid "Intersect with this cubic"
 msgstr "Presečišče s to kubnico"
 
 #: misc/special_constructors.cc:1688 misc/special_constructors.cc:1689
-#: objects/intersection_types.cc:443 objects/intersection_types.cc:444
+#: objects/intersection_types.cc:485 objects/intersection_types.cc:486
 msgid "Intersect with this circle"
 msgstr "Presečišče s to krožnico"
 
@@ -3614,7 +3708,7 @@ msgid "Control polygon"
 msgstr "Nadzorni mnogokotnik"
 
 #: objects/bezier_imp.cc:121 objects/bezier_imp.cc:410
-#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:284
+#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:243
 #: objects/locus_imp.cc:93
 msgid "Cartesian Equation"
 msgstr "Kartezična enačba"
@@ -4309,50 +4403,109 @@ msgstr "Preklopi potenčni premici"
 msgid "Switch Conic Radical Lines"
 msgstr "Preklopi potenčni premici stožnic"
 
-#: objects/cubic_imp.cc:346
+#: objects/cubic_imp.cc:196
+#, kde-format
+msgid "Reducible cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:199
+#, kde-format
+msgid "Singular cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:201
+#, kde-format
+msgid "One circuit cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:244
+msgid "Cubic type"
+msgstr ""
+
+#: objects/cubic_imp.cc:245
+msgid "Hessian Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:246
+#, fuzzy
+#| msgid "Compute the inversion of this arc"
+msgid "Compute invariants S and J"
+msgstr "Izračunaj inverzijo tega loka"
+
+#: objects/cubic_imp.cc:247
+msgid "Compute number of real components (if nonsingular)"
+msgstr ""
+
+#: objects/cubic_imp.cc:248
+msgid "Hesse network Degenerate Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:249
+msgid "Line through real flexes"
+msgstr ""
+
+#: objects/cubic_imp.cc:344
 msgid "cubic curve"
 msgstr "kubična krivulja"
 
-#: objects/cubic_imp.cc:347
+#: objects/cubic_imp.cc:345
 msgid "Select this cubic curve"
 msgstr "Izberi to kubično krivuljo"
 
-#: objects/cubic_imp.cc:348
+#: objects/cubic_imp.cc:346
 #, kde-format
 msgid "Select cubic curve %1"
 msgstr "Izberi kubično krivuljo %1"
 
-#: objects/cubic_imp.cc:349
+#: objects/cubic_imp.cc:347
 msgid "Remove a Cubic Curve"
 msgstr "Odstrani kubično krivuljo"
 
-#: objects/cubic_imp.cc:350
+#: objects/cubic_imp.cc:348
 msgid "Add a Cubic Curve"
 msgstr "Dodaj kubično krivuljo"
 
-#: objects/cubic_imp.cc:351
+#: objects/cubic_imp.cc:349
 msgid "Move a Cubic Curve"
 msgstr "Premakni kubično krivuljo"
 
-#: objects/cubic_imp.cc:352
+#: objects/cubic_imp.cc:350
 msgid "Attach to this cubic curve"
 msgstr "Pripni na to kubično krivuljo"
 
-#: objects/cubic_imp.cc:353
+#: objects/cubic_imp.cc:351
 msgid "Show a Cubic Curve"
 msgstr "Pokaži kubično krivuljo"
 
-#: objects/cubic_imp.cc:354
+#: objects/cubic_imp.cc:352
 msgid "Hide a Cubic Curve"
 msgstr "Skrij kubično krivuljo"
 
-#: objects/cubic_type.cc:11
+#: objects/cubic_type.cc:12
 msgid "Construct a cubic curve through this point"
 msgstr "Ustvari kubično krivuljo skozi to točko"
 
-#: objects/cubic_type.cc:12
+#: objects/cubic_type.cc:13
 msgid "Select a point for the new cubic to go through..."
 msgstr "Izberite točko, skozi katero naj poteka nova kubnica ..."
+
+#: objects/cubic_type.cc:196
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as the interpolation parameter"
+msgstr "Izberite število/dolžino kot koordinato x točke ..."
+
+#: objects/cubic_type.cc:349
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as a coefficient of the curve..."
+msgstr "Izberite število/dolžino kot koordinato x točke ..."
+
+#: objects/cubic_type.cc:350
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as b coefficient of the curve..."
+msgstr "Izberite število/dolžino kot koordinato x točke ..."
 
 #: objects/curve_imp.cc:18
 msgid "curve"
@@ -4401,11 +4554,11 @@ msgstr "Morda transcendentna krivulja"
 msgid "Already computed intersection point"
 msgstr "Že izračunano presečišče"
 
-#: objects/intersection_types.cc:372
+#: objects/intersection_types.cc:414
 msgid "Intersect with this cubic curve"
 msgstr "Presečišče s to kubično krivuljo"
 
-#: objects/intersection_types.cc:526
+#: objects/intersection_types.cc:568
 msgid "Intersect with this arc"
 msgstr "Presečišče s tem lokom"
 

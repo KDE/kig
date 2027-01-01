@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"POT-Creation-Date: 2027-01-01 00:55+0000\n"
 "PO-Revision-Date: 2024-03-27 19:36+0100\n"
 "Last-Translator: Johannes Obermayr <johannesobermayr@gmx.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -77,6 +77,45 @@ msgstr ""
 "bestimmt ..."
 
 #, kde-format
+msgid "Cubic-Tangent Other Intersection"
+msgstr ""
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the other intersection of a tangent to a cubic"
+msgstr "Konstruiert die Leitlinie dieses Kegelschnittes"
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the intersection to this cubic"
+msgstr "Konstruiert die Leitlinie dieses Kegelschnittes"
+
+#, fuzzy, kde-format
+#| msgid "Compute the inversion of this line"
+msgid "Construct the intersection to this tangent line"
+msgstr "Die Umkehrung dieser Geraden berechnen"
+
+#, fuzzy, kde-format
+#| msgid "Construct a vector to this point"
+msgid "Construct the intersection related to this tangent point"
+msgstr "Einen Vektor zu diesem Punkt konstruieren"
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the cubic for the intersection point..."
+msgstr "Wählen Sie das zweite Polygon für die Schnittmenge ..."
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the line for the intersection point..."
+msgstr "Wählen Sie das zweite Polygon für die Schnittmenge ..."
+
+#, fuzzy, kde-format
+#| msgid "Select the point to invert..."
+msgid "Select the point of tangency..."
+msgstr "Wählen Sie den Punkt, der umgekehrt werden soll ..."
+
+#, kde-format
 msgid "Equilateral Triangle"
 msgstr "Gleichseitiges Dreieck"
 
@@ -95,6 +134,27 @@ msgstr "Krümmungsmittelpunktskurve einer Kurve"
 #, kde-format
 msgid "Evolute of this curve"
 msgstr "Krümmungsmittelpunktskurve dieser Kurve"
+
+#, fuzzy, kde-format
+#| msgid "Reflect in Point"
+msgid "Real Inflection Points of Cubic"
+msgstr "In einem Punkt spiegeln"
+
+#, fuzzy, kde-format
+#| msgid "Construct the golden ratio point of this segment"
+msgid "Construct the three real inflection points of a generic cubic"
+msgstr "Den goldenen Schnitt dieser Strecke konstruieren"
+
+#, fuzzy, kde-format
+#| msgid "Construct the radical lines of this conic"
+msgid "Construct the three real flexes of this cubic"
+msgstr "Konstruiert die Wurzellinien dieses Kegelschnittes"
+
+#, fuzzy, kde-format
+#| msgid "Select the conic of which you want to construct the directrix..."
+msgid "Select the cubic of which to construct the inflection points..."
+msgstr ""
+"Wählen Sie den Kegelschnitt, dessen Leitlinie Sie konstruieren möchten ..."
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1214,121 +1274,121 @@ msgid "Cu&bics"
 msgstr "Ku&bische Funktionen"
 
 #. i18n: ectx: Menu (new_bezier)
-#: kig/kigpartui.rc:124
+#: kig/kigpartui.rc:127
 #, kde-format
 msgid "&Bézier curves"
 msgstr "&Bézierkurven"
 
 #. i18n: ectx: Menu (new_angle)
-#: kig/kigpartui.rc:134
+#: kig/kigpartui.rc:137
 #, kde-format
 msgid "&Angles"
 msgstr "Win&kel"
 
 #. i18n: ectx: Menu (new_transformation)
-#: kig/kigpartui.rc:139
+#: kig/kigpartui.rc:142
 #, kde-format
 msgid "&Transformations"
 msgstr "&Transformationen"
 
 #. i18n: ectx: Menu (new_differentialgeometry)
-#: kig/kigpartui.rc:157
+#: kig/kigpartui.rc:160
 #, kde-format
 msgid "&Differential geometry"
 msgstr "&Differentialgeometrie"
 
 #. i18n: ectx: Menu (new_test)
-#: kig/kigpartui.rc:164
+#: kig/kigpartui.rc:167
 #, kde-format
 msgid "T&ests"
 msgstr "T&ests"
 
 #. i18n: ectx: Menu (new_other)
-#: kig/kigpartui.rc:175
+#: kig/kigpartui.rc:178
 #, kde-format
 msgid "&Other"
 msgstr "&Weitere"
 
 #. i18n: ectx: Menu (types)
-#: kig/kigpartui.rc:189
+#: kig/kigpartui.rc:192
 #, kde-format
 msgid "&Types"
 msgstr "&Typen"
 
 #. i18n: ectx: Menu (tools)
-#: kig/kigpartui.rc:194
+#: kig/kigpartui.rc:197
 #, kde-format
 msgid "&Tools"
 msgstr "E&xtras"
 
 #. i18n: ectx: ToolBar (mainToolBar)
-#: kig/kigpartui.rc:207 kig/kigui.rc:24
+#: kig/kigpartui.rc:210 kig/kigui.rc:24
 #, kde-format
 msgid "Main Toolbar"
 msgstr "Haupt-Werkzeugleiste"
 
 #. i18n: ectx: ToolBar (points_toolbar)
-#: kig/kigpartui.rc:221
+#: kig/kigpartui.rc:224
 #, kde-format
 msgid "Points"
 msgstr "Punkte"
 
 #. i18n: ectx: ToolBar (line_toolbar)
-#: kig/kigpartui.rc:232
+#: kig/kigpartui.rc:235
 #, kde-format
 msgid "Lines"
 msgstr "Linien"
 
 #. i18n: ectx: ToolBar (vectseg_toolbar)
-#: kig/kigpartui.rc:242
+#: kig/kigpartui.rc:245
 #, kde-format
 msgid "Vectors && Segments"
 msgstr "Vektoren && Strecken"
 
 #. i18n: ectx: ToolBar (circle_toolbar)
-#: kig/kigpartui.rc:250
+#: kig/kigpartui.rc:253
 #, kde-format
 msgid "Circles && Arcs"
 msgstr "Kreise && Kreisbögen"
 
 #. i18n: ectx: ToolBar (conic_toolbar)
-#: kig/kigpartui.rc:258
+#: kig/kigpartui.rc:261
 #, kde-format
 msgid "Conics"
 msgstr "Kegelschnitte"
 
 #. i18n: ectx: ToolBar (bezier_toolbar)
-#: kig/kigpartui.rc:267
+#: kig/kigpartui.rc:270
 #, kde-format
 msgid "Bézier Curves"
 msgstr "Bézierkurven"
 
 #. i18n: ectx: ToolBar (angles_toolbar)
-#: kig/kigpartui.rc:277
+#: kig/kigpartui.rc:280
 #, kde-format
 msgid "Angles"
 msgstr "Winkel"
 
 #. i18n: ectx: ToolBar (transformation_toolbar)
-#: kig/kigpartui.rc:282
+#: kig/kigpartui.rc:285
 #, kde-format
 msgid "Transformations"
 msgstr "Transformationen"
 
 #. i18n: ectx: ToolBar (tests_toolbar)
-#: kig/kigpartui.rc:296
+#: kig/kigpartui.rc:299
 #, kde-format
 msgid "Tests"
 msgstr "Tests"
 
 #. i18n: ectx: ToolBar (rest_toolbar)
-#: kig/kigpartui.rc:308
+#: kig/kigpartui.rc:311
 #, kde-format
 msgid "Other Objects"
 msgstr "Andere Objekte"
 
 #. i18n: ectx: ToolBar (view_toolbar)
-#: kig/kigpartui.rc:316
+#: kig/kigpartui.rc:319
 #, kde-format
 msgid "View"
 msgstr "Ansicht"
@@ -1630,208 +1690,245 @@ msgstr "Kubische Funktion mittels vier Punkten"
 msgid "A cubic function through four points"
 msgstr "Eine kubische Funktion durch vier Punkte"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:216
+#, kde-format
+msgid "Cubic-cubic weighted interpolation by numeric label"
+msgstr ""
+
+#: misc/builtin_stuff.cc:217
+#, kde-format
+msgid "A cubic interpolating two other cubics"
+msgstr ""
+
+#: misc/builtin_stuff.cc:223
+#, fuzzy, kde-format
+#| msgid "Cubic Curve by Nine Points"
+msgid "Elliptic curve by two points"
+msgstr "Kubische Kurve durch neun Punkte"
+
+#: misc/builtin_stuff.cc:224
+#, fuzzy, kde-format
+#| msgid "A cubic curve constructed through nine points"
+msgid "An elliptic curve in Weierstrass form through two given points"
+msgstr "Eine kubische Kurve konstruiert durch neun Punkte"
+
+#: misc/builtin_stuff.cc:230
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid "Elliptic curve by two numeric labels"
+msgstr ""
+"Ein Punkt, dessen Koordinaten durch zwei numerische Felder angegeben sind."
+
+#: misc/builtin_stuff.cc:231
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid ""
+"An elliptic curve in Weierstrass form, parameters given by two numeric labels"
+msgstr ""
+"Ein Punkt, dessen Koordinaten durch zwei numerische Felder angegeben sind."
+
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "Directrix of a Conic"
 msgstr "Leitlinie eines Kegelschnitts"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "The directrix line of a conic."
 msgstr "Die Leitlinie eines Kegelschnitts."
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "Angle by Three Points"
 msgstr "Winkel durch drei Punkte"
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "An angle defined by three points"
 msgstr "Ein Winkel definiert durch drei Punkte"
 
-#: misc/builtin_stuff.cc:224
+#: misc/builtin_stuff.cc:245
 #, kde-format
 msgid "Equilateral Hyperbola by Four Points"
 msgstr "Gleichseitige Hyperbel durch vier Punkte"
 
-#: misc/builtin_stuff.cc:225
+#: misc/builtin_stuff.cc:246
 #, kde-format
 msgid "An equilateral hyperbola constructed through four points"
 msgstr "Eine gleichseitige Hyperbel konstruiert durch vier Punkte"
 
-#: misc/builtin_stuff.cc:242
+#: misc/builtin_stuff.cc:263
 #, kde-format
 msgid "Construct the midpoint of this segment"
 msgstr "Den Mittelpunkt dieser Strecke konstruieren"
 
-#: misc/builtin_stuff.cc:246 objects/line_imp.cc:114
+#: misc/builtin_stuff.cc:267 objects/line_imp.cc:114
 #, kde-format
 msgid "Mid Point"
 msgstr "Mittelpunkt"
 
-#: misc/builtin_stuff.cc:246
+#: misc/builtin_stuff.cc:267
 #, kde-format
 msgid "The midpoint of a segment or two other points"
 msgstr "Mittelpunkt einer Strecke oder zweier Punkte"
 
-#: misc/builtin_stuff.cc:264
+#: misc/builtin_stuff.cc:285
 #, kde-format
 msgid "Construct the golden ratio point of this segment"
 msgstr "Den goldenen Schnitt dieser Strecke konstruieren"
 
-#: misc/builtin_stuff.cc:273 objects/line_imp.cc:115
+#: misc/builtin_stuff.cc:294 objects/line_imp.cc:115
 #, kde-format
 msgid "Golden Ratio Point"
 msgstr "Goldener Schnitt"
 
-#: misc/builtin_stuff.cc:274
+#: misc/builtin_stuff.cc:295
 #, kde-format
 msgid "The golden ratio point of a segment or two other points"
 msgstr "Goldener Schnitt einer Strecke oder zweier Punkte"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Vector"
 msgstr "Vektor"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Construct a vector from two given points."
 msgstr "Einen Vektor aus zwei gegebenen Punkten konstruieren."
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Vector Sum"
 msgstr "Vektorsumme"
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Construct the vector sum of two vectors."
 msgstr "Eine Vektorsumme aus zwei gegebenen Vektoren konstruieren."
 
-#: misc/builtin_stuff.cc:290
+#: misc/builtin_stuff.cc:311
 #, kde-format
 msgid "Line by Vector"
 msgstr "Gerade durch Vektor"
 
-#: misc/builtin_stuff.cc:291
+#: misc/builtin_stuff.cc:312
 #, kde-format
 msgid "Construct the line by a given vector though a given point."
 msgstr ""
 "Konstruiert eine Gerade an einem gegebenen Vektor durch einen gegebenen Punkt"
 
-#: misc/builtin_stuff.cc:297
+#: misc/builtin_stuff.cc:318
 #, kde-format
 msgid "Half-Line by Vector"
 msgstr "Strahl durch Vektor"
 
-#: misc/builtin_stuff.cc:298
+#: misc/builtin_stuff.cc:319
 #, kde-format
 msgid "Construct the half-line by a given vector starting at given point."
 msgstr ""
 "Konstruiert einen Strahl durch einen gegebenen Vektor, der an einem "
 "gegebenen Punkt beginnt"
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Arc by Three Points"
 msgstr "Kreisbogen durch drei Punkte"
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Construct an arc through three points."
 msgstr "Einen Kreisbogen durch drei Punkte konstruieren."
 
-#: misc/builtin_stuff.cc:308
+#: misc/builtin_stuff.cc:329
 #, kde-format
 msgid "Conic Arc by Center and Three Points"
 msgstr "Konischen Bogen durch Mittelpunkt und drei Punkte"
 
-#: misc/builtin_stuff.cc:309
+#: misc/builtin_stuff.cc:330
 #, kde-format
 msgid "Construct a conic arc with given center through three points."
 msgstr ""
 "Einen konischen Bogen mit gegebenem Mittelpunkt durch drei Punkte "
 "konstruieren."
 
-#: misc/builtin_stuff.cc:315
+#: misc/builtin_stuff.cc:336
 #, kde-format
 msgid "Conic Arc by Five Points"
 msgstr "Konischer Bogen mittels fünf Punkten"
 
-#: misc/builtin_stuff.cc:316
+#: misc/builtin_stuff.cc:337
 #, kde-format
 msgid "Construct a conic arc through five points."
 msgstr "Einen konischen Bogen durch fünf Punkte konstruieren."
 
-#: misc/builtin_stuff.cc:322
+#: misc/builtin_stuff.cc:343
 #, kde-format
 msgid "Arc by Center, Angle && Point"
 msgstr "Kreisbogen durch Mittelpunkt, Winkel && Punkt"
 
-#: misc/builtin_stuff.cc:323
+#: misc/builtin_stuff.cc:344
 #, kde-format
 msgid ""
 "Construct an arc by its center and a given angle, starting at a given point"
 msgstr "Einen Kreisbogen durch Mittelpunkt, Winkel und Startpunkt konstruieren"
 
-#: misc/builtin_stuff.cc:330
+#: misc/builtin_stuff.cc:351
 #, kde-format
 msgid "Parabola by Directrix && Focus"
 msgstr "Parabel durch Leitlinie && Brennpunkt"
 
-#: misc/builtin_stuff.cc:331
+#: misc/builtin_stuff.cc:352
 #, kde-format
 msgid "A parabola defined by its directrix and focus"
 msgstr "Eine Parabel definiert durch ihre Leitlinie und ihren Brennpunkt"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "Translate"
 msgstr "Verschieben"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "The translation of an object by a vector"
 msgstr "Die Verschiebung eines Objektes mittels eines Vektors"
 
-#: misc/builtin_stuff.cc:354
+#: misc/builtin_stuff.cc:375
 #, kde-format
 msgid "Reflect in Point"
 msgstr "In einem Punkt spiegeln"
 
-#: misc/builtin_stuff.cc:355
+#: misc/builtin_stuff.cc:376
 #, kde-format
 msgid "An object reflected in a point"
 msgstr "Ein Objekt in einem Punkt spiegeln"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "Reflect in Line"
 msgstr "An Gerade spiegeln"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "An object reflected in a line"
 msgstr "Ein Objekt an einer Geraden spiegeln"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "Rotate"
 msgstr "Drehen"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "An object rotated by an angle around a point"
 msgstr "Ein Objekt in einem Winkel um einen Punkt drehen"
 
-#: misc/builtin_stuff.cc:369
+#: misc/builtin_stuff.cc:390
 #, kde-format
 msgid "Scale"
 msgstr "Skalieren"
 
-#: misc/builtin_stuff.cc:370
+#: misc/builtin_stuff.cc:391
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of a segment"
@@ -1839,12 +1936,12 @@ msgstr ""
 "Skaliert ein Objekt an einem Punkt, der Faktor wird durch die Länge einer "
 "Strecke bestimmt"
 
-#: misc/builtin_stuff.cc:376
+#: misc/builtin_stuff.cc:397
 #, kde-format
 msgid "Scale over Line"
 msgstr "An einer Geraden skalieren"
 
-#: misc/builtin_stuff.cc:377
+#: misc/builtin_stuff.cc:398
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of a segment"
@@ -1852,12 +1949,12 @@ msgstr ""
 "Ein Objekt skaliert an einer Linie, der Faktor wird durch die Länge einer "
 "Strecke bestimmt"
 
-#: misc/builtin_stuff.cc:383
+#: misc/builtin_stuff.cc:404
 #, kde-format
 msgid "Scale (ratio given by two segments)"
 msgstr "Skalieren (Verhältnis bestimmt durch zwei Strecken)"
 
-#: misc/builtin_stuff.cc:384
+#: misc/builtin_stuff.cc:405
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of two "
@@ -1866,12 +1963,12 @@ msgstr ""
 "Skaliert ein Objekt an einem Punkt, der Faktor wird durch die Länge zweier "
 "Strecken bestimmt"
 
-#: misc/builtin_stuff.cc:390
+#: misc/builtin_stuff.cc:411
 #, kde-format
 msgid "Scale over Line (ratio given by two segments)"
 msgstr "Skalieren an einer Geraden (Verhältnis gegeben durch zwei Segmente)"
 
-#: misc/builtin_stuff.cc:391
+#: misc/builtin_stuff.cc:412
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of two "
@@ -1880,12 +1977,12 @@ msgstr ""
 "Ein Objekt skaliert an einer Geraden, der Faktor wird durch die Länge zweier "
 "Strecken bestimmt"
 
-#: misc/builtin_stuff.cc:397
+#: misc/builtin_stuff.cc:418
 #, kde-format
 msgid "Apply Similitude"
 msgstr "Ähnlichkeit anwenden"
 
-#: misc/builtin_stuff.cc:398
+#: misc/builtin_stuff.cc:419
 #, kde-format
 msgid ""
 "Apply a similitude to an object (the sequence of a scaling and rotation "
@@ -1894,12 +1991,12 @@ msgstr ""
 "Wendet Ähnlichkeit auf ein Objekt an (Die Abfolge von Skalierung und Drehung "
 "um einen Mittelpunkt)"
 
-#: misc/builtin_stuff.cc:404
+#: misc/builtin_stuff.cc:425
 #, kde-format
 msgid "Harmonic Homology"
 msgstr "Harmonische Homologie"
 
-#: misc/builtin_stuff.cc:405
+#: misc/builtin_stuff.cc:426
 #, kde-format
 msgid ""
 "The harmonic homology with a given center and a given axis (this is a "
@@ -1908,12 +2005,12 @@ msgstr ""
 "Die harmonische Homologie mit einem gegeben Mittelpunkt und einer gegebenen "
 "Achse (Dies ist eine projektive Transformation)"
 
-#: misc/builtin_stuff.cc:419
+#: misc/builtin_stuff.cc:440
 #, kde-format
 msgid "Draw Projective Shadow"
 msgstr "Projektionsschatten zeichnen"
 
-#: misc/builtin_stuff.cc:420
+#: misc/builtin_stuff.cc:441
 #, kde-format
 msgid ""
 "The shadow of an object with a given light source and projection plane "
@@ -1922,158 +2019,158 @@ msgstr ""
 "Der Schatten eines Objektes mit einer gegebenen Lichtquelle und einer "
 "Projektionsfläche (dargestellt durch eine Gerade)"
 
-#: misc/builtin_stuff.cc:434
+#: misc/builtin_stuff.cc:455
 #, kde-format
 msgid "Asymptotes of a Hyperbola"
 msgstr "Asymptoten einer Hyperbel"
 
-#: misc/builtin_stuff.cc:435
+#: misc/builtin_stuff.cc:456
 #, kde-format
 msgid "The two asymptotes of a hyperbola."
 msgstr "Die zwei Asymptoten einer Hyperbel."
 
-#: misc/builtin_stuff.cc:449
+#: misc/builtin_stuff.cc:470
 #, kde-format
 msgid "Triangle by Its Vertices"
 msgstr "Dreieck durch seine Eckpunkte"
 
-#: misc/builtin_stuff.cc:450
+#: misc/builtin_stuff.cc:471
 #, kde-format
 msgid "Construct a triangle given its three vertices."
 msgstr "Konstruiert ein Dreieck mit drei gegebenen Eckpunkten."
 
-#: misc/builtin_stuff.cc:476
+#: misc/builtin_stuff.cc:497
 #, kde-format
 msgid "Convex Hull"
 msgstr "Konvexkörper"
 
-#: misc/builtin_stuff.cc:477
+#: misc/builtin_stuff.cc:498
 #, kde-format
 msgid "A polygon that corresponds to the convex hull of another polygon"
 msgstr "Ein Polygon, das der Konvexhülle eines anderen entspricht"
 
-#: misc/builtin_stuff.cc:487
+#: misc/builtin_stuff.cc:508
 #, kde-format
 msgid "Bézier Quadratic by its Control Points"
 msgstr "Quadratische Bézierkurve durch ihre Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:488
+#: misc/builtin_stuff.cc:509
 #, kde-format
 msgid "Construct a Bézier quadratic given its three control points."
 msgstr ""
 "Eine Quadratische Bézierkurve konstruiert durch ihre drei Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:494
+#: misc/builtin_stuff.cc:515
 #, kde-format
 msgid "Bézier Cubic by its Control Points"
 msgstr "Kubische Bézierkurve durch ihre Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:495
+#: misc/builtin_stuff.cc:516
 #, kde-format
 msgid "Construct a Bézier cubic given its four control points."
 msgstr ""
 "Konstruiert eine kubische Bézierkurve mittels ihrer vier Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:505
+#: misc/builtin_stuff.cc:526
 #, kde-format
 msgid "Rational Bézier Quadratic by its Control Points"
 msgstr "Rationale Quadratische Bézierkurve durch ihre Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:506
+#: misc/builtin_stuff.cc:527
 #, kde-format
 msgid "Construct a Rational Bézier quadratic given its three control points."
 msgstr ""
 "Konstruiert eine rationale quadratische Bézierkurve mittels ihrer drei "
 "Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:512
+#: misc/builtin_stuff.cc:533
 #, kde-format
 msgid "Rational Bézier Cubic by its Control Points"
 msgstr "Rationale kubische Bézierkurve durch ihre Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:513
+#: misc/builtin_stuff.cc:534
 #, kde-format
 msgid "Construct a Rational Bézier cubic given its four control points."
 msgstr ""
 "Konstruiert eine rationale kubische Bézierkurve mittels ihrer vier "
 "Kontrollpunkte"
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Parallel Test"
 msgstr "Parallelentest"
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Test whether two given lines are parallel"
 msgstr "Überprüft, ob zwei gegebene Geraden parallel sind"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Orthogonal Test"
 msgstr "Orthogonaltest"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Test whether two given lines are orthogonal"
 msgstr "Prüft, ob zwei gegebene Geraden senkrecht zueinander stehen"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Collinear Test"
 msgstr "Kollinear-Test"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Test whether three given points are collinear"
 msgstr "Prüft, ob drei gegebene Punkte kollinear sind"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Contains Test"
 msgstr "Test auf Beinhaltung"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Test whether a given curve contains a given point"
 msgstr "Prüft, ob eine gegeben Kurve einen gegebenen Punkt enthält"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "In Polygon Test"
 msgstr "Im-Polygon-Test"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "Test whether a given polygon contains a given point"
 msgstr "Test, ob ein gegebenes Polygon einen gegebenen Punkt enthält"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Convex Polygon Test"
 msgstr "Konvexer Polygontest"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Test whether a given polygon is convex"
 msgstr "Prüft, ob ein gegebenes Polygon konvex ist"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Existence Test"
 msgstr "Existenztest"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Test whether a given object is constructible"
 msgstr "Prüft, ob ein gegebenes Objekt konstruierbar ist"
 
-#: misc/builtin_stuff.cc:558
+#: misc/builtin_stuff.cc:579
 #, kde-format
 msgid "Distance Test"
 msgstr "Abstandstest"
 
-#: misc/builtin_stuff.cc:559
+#: misc/builtin_stuff.cc:580
 #, kde-format
 msgid ""
 "Test whether a given point have the same distance from a given point and "
@@ -2082,32 +2179,32 @@ msgstr ""
 "Prüft, ob ein gegebener Punkt denselben Abstand von einem zweiten gegebenen "
 "Punkt hat wie von einem dritten gegebenen Punkt"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Vector Equality Test"
 msgstr "Vektorgleichheitstest"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Test whether two vectors are equal"
 msgstr "Überprüft, ob zwei Vektoren gleich sind"
 
-#: misc/builtin_stuff.cc:583
+#: misc/builtin_stuff.cc:604
 #, kde-format
 msgid "Point Projection"
 msgstr "Punktprojektion"
 
-#: misc/builtin_stuff.cc:584
+#: misc/builtin_stuff.cc:605
 #, kde-format
 msgid "Project a point on a line"
 msgstr "Projiziert einen Punkt auf eine Linie"
 
-#: misc/builtin_stuff.cc:612 modes/popup/scriptactionsprovider.cc:54
+#: misc/builtin_stuff.cc:633 modes/popup/scriptactionsprovider.cc:54
 #, kde-format
 msgid "Python Script"
 msgstr "Python-Skript"
 
-#: misc/builtin_stuff.cc:612
+#: misc/builtin_stuff.cc:633
 #, kde-format
 msgid "Construct a new Python script."
 msgstr "Konstruiert ein neues Python-Skript"
@@ -2725,7 +2822,7 @@ msgid "Intersect with this cubic"
 msgstr "Schnittpunkt mit diesem Würfel"
 
 #: misc/special_constructors.cc:1688 misc/special_constructors.cc:1689
-#: objects/intersection_types.cc:443 objects/intersection_types.cc:444
+#: objects/intersection_types.cc:485 objects/intersection_types.cc:486
 msgid "Intersect with this circle"
 msgstr "Schnittpunkt mit diesem Kreis"
 
@@ -3701,7 +3798,7 @@ msgid "Control polygon"
 msgstr "Kontrollpolygon"
 
 #: objects/bezier_imp.cc:121 objects/bezier_imp.cc:410
-#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:284
+#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:243
 #: objects/locus_imp.cc:93
 msgid "Cartesian Equation"
 msgstr "Kartesische Gleichung"
@@ -4402,51 +4499,110 @@ msgstr "Wurzellinien umschalten"
 msgid "Switch Conic Radical Lines"
 msgstr "Wurzellinien für Kegelschnitte umschalten"
 
-#: objects/cubic_imp.cc:346
+#: objects/cubic_imp.cc:196
+#, kde-format
+msgid "Reducible cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:199
+#, kde-format
+msgid "Singular cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:201
+#, kde-format
+msgid "One circuit cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:244
+msgid "Cubic type"
+msgstr ""
+
+#: objects/cubic_imp.cc:245
+msgid "Hessian Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:246
+#, fuzzy
+#| msgid "Compute the inversion of this arc"
+msgid "Compute invariants S and J"
+msgstr "Berechnet die Umkehrung dieses Bogens"
+
+#: objects/cubic_imp.cc:247
+msgid "Compute number of real components (if nonsingular)"
+msgstr ""
+
+#: objects/cubic_imp.cc:248
+msgid "Hesse network Degenerate Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:249
+msgid "Line through real flexes"
+msgstr ""
+
+#: objects/cubic_imp.cc:344
 msgid "cubic curve"
 msgstr "kubische Kurve"
 
-#: objects/cubic_imp.cc:347
+#: objects/cubic_imp.cc:345
 msgid "Select this cubic curve"
 msgstr "Diese kubische Kurve auswählen"
 
-#: objects/cubic_imp.cc:348
+#: objects/cubic_imp.cc:346
 #, kde-format
 msgid "Select cubic curve %1"
 msgstr "Kubische Kurve %1 auswählen"
 
-#: objects/cubic_imp.cc:349
+#: objects/cubic_imp.cc:347
 msgid "Remove a Cubic Curve"
 msgstr "Eine kubische Kurve entfernen"
 
-#: objects/cubic_imp.cc:350
+#: objects/cubic_imp.cc:348
 msgid "Add a Cubic Curve"
 msgstr "Eine kubische Kurve hinzufügen"
 
-#: objects/cubic_imp.cc:351
+#: objects/cubic_imp.cc:349
 msgid "Move a Cubic Curve"
 msgstr "Eine kubische Kurve verschieben"
 
-#: objects/cubic_imp.cc:352
+#: objects/cubic_imp.cc:350
 msgid "Attach to this cubic curve"
 msgstr "Zu dieser kubischen Kurve hinzufügen"
 
-#: objects/cubic_imp.cc:353
+#: objects/cubic_imp.cc:351
 msgid "Show a Cubic Curve"
 msgstr "Eine kubische Kurve anzeigen"
 
-#: objects/cubic_imp.cc:354
+#: objects/cubic_imp.cc:352
 msgid "Hide a Cubic Curve"
 msgstr "Eine kubische Kurve ausblenden"
 
-#: objects/cubic_type.cc:11
+#: objects/cubic_type.cc:12
 msgid "Construct a cubic curve through this point"
 msgstr "Konstruiert eine kubische Kurve durch diesen Punkt"
 
-#: objects/cubic_type.cc:12
+#: objects/cubic_type.cc:13
 msgid "Select a point for the new cubic to go through..."
 msgstr ""
 "Wählen Sie einen Punkt, durch den die neue kubische Kurve gehen soll ..."
+
+#: objects/cubic_type.cc:196
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as the interpolation parameter"
+msgstr "Wählen Sie eine Zahl/Länge als x-Koordinate des Punktes ..."
+
+#: objects/cubic_type.cc:349
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as a coefficient of the curve..."
+msgstr "Wählen Sie eine Zahl/Länge als x-Koordinate des Punktes ..."
+
+#: objects/cubic_type.cc:350
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as b coefficient of the curve..."
+msgstr "Wählen Sie eine Zahl/Länge als x-Koordinate des Punktes ..."
 
 #: objects/curve_imp.cc:18
 msgid "curve"
@@ -4495,11 +4651,11 @@ msgstr "Möglicherweise transzendente Kurve"
 msgid "Already computed intersection point"
 msgstr "Der Schnittpunkt wurde schon berechnet"
 
-#: objects/intersection_types.cc:372
+#: objects/intersection_types.cc:414
 msgid "Intersect with this cubic curve"
 msgstr "Schnittpunkt mit dieser kubische Kurve"
 
-#: objects/intersection_types.cc:526
+#: objects/intersection_types.cc:568
 msgid "Intersect with this arc"
 msgstr "Schnittpunkt mit diesem Kreisbogen"
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"POT-Creation-Date: 2027-01-01 00:55+0000\n"
 "PO-Revision-Date: 2021-08-22 11:29+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: kde-hindi\n"
@@ -64,6 +64,45 @@ msgid "Select the segment whose length gives the diameter of the new circle..."
 msgstr "खंड को चुनें जिसकी लंबाई नए वृत्त के व्यास को दर्शाती है..."
 
 #, kde-format
+msgid "Cubic-Tangent Other Intersection"
+msgstr ""
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the other intersection of a tangent to a cubic"
+msgstr "इस शंकु का संचालिका निर्माण करें"
+
+#, fuzzy, kde-format
+#| msgid "Construct the directrix of this conic"
+msgid "Construct the intersection to this cubic"
+msgstr "इस शंकु का संचालिका निर्माण करें"
+
+#, fuzzy, kde-format
+#| msgid "Compute the inversion of this line"
+msgid "Construct the intersection to this tangent line"
+msgstr "इस लकीर के व्युत्क्रम की गणना करें"
+
+#, fuzzy, kde-format
+#| msgid "Construct a vector to this point"
+msgid "Construct the intersection related to this tangent point"
+msgstr "इस बिन्दु पर एक सदिश का निर्माण करें"
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the cubic for the intersection point..."
+msgstr "प्रतिच्छेदन के लिए दूसरा बहुभुज चुनें..."
+
+#, fuzzy, kde-format
+#| msgid "Select the second polygon for the intersection..."
+msgid "Select the line for the intersection point..."
+msgstr "प्रतिच्छेदन के लिए दूसरा बहुभुज चुनें..."
+
+#, fuzzy, kde-format
+#| msgid "Select the point to invert..."
+msgid "Select the point of tangency..."
+msgstr "व्युत्क्रम करने के लिए बिन्दु चुनें..."
+
+#, kde-format
 msgid "Equilateral Triangle"
 msgstr "समबाहु त्रिभुज"
 
@@ -82,6 +121,26 @@ msgstr "वक्र का केंद्र"
 #, kde-format
 msgid "Evolute of this curve"
 msgstr "इस वक्र का केंद्र"
+
+#, fuzzy, kde-format
+#| msgid "Reflect in Point"
+msgid "Real Inflection Points of Cubic"
+msgstr "बिन्दु में परावर्तित करें"
+
+#, fuzzy, kde-format
+#| msgid "Construct the midpoint of this segment"
+msgid "Construct the three real inflection points of a generic cubic"
+msgstr "इस खंड का मध्यबिंदु निर्मित करें"
+
+#, fuzzy, kde-format
+#| msgid "Construct the radical lines of this conic"
+msgid "Construct the three real flexes of this cubic"
+msgstr "इस शंकु के आधारिक लकीरों का निर्माण करें"
+
+#, fuzzy, kde-format
+#| msgid "Select the conic of which you want to construct the directrix..."
+msgid "Select the cubic of which to construct the inflection points..."
+msgstr "शंकु चुनें जिसकी संचालिका आप बनाना चाहते हैं..."
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1181,122 +1240,122 @@ msgid "Cu&bics"
 msgstr "घनों (&b)"
 
 #. i18n: ectx: Menu (new_bezier)
-#: kig/kigpartui.rc:124
+#: kig/kigpartui.rc:127
 #, kde-format
 msgid "&Bézier curves"
 msgstr ""
 
 #. i18n: ectx: Menu (new_angle)
-#: kig/kigpartui.rc:134
+#: kig/kigpartui.rc:137
 #, kde-format
 msgid "&Angles"
 msgstr "कोण (&A)"
 
 #. i18n: ectx: Menu (new_transformation)
-#: kig/kigpartui.rc:139
+#: kig/kigpartui.rc:142
 #, kde-format
 msgid "&Transformations"
 msgstr "रूपांतरणों (&T)"
 
 #. i18n: ectx: Menu (new_differentialgeometry)
-#: kig/kigpartui.rc:157
+#: kig/kigpartui.rc:160
 #, kde-format
 msgid "&Differential geometry"
 msgstr "डिफरेंशियल ज्यामिती (&D)"
 
 #. i18n: ectx: Menu (new_test)
-#: kig/kigpartui.rc:164
+#: kig/kigpartui.rc:167
 #, kde-format
 msgid "T&ests"
 msgstr "परीक्षण (&e)"
 
 #. i18n: ectx: Menu (new_other)
-#: kig/kigpartui.rc:175
+#: kig/kigpartui.rc:178
 #, kde-format
 msgid "&Other"
 msgstr "अन्य (&O)"
 
 #. i18n: ectx: Menu (types)
-#: kig/kigpartui.rc:189
+#: kig/kigpartui.rc:192
 #, kde-format
 msgid "&Types"
 msgstr "प्रकार (&T)"
 
 #. i18n: ectx: Menu (tools)
-#: kig/kigpartui.rc:194
+#: kig/kigpartui.rc:197
 #, kde-format
 msgid "&Tools"
 msgstr "औज़ार (&T)"
 
 #. i18n: ectx: ToolBar (mainToolBar)
-#: kig/kigpartui.rc:207 kig/kigui.rc:24
+#: kig/kigpartui.rc:210 kig/kigui.rc:24
 #, kde-format
 msgid "Main Toolbar"
 msgstr "मुख्य औज़ार पट्टी"
 
 #. i18n: ectx: ToolBar (points_toolbar)
-#: kig/kigpartui.rc:221
+#: kig/kigpartui.rc:224
 #, kde-format
 msgid "Points"
 msgstr "अंक"
 
 #. i18n: ectx: ToolBar (line_toolbar)
-#: kig/kigpartui.rc:232
+#: kig/kigpartui.rc:235
 #, kde-format
 msgid "Lines"
 msgstr "पंक्तियाँ"
 
 #. i18n: ectx: ToolBar (vectseg_toolbar)
-#: kig/kigpartui.rc:242
+#: kig/kigpartui.rc:245
 #, kde-format
 msgid "Vectors && Segments"
 msgstr "सदिश तथा खण्ड"
 
 #. i18n: ectx: ToolBar (circle_toolbar)
-#: kig/kigpartui.rc:250
+#: kig/kigpartui.rc:253
 #, kde-format
 msgid "Circles && Arcs"
 msgstr "वृत्त तथा चाप"
 
 #. i18n: ectx: ToolBar (conic_toolbar)
-#: kig/kigpartui.rc:258
+#: kig/kigpartui.rc:261
 #, kde-format
 msgid "Conics"
 msgstr "शंकु"
 
 #. i18n: ectx: ToolBar (bezier_toolbar)
-#: kig/kigpartui.rc:267
+#: kig/kigpartui.rc:270
 #, fuzzy, kde-format
 #| msgid "Hide a Curve"
 msgid "Bézier Curves"
 msgstr "वक्र छुपाएँ"
 
 #. i18n: ectx: ToolBar (angles_toolbar)
-#: kig/kigpartui.rc:277
+#: kig/kigpartui.rc:280
 #, kde-format
 msgid "Angles"
 msgstr "कोण"
 
 #. i18n: ectx: ToolBar (transformation_toolbar)
-#: kig/kigpartui.rc:282
+#: kig/kigpartui.rc:285
 #, kde-format
 msgid "Transformations"
 msgstr "रूपांतरण"
 
 #. i18n: ectx: ToolBar (tests_toolbar)
-#: kig/kigpartui.rc:296
+#: kig/kigpartui.rc:299
 #, kde-format
 msgid "Tests"
 msgstr "परीक्षण"
 
 #. i18n: ectx: ToolBar (rest_toolbar)
-#: kig/kigpartui.rc:308
+#: kig/kigpartui.rc:311
 #, kde-format
 msgid "Other Objects"
 msgstr "अन्य वस्तुएँ"
 
 #. i18n: ectx: ToolBar (view_toolbar)
-#: kig/kigpartui.rc:316
+#: kig/kigpartui.rc:319
 #, kde-format
 msgid "View"
 msgstr "दृश्य"
@@ -1573,145 +1632,180 @@ msgstr "चार बिन्दुओं द्वारा घन फंक�
 msgid "A cubic function through four points"
 msgstr "चार बिन्दुओं द्वारा घन फंक्शन"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:216
+#, kde-format
+msgid "Cubic-cubic weighted interpolation by numeric label"
+msgstr ""
+
+#: misc/builtin_stuff.cc:217
+#, kde-format
+msgid "A cubic interpolating two other cubics"
+msgstr ""
+
+#: misc/builtin_stuff.cc:223
+#, fuzzy, kde-format
+#| msgid "Cubic Curve by Nine Points"
+msgid "Elliptic curve by two points"
+msgstr "नौ बिंदुओं द्वारा घन वक्र"
+
+#: misc/builtin_stuff.cc:224
+#, fuzzy, kde-format
+#| msgid "A cubic curve constructed through nine points"
+msgid "An elliptic curve in Weierstrass form through two given points"
+msgstr "नौ बिंदुओं द्वारा घन वक्र निर्मित"
+
+#: misc/builtin_stuff.cc:230
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid "Elliptic curve by two numeric labels"
+msgstr "एक बिन्दु जिसके निर्देशांकों को दो न्यूमेरिक लेबल द्वारा दिया गया है"
+
+#: misc/builtin_stuff.cc:231
+#, fuzzy, kde-format
+#| msgid "A point whose coordinates are given by two numeric labels"
+msgid ""
+"An elliptic curve in Weierstrass form, parameters given by two numeric labels"
+msgstr "एक बिन्दु जिसके निर्देशांकों को दो न्यूमेरिक लेबल द्वारा दिया गया है"
+
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "Directrix of a Conic"
 msgstr "शंकु की संचालिका"
 
-#: misc/builtin_stuff.cc:215
+#: misc/builtin_stuff.cc:236
 #, kde-format
 msgid "The directrix line of a conic."
 msgstr "शंकु की संचालिका लकीर."
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "Angle by Three Points"
 msgstr "तीन बिन्दुओं द्वारा कोण"
 
-#: misc/builtin_stuff.cc:219
+#: misc/builtin_stuff.cc:240
 #, kde-format
 msgid "An angle defined by three points"
 msgstr "तीन बिन्दुओं द्वारा एक कोण पारिभाषित"
 
-#: misc/builtin_stuff.cc:224
+#: misc/builtin_stuff.cc:245
 #, kde-format
 msgid "Equilateral Hyperbola by Four Points"
 msgstr "चार बिन्दुओं द्वारा इक्विलेटरल अतिपरवलय"
 
-#: misc/builtin_stuff.cc:225
+#: misc/builtin_stuff.cc:246
 #, kde-format
 msgid "An equilateral hyperbola constructed through four points"
 msgstr "चार बिन्दुओं में से एक इक्विलेटरल अतिपरवलय निर्मित"
 
-#: misc/builtin_stuff.cc:242
+#: misc/builtin_stuff.cc:263
 #, kde-format
 msgid "Construct the midpoint of this segment"
 msgstr "इस खंड का मध्यबिंदु निर्मित करें"
 
-#: misc/builtin_stuff.cc:246 objects/line_imp.cc:114
+#: misc/builtin_stuff.cc:267 objects/line_imp.cc:114
 #, kde-format
 msgid "Mid Point"
 msgstr "मध्य बिन्दु"
 
-#: misc/builtin_stuff.cc:246
+#: misc/builtin_stuff.cc:267
 #, kde-format
 msgid "The midpoint of a segment or two other points"
 msgstr "खंड या अन्य दो बिंदुओं का मध्यबिंदु"
 
-#: misc/builtin_stuff.cc:264
+#: misc/builtin_stuff.cc:285
 #, fuzzy, kde-format
 #| msgid "Construct the midpoint of this segment"
 msgid "Construct the golden ratio point of this segment"
 msgstr "इस खंड का मध्यबिंदु निर्मित करें"
 
-#: misc/builtin_stuff.cc:273 objects/line_imp.cc:115
+#: misc/builtin_stuff.cc:294 objects/line_imp.cc:115
 #, fuzzy, kde-format
 #| msgid "Move a Point"
 msgid "Golden Ratio Point"
 msgstr "बिन्दु खिसकाएँ"
 
-#: misc/builtin_stuff.cc:274
+#: misc/builtin_stuff.cc:295
 #, fuzzy, kde-format
 #| msgid "The midpoint of a segment or two other points"
 msgid "The golden ratio point of a segment or two other points"
 msgstr "खंड या अन्य दो बिंदुओं का मध्यबिंदु"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Vector"
 msgstr "सदिश"
 
-#: misc/builtin_stuff.cc:281
+#: misc/builtin_stuff.cc:302
 #, kde-format
 msgid "Construct a vector from two given points."
 msgstr "दो दिए गए बिंदुओं से एक सदिश का निर्माण करें"
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Vector Sum"
 msgstr "सदिश योग"
 
-#: misc/builtin_stuff.cc:285
+#: misc/builtin_stuff.cc:306
 #, kde-format
 msgid "Construct the vector sum of two vectors."
 msgstr "दो सदिशों का सदिश याग बनाएँ."
 
-#: misc/builtin_stuff.cc:290
+#: misc/builtin_stuff.cc:311
 #, kde-format
 msgid "Line by Vector"
 msgstr "सदिश द्वारा रेखा"
 
-#: misc/builtin_stuff.cc:291
+#: misc/builtin_stuff.cc:312
 #, kde-format
 msgid "Construct the line by a given vector though a given point."
 msgstr "दिए गए बिन्दु से प्रारंभ होता हुआ, दिए गए सदिश द्वारा एक रेखा बनाएँ"
 
-#: misc/builtin_stuff.cc:297
+#: misc/builtin_stuff.cc:318
 #, kde-format
 msgid "Half-Line by Vector"
 msgstr "सदिश द्वारा बनाई गई अर्ध-रेखा"
 
-#: misc/builtin_stuff.cc:298
+#: misc/builtin_stuff.cc:319
 #, kde-format
 msgid "Construct the half-line by a given vector starting at given point."
 msgstr "दिए गए बिन्दु से प्रारंभ होता हुआ, दिए गए सदिश द्वारा एक अर्द्ध-रेखा बनाएँ"
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Arc by Three Points"
 msgstr "तीन बिन्दुओं द्वारा चाप"
 
-#: misc/builtin_stuff.cc:303
+#: misc/builtin_stuff.cc:324
 #, kde-format
 msgid "Construct an arc through three points."
 msgstr "तीन बिन्दुओं द्वारा एक चाप निर्मित"
 
-#: misc/builtin_stuff.cc:308
+#: misc/builtin_stuff.cc:329
 #, kde-format
 msgid "Conic Arc by Center and Three Points"
 msgstr "केंद्र तथा तीन बिन्दु द्वारा शंकु चाप"
 
-#: misc/builtin_stuff.cc:309
+#: misc/builtin_stuff.cc:330
 #, kde-format
 msgid "Construct a conic arc with given center through three points."
 msgstr "दिए गए केंद्र तथा तीन बिन्दुओं के साथ शंकु चाप बनाएँ."
 
-#: misc/builtin_stuff.cc:315
+#: misc/builtin_stuff.cc:336
 #, kde-format
 msgid "Conic Arc by Five Points"
 msgstr "पांच बिन्दुओं द्वारा एक शंकु"
 
-#: misc/builtin_stuff.cc:316
+#: misc/builtin_stuff.cc:337
 #, kde-format
 msgid "Construct a conic arc through five points."
 msgstr "पांच बिन्दुओं से जाता हुआ एक शंकु चाप बनाएँ."
 
-#: misc/builtin_stuff.cc:322
+#: misc/builtin_stuff.cc:343
 #, kde-format
 msgid "Arc by Center, Angle && Point"
 msgstr "केंद्र, कोण तथा बिन्दु द्वारा चाप"
 
-#: misc/builtin_stuff.cc:323
+#: misc/builtin_stuff.cc:344
 #, kde-format
 msgid ""
 "Construct an arc by its center and a given angle, starting at a given point"
@@ -1719,85 +1813,85 @@ msgstr ""
 "इसके केंद्र तथा दिए गए कोण द्वारा, किसी दिए गए बिन्दु से प्रारंभ होता एक चाप का निर्माण "
 "करें"
 
-#: misc/builtin_stuff.cc:330
+#: misc/builtin_stuff.cc:351
 #, kde-format
 msgid "Parabola by Directrix && Focus"
 msgstr "संचालिका व संकेंद्रक द्वारा परवलय"
 
-#: misc/builtin_stuff.cc:331
+#: misc/builtin_stuff.cc:352
 #, kde-format
 msgid "A parabola defined by its directrix and focus"
 msgstr "दिए गए संचालिका तथा संकेंद्रक द्वारा परवलय सीमांकित"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "Translate"
 msgstr "अनुवाद"
 
-#: misc/builtin_stuff.cc:349
+#: misc/builtin_stuff.cc:370
 #, kde-format
 msgid "The translation of an object by a vector"
 msgstr "एक वस्तु का सदिश द्वारा रूपांतरण"
 
-#: misc/builtin_stuff.cc:354
+#: misc/builtin_stuff.cc:375
 #, kde-format
 msgid "Reflect in Point"
 msgstr "बिन्दु में परावर्तित करें"
 
-#: misc/builtin_stuff.cc:355
+#: misc/builtin_stuff.cc:376
 #, kde-format
 msgid "An object reflected in a point"
 msgstr "वस्तु एक बिन्दु में परावर्तित करें"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "Reflect in Line"
 msgstr "लकीर में परावर्तित करें"
 
-#: misc/builtin_stuff.cc:360
+#: misc/builtin_stuff.cc:381
 #, kde-format
 msgid "An object reflected in a line"
 msgstr "एक रेखा पर परावर्तित होती एक वस्तु"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "Rotate"
 msgstr "घुमाएँ"
 
-#: misc/builtin_stuff.cc:364
+#: misc/builtin_stuff.cc:385
 #, kde-format
 msgid "An object rotated by an angle around a point"
 msgstr "एक बिंदु के चहुँओर एक वस्तु एक कोण से घूमा"
 
-#: misc/builtin_stuff.cc:369
+#: misc/builtin_stuff.cc:390
 #, kde-format
 msgid "Scale"
 msgstr "स्केल"
 
-#: misc/builtin_stuff.cc:370
+#: misc/builtin_stuff.cc:391
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of a segment"
 msgstr "एक खंड के अनुपात द्वारा दी गई लम्बाई के अनुसार एक वस्तु को एक बिन्दु पर स्केल करें"
 
-#: misc/builtin_stuff.cc:376
+#: misc/builtin_stuff.cc:397
 #, kde-format
 msgid "Scale over Line"
 msgstr "लकीर के ऊपर स्केल करें"
 
-#: misc/builtin_stuff.cc:377
+#: misc/builtin_stuff.cc:398
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of a segment"
 msgstr ""
 "एक खंड के अनुपात द्वारा दी गई लम्बाई के अनुसार एक वस्तु को एक रेखा पर स्केल किया गया"
 
-#: misc/builtin_stuff.cc:383
+#: misc/builtin_stuff.cc:404
 #, kde-format
 msgid "Scale (ratio given by two segments)"
 msgstr "स्केल (अनुपात दो खंडों द्वारा दिया गया है)"
 
-#: misc/builtin_stuff.cc:384
+#: misc/builtin_stuff.cc:405
 #, kde-format
 msgid ""
 "Scale an object over a point, by the ratio given by the length of two "
@@ -1805,12 +1899,12 @@ msgid ""
 msgstr ""
 "दो खंडों की लम्बाई के अनुपात द्वारा दिए अनुसार वस्तु को एक बिन्दु पर स्केल किया जाना है"
 
-#: misc/builtin_stuff.cc:390
+#: misc/builtin_stuff.cc:411
 #, kde-format
 msgid "Scale over Line (ratio given by two segments)"
 msgstr "एक रेखा पर स्केल करें (अनुपात दो खंडों द्वारा दिया गया है)"
 
-#: misc/builtin_stuff.cc:391
+#: misc/builtin_stuff.cc:412
 #, kde-format
 msgid ""
 "An object scaled over a line, by the ratio given by the length of two "
@@ -1818,36 +1912,36 @@ msgid ""
 msgstr ""
 "दो खंडों की लम्बाई के अनुपात द्वारा दिए अनुसार वस्तु को एक रेखा पर स्केल किया जाना है"
 
-#: misc/builtin_stuff.cc:397
+#: misc/builtin_stuff.cc:418
 #, kde-format
 msgid "Apply Similitude"
 msgstr "प्रतिरूप लगाएँ"
 
-#: misc/builtin_stuff.cc:398
+#: misc/builtin_stuff.cc:419
 #, kde-format
 msgid ""
 "Apply a similitude to an object (the sequence of a scaling and rotation "
 "around a center)"
 msgstr "किसी वस्तु में सिमिलिट्यूड लगाएँ (केंद्र के चारों ओर घुमाना तथा स्केलिंग का अनुक्रम)"
 
-#: misc/builtin_stuff.cc:404
+#: misc/builtin_stuff.cc:425
 #, kde-format
 msgid "Harmonic Homology"
 msgstr "हार्मोनिक होमोलॉजी"
 
-#: misc/builtin_stuff.cc:405
+#: misc/builtin_stuff.cc:426
 #, kde-format
 msgid ""
 "The harmonic homology with a given center and a given axis (this is a "
 "projective transformation)"
 msgstr "दिए गए केंद्र तथा अक्ष के साथ हार्मोनिक होमोलॉज़ी (यह प्रोज़ेक्टिव ट्रांसफ़ार्मेशन है)"
 
-#: misc/builtin_stuff.cc:419
+#: misc/builtin_stuff.cc:440
 #, kde-format
 msgid "Draw Projective Shadow"
 msgstr "प्रक्षेपण छाया आरेखित करें"
 
-#: misc/builtin_stuff.cc:420
+#: misc/builtin_stuff.cc:441
 #, kde-format
 msgid ""
 "The shadow of an object with a given light source and projection plane "
@@ -1855,191 +1949,191 @@ msgid ""
 msgstr ""
 "दिए गए प्रकाश स्रोत तथा प्रोज़ेक्शन समतल से किसी वस्तु की छाया (एक रेखा द्वारा इंगित)"
 
-#: misc/builtin_stuff.cc:434
+#: misc/builtin_stuff.cc:455
 #, kde-format
 msgid "Asymptotes of a Hyperbola"
 msgstr "अतिपरवलय का अनन्तस्पर्शी"
 
-#: misc/builtin_stuff.cc:435
+#: misc/builtin_stuff.cc:456
 #, kde-format
 msgid "The two asymptotes of a hyperbola."
 msgstr "अतिपरवलय के दो अनन्तस्पर्शी"
 
-#: misc/builtin_stuff.cc:449
+#: misc/builtin_stuff.cc:470
 #, kde-format
 msgid "Triangle by Its Vertices"
 msgstr "इसके शीर्षों (वर्टिसेस) द्वारा त्रिभुज"
 
-#: misc/builtin_stuff.cc:450
+#: misc/builtin_stuff.cc:471
 #, kde-format
 msgid "Construct a triangle given its three vertices."
 msgstr "इसके तीन दिए गए शीर्ष द्वारा त्रिभुज बनाएँ."
 
-#: misc/builtin_stuff.cc:476
+#: misc/builtin_stuff.cc:497
 #, kde-format
 msgid "Convex Hull"
 msgstr "उत्तल पेंदा"
 
-#: misc/builtin_stuff.cc:477
+#: misc/builtin_stuff.cc:498
 #, kde-format
 msgid "A polygon that corresponds to the convex hull of another polygon"
 msgstr "एक बहुभुज जो कि अन्य बहुभुज के उत्तल पेंदे के अनुरूप है"
 
-#: misc/builtin_stuff.cc:487
+#: misc/builtin_stuff.cc:508
 #, fuzzy, kde-format
 #| msgid "Cubic Curve by Nine Points"
 msgid "Bézier Quadratic by its Control Points"
 msgstr "नौ बिंदुओं द्वारा घन वक्र"
 
-#: misc/builtin_stuff.cc:488
+#: misc/builtin_stuff.cc:509
 #, fuzzy, kde-format
 #| msgid "Construct a conic arc with given center through three points."
 msgid "Construct a Bézier quadratic given its three control points."
 msgstr "दिए गए केंद्र तथा तीन बिन्दुओं के साथ शंकु चाप बनाएँ."
 
-#: misc/builtin_stuff.cc:494
+#: misc/builtin_stuff.cc:515
 #, kde-format
 msgid "Bézier Cubic by its Control Points"
 msgstr ""
 
-#: misc/builtin_stuff.cc:495
+#: misc/builtin_stuff.cc:516
 #, fuzzy, kde-format
 #| msgid "Construct a cubic curve through this point"
 msgid "Construct a Bézier cubic given its four control points."
 msgstr "इस बिन्दु में से एक घन वक्र बनाएँ"
 
-#: misc/builtin_stuff.cc:505
+#: misc/builtin_stuff.cc:526
 #, fuzzy, kde-format
 #| msgid "Cubic Curve by Nine Points"
 msgid "Rational Bézier Quadratic by its Control Points"
 msgstr "नौ बिंदुओं द्वारा घन वक्र"
 
-#: misc/builtin_stuff.cc:506
+#: misc/builtin_stuff.cc:527
 #, fuzzy, kde-format
 #| msgid "Construct a triangle given its three vertices."
 msgid "Construct a Rational Bézier quadratic given its three control points."
 msgstr "इसके तीन दिए गए शीर्ष द्वारा त्रिभुज बनाएँ."
 
-#: misc/builtin_stuff.cc:512
+#: misc/builtin_stuff.cc:533
 #, kde-format
 msgid "Rational Bézier Cubic by its Control Points"
 msgstr ""
 
-#: misc/builtin_stuff.cc:513
+#: misc/builtin_stuff.cc:534
 #, fuzzy, kde-format
 #| msgid "Construct a conic arc with given center through three points."
 msgid "Construct a Rational Bézier cubic given its four control points."
 msgstr "दिए गए केंद्र तथा तीन बिन्दुओं के साथ शंकु चाप बनाएँ."
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Parallel Test"
 msgstr "समानांतर जाँच"
 
-#: misc/builtin_stuff.cc:529
+#: misc/builtin_stuff.cc:550
 #, kde-format
 msgid "Test whether two given lines are parallel"
 msgstr "जाँचें कि क्या दी गई दो रेखाएँ समानांतर हैं"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Orthogonal Test"
 msgstr "ऑर्थोगोनल जाँच"
 
-#: misc/builtin_stuff.cc:533
+#: misc/builtin_stuff.cc:554
 #, kde-format
 msgid "Test whether two given lines are orthogonal"
 msgstr "जाँचें कि क्या दी गई दो रेखाएँ ऑर्थोगोनल हैं"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Collinear Test"
 msgstr "कोलिनियर जाँच"
 
-#: misc/builtin_stuff.cc:537
+#: misc/builtin_stuff.cc:558
 #, kde-format
 msgid "Test whether three given points are collinear"
 msgstr "जाँचें कि क्या तीन दिए गए बिन्दु एकरेखीय हैं"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Contains Test"
 msgstr "रखने की जाँच"
 
-#: misc/builtin_stuff.cc:541
+#: misc/builtin_stuff.cc:562
 #, kde-format
 msgid "Test whether a given curve contains a given point"
 msgstr "जाँचें कि क्या दिया गया बिन्दु दिए गए वक्र पर है"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "In Polygon Test"
 msgstr "बहुभुज जाँच में"
 
-#: misc/builtin_stuff.cc:545
+#: misc/builtin_stuff.cc:566
 #, kde-format
 msgid "Test whether a given polygon contains a given point"
 msgstr "जाँचें कि क्या दिए गए बहुभुज में दिया गया बिन्दु है"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Convex Polygon Test"
 msgstr "उत्तल बहुभुज जाँच"
 
-#: misc/builtin_stuff.cc:549
+#: misc/builtin_stuff.cc:570
 #, kde-format
 msgid "Test whether a given polygon is convex"
 msgstr "जाँचें कि क्या दिया गया बहुभुज उत्तल है"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Existence Test"
 msgstr "मौजूदगी की जांच"
 
-#: misc/builtin_stuff.cc:553
+#: misc/builtin_stuff.cc:574
 #, kde-format
 msgid "Test whether a given object is constructible"
 msgstr "जाँचें कि क्या दिया गया वस्तु बनाया जा सकता है"
 
-#: misc/builtin_stuff.cc:558
+#: misc/builtin_stuff.cc:579
 #, kde-format
 msgid "Distance Test"
 msgstr "दूरी जाँच"
 
-#: misc/builtin_stuff.cc:559
+#: misc/builtin_stuff.cc:580
 #, kde-format
 msgid ""
 "Test whether a given point have the same distance from a given point and "
 "from another given point"
 msgstr "जांचें कि दिया गया बिन्दु दिए गए बिन्दु तथा दिए गए अन्य बिन्दु से समान दूरी पर है"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Vector Equality Test"
 msgstr "सदिश समानता जाँच"
 
-#: misc/builtin_stuff.cc:565
+#: misc/builtin_stuff.cc:586
 #, kde-format
 msgid "Test whether two vectors are equal"
 msgstr "जाँचें कि क्या दी गई दो सदिशें समान हैं"
 
-#: misc/builtin_stuff.cc:583
+#: misc/builtin_stuff.cc:604
 #, kde-format
 msgid "Point Projection"
 msgstr ""
 
-#: misc/builtin_stuff.cc:584
+#: misc/builtin_stuff.cc:605
 #, fuzzy, kde-format
 #| msgid "Project this point onto the circle"
 msgid "Project a point on a line"
 msgstr "इस बिन्दु को वृत्त पर प्रोजेक्ट करें"
 
-#: misc/builtin_stuff.cc:612 modes/popup/scriptactionsprovider.cc:54
+#: misc/builtin_stuff.cc:633 modes/popup/scriptactionsprovider.cc:54
 #, kde-format
 msgid "Python Script"
 msgstr "पॉयथन स्क्रिप्ट"
 
-#: misc/builtin_stuff.cc:612
+#: misc/builtin_stuff.cc:633
 #, kde-format
 msgid "Construct a new Python script."
 msgstr "नया पायथन स्क्रिप्ट बनाएँ."
@@ -2628,7 +2722,7 @@ msgid "Intersect with this cubic"
 msgstr "इस शंकु के साथ प्रतिच्छेद"
 
 #: misc/special_constructors.cc:1688 misc/special_constructors.cc:1689
-#: objects/intersection_types.cc:443 objects/intersection_types.cc:444
+#: objects/intersection_types.cc:485 objects/intersection_types.cc:486
 msgid "Intersect with this circle"
 msgstr "इस वृत्त के साथ प्रतिच्छेद"
 
@@ -3602,7 +3696,7 @@ msgid "Control polygon"
 msgstr "इस बहुभुज के भुजाओं को बनाएँ"
 
 #: objects/bezier_imp.cc:121 objects/bezier_imp.cc:410
-#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:284
+#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:243
 #: objects/locus_imp.cc:93
 msgid "Cartesian Equation"
 msgstr "कार्टेसियन समीकरण"
@@ -4397,50 +4491,109 @@ msgstr "रेडिकल लकीरें स्विच करें"
 msgid "Switch Conic Radical Lines"
 msgstr "रेडिकल लकीरें स्विच करें"
 
-#: objects/cubic_imp.cc:346
+#: objects/cubic_imp.cc:196
+#, kde-format
+msgid "Reducible cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:199
+#, kde-format
+msgid "Singular cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:201
+#, kde-format
+msgid "One circuit cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:244
+msgid "Cubic type"
+msgstr ""
+
+#: objects/cubic_imp.cc:245
+msgid "Hessian Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:246
+#, fuzzy
+#| msgid "Compute the inversion of this arc"
+msgid "Compute invariants S and J"
+msgstr "इस चाप के व्युत्क्रम की गणना करें"
+
+#: objects/cubic_imp.cc:247
+msgid "Compute number of real components (if nonsingular)"
+msgstr ""
+
+#: objects/cubic_imp.cc:248
+msgid "Hesse network Degenerate Cubic"
+msgstr ""
+
+#: objects/cubic_imp.cc:249
+msgid "Line through real flexes"
+msgstr ""
+
+#: objects/cubic_imp.cc:344
 msgid "cubic curve"
 msgstr "घन वक्र"
 
-#: objects/cubic_imp.cc:347
+#: objects/cubic_imp.cc:345
 msgid "Select this cubic curve"
 msgstr "इस घन वक्र को चुनें"
 
-#: objects/cubic_imp.cc:348
+#: objects/cubic_imp.cc:346
 #, kde-format
 msgid "Select cubic curve %1"
 msgstr "घन वक्र चुनें %1"
 
-#: objects/cubic_imp.cc:349
+#: objects/cubic_imp.cc:347
 msgid "Remove a Cubic Curve"
 msgstr "घन वक्र मिटाएँ"
 
-#: objects/cubic_imp.cc:350
+#: objects/cubic_imp.cc:348
 msgid "Add a Cubic Curve"
 msgstr "घन वक्र जोड़ें"
 
-#: objects/cubic_imp.cc:351
+#: objects/cubic_imp.cc:349
 msgid "Move a Cubic Curve"
 msgstr "घन वक्र खिसकाएँ"
 
-#: objects/cubic_imp.cc:352
+#: objects/cubic_imp.cc:350
 msgid "Attach to this cubic curve"
 msgstr "इस घन वक्र के साथ संलग्न करें"
 
-#: objects/cubic_imp.cc:353
+#: objects/cubic_imp.cc:351
 msgid "Show a Cubic Curve"
 msgstr "घन वक्र दिखाएँ"
 
-#: objects/cubic_imp.cc:354
+#: objects/cubic_imp.cc:352
 msgid "Hide a Cubic Curve"
 msgstr "घन वक्र छुपाएँ"
 
-#: objects/cubic_type.cc:11
+#: objects/cubic_type.cc:12
 msgid "Construct a cubic curve through this point"
 msgstr "इस बिन्दु में से एक घन वक्र बनाएँ"
 
-#: objects/cubic_type.cc:12
+#: objects/cubic_type.cc:13
 msgid "Select a point for the new cubic to go through..."
 msgstr "वह बिन्दु चुनें जिसमें कि नया घन होकर जाए..."
+
+#: objects/cubic_type.cc:196
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as the interpolation parameter"
+msgstr "बिन्दु के x निर्देशांकों के रूप में संख्या/लंबाई चुनें..."
+
+#: objects/cubic_type.cc:349
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as a coefficient of the curve..."
+msgstr "बिन्दु के x निर्देशांकों के रूप में संख्या/लंबाई चुनें..."
+
+#: objects/cubic_type.cc:350
+#, fuzzy
+#| msgid "Select a number/length as x coordinate of the point..."
+msgid "Select a number/length as b coefficient of the curve..."
+msgstr "बिन्दु के x निर्देशांकों के रूप में संख्या/लंबाई चुनें..."
 
 #: objects/curve_imp.cc:18
 msgid "curve"
@@ -4491,11 +4644,11 @@ msgstr ""
 msgid "Already computed intersection point"
 msgstr "इस बिन्दु के व्युत्क्रम की गणना करें"
 
-#: objects/intersection_types.cc:372
+#: objects/intersection_types.cc:414
 msgid "Intersect with this cubic curve"
 msgstr "इस घन वक्र के साथ प्रतिच्छेद"
 
-#: objects/intersection_types.cc:526
+#: objects/intersection_types.cc:568
 msgid "Intersect with this arc"
 msgstr "इस चाप के साथ प्रतिच्छेद"
 
