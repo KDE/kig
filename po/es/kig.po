@@ -1,26 +1,26 @@
 # Spanish translations for kig.po package.
-# Copyright (C) 2002-2025 This file is copyright:
+# Copyright (C) 2002-2027 This file is copyright:
 # This file is distributed under the same license as the kig package.
 #
-# SPDX-FileCopyrightText: 2002, 2003, 2004 Miguel Revilla Rodríguez <yo@miguelrevilla.com>
+# SPDX-FileCopyrightText: 2002-2004 Miguel Revilla Rodríguez <yo@miguelrevilla.com>
 # SPDX-FileCopyrightText: 2004 Juan Manuel Garcia Molina <juanma@superiodico.net>
-# SPDX-FileCopyrightText: 2004, 2005 Rafael Beccar <rafael.beccar@kdemail.net>
-# SPDX-FileCopyrightText: 2005, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2018, 2019, 2020, 2022, 2023, 2024, 2025 Eloy Cuadra <ecuadra@eloihr.net>
-# SPDX-FileCopyrightText: 2005, 2006 Pablo de Vicente <pablo.devicente@gmail.com>
-# SPDX-FileCopyrightText: 2006, 2007, 2008 Santiago Fernández Sancho <santi@kde-es.org>
+# SPDX-FileCopyrightText: 2004-2005 Rafael Beccar <rafael.beccar@kdemail.net>
+# SPDX-FileCopyrightText: 2005, 2009-2015, 2018-2020, 2022-2025, 2027 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2005-2006 Pablo de Vicente <pablo.devicente@gmail.com>
+# SPDX-FileCopyrightText: 2006-2008 Santiago Fernández Sancho <santi@kde-es.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2025-06-04 19:03+0100\n"
+"PO-Revision-Date: 2027-01-01 15:12+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.02.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -4308,7 +4308,7 @@ msgstr "Construir la directriz para esta cónica"
 
 #: objects/conic_types.cc:339
 msgid "Select the conic of which you want to construct the directrix..."
-msgstr "seleccione la cónica para la cual quiera construir la directriz…"
+msgstr "seleccione la cónica para la que quiere construir la directriz…"
 
 #: objects/conic_types.cc:417
 msgid "Construct a parabola with this directrix"
@@ -4332,7 +4332,7 @@ msgstr "Construir las asíntotas de esta cónica"
 
 #: objects/conic_types.cc:454
 msgid "Select the conic of which you want to construct the asymptotes..."
-msgstr "Seleccione la cónica para la cual quiere construir las asíntotas…"
+msgstr "Seleccione la cónica para la que quiere construir las asíntotas…"
 
 #: objects/conic_types.cc:489
 msgid "Construct the radical lines of this conic"
