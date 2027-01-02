@@ -4,7 +4,6 @@
 # translation of kig.po to
 # translation of kig.po to Turkish
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
-#
 # Görkem Çetin <gorkem@kde.org>, 2003, 2004.
 # Engin ÇAĞATAY <engincagatay@yahoo.com>, 2004.
 # Engin Çağatay <engincagatay@yahoo.com>, 2004, 2005.
@@ -14,21 +13,21 @@
 # Renan Cakirerk, 2010.
 # Volkan Gezer <volkangezer@gmail.com>, 2013, 2014, 2017.
 # Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
-# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2027 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:55+0000\n"
-"PO-Revision-Date: 2026-12-30 00:51+0300\n"
+"PO-Revision-Date: 2027-01-01 13:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
-"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language-Team: Turkish <kde-i18n-doc@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -79,42 +78,35 @@ msgstr "Uzunluğu yeni çemberin çapını veren bölütü seç…"
 
 #, kde-format
 msgid "Cubic-Tangent Other Intersection"
-msgstr ""
+msgstr "Kübik ile Teğetinin Diğer Kesişimi"
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the other intersection of a tangent to a cubic"
-msgstr "Bu koniğin doğrultmanını oluştur"
+msgstr "Bir kübik ile teğetinin diğer kesişimini oluştur"
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the intersection to this cubic"
-msgstr "Bu koniğin doğrultmanını oluştur"
+msgstr "Bu kübik ile kesişimi oluştur"
 
-#, fuzzy, kde-format
-#| msgid "Compute the inversion of this line"
+#, kde-format
 msgid "Construct the intersection to this tangent line"
-msgstr "Bu doğrunun tersini hesapla"
+msgstr "Bu teğet doğru ile kesişimi oluştur"
 
-#, fuzzy, kde-format
-#| msgid "Construct a vector to this point"
+#, kde-format
 msgid "Construct the intersection related to this tangent point"
-msgstr "Bu noktaya göre bir vektör çiz"
+msgstr "Bu teğet noktasıyla ilişkili kesişimi oluştur"
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the cubic for the intersection point..."
-msgstr "Bu kesişim için ikinci çokgeni seç…"
+msgstr "Kesişim noktası için kübiği seç…"
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the line for the intersection point..."
-msgstr "Bu kesişim için ikinci çokgeni seç…"
+msgstr "Kesişim noktası için doğruyu seç…"
 
-#, fuzzy, kde-format
-#| msgid "Select the point to invert..."
+#, kde-format
 msgid "Select the point of tangency..."
-msgstr "Tersine çevrilecek noktayı seç…"
+msgstr "Teğet noktasını seç…"
 
 #, kde-format
 msgid "Equilateral Triangle"
@@ -136,25 +128,21 @@ msgstr "Bir eğrinin evolütü"
 msgid "Evolute of this curve"
 msgstr "Bu eğrinin evolütü"
 
-#, fuzzy, kde-format
-#| msgid "Reflect in Point"
+#, kde-format
 msgid "Real Inflection Points of Cubic"
-msgstr "Bu Noktaya Göre Yansıt"
+msgstr "Kübiğin Gerçek Büküm Noktaları"
 
-#, fuzzy, kde-format
-#| msgid "Construct the golden ratio point of this segment"
+#, kde-format
 msgid "Construct the three real inflection points of a generic cubic"
-msgstr "Bu bölütün altın oran noktasını çiz"
+msgstr "Genel bir kübiğin üç gerçek büküm noktasını oluştur"
 
-#, fuzzy, kde-format
-#| msgid "Construct the radical lines of this conic"
+#, kde-format
 msgid "Construct the three real flexes of this cubic"
-msgstr "Bu koniğin kuvvet doğrularını oluştur"
+msgstr "Bu kübiğin üç gerçek büküm noktasını oluştur"
 
-#, fuzzy, kde-format
-#| msgid "Select the conic of which you want to construct the directrix..."
+#, kde-format
 msgid "Select the cubic of which to construct the inflection points..."
-msgstr "Doğrultmanını oluşturmak istediğiniz koniği seç…"
+msgstr "Büküm noktaları oluşturulacak kübiği seç…"
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1647,37 +1635,35 @@ msgstr "Dört noktalı bir kübik fonksiyon"
 #: misc/builtin_stuff.cc:216
 #, kde-format
 msgid "Cubic-cubic weighted interpolation by numeric label"
-msgstr ""
+msgstr "Sayısal etiketle ağırlıklı kübik-kübik aradeğerlemesi"
 
 #: misc/builtin_stuff.cc:217
 #, kde-format
 msgid "A cubic interpolating two other cubics"
-msgstr ""
+msgstr "Diğer iki kübiğin aradeğerlemesi olan bir kübik"
 
 #: misc/builtin_stuff.cc:223
-#, fuzzy, kde-format
-#| msgid "Cubic Curve by Nine Points"
+#, kde-format
 msgid "Elliptic curve by two points"
-msgstr "Dokuz Noktası Verilen Kübik"
+msgstr "İki noktası verilen eliptik eğri"
 
 #: misc/builtin_stuff.cc:224
-#, fuzzy, kde-format
-#| msgid "A cubic curve constructed through nine points"
+#, kde-format
 msgid "An elliptic curve in Weierstrass form through two given points"
-msgstr "9 noktasına göre oluşturulan bir kübik"
+msgstr "Verilen iki noktadan geçen, Weierstrass biçiminde bir eliptik eğri"
 
 #: misc/builtin_stuff.cc:230
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid "Elliptic curve by two numeric labels"
-msgstr "Koordinatları iki sayısal etiketle verilen bir nokta"
+msgstr "İki sayısal etiketle verilen eliptik eğri"
 
 #: misc/builtin_stuff.cc:231
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid ""
 "An elliptic curve in Weierstrass form, parameters given by two numeric labels"
-msgstr "Koordinatları iki sayısal etiketle verilen bir nokta"
+msgstr ""
+"Parametreleri iki sayısal etiketle verilen, Weierstrass biçiminde bir "
+"eliptik eğri"
 
 #: misc/builtin_stuff.cc:236
 #, kde-format
@@ -2921,7 +2907,7 @@ msgstr "Bu Yaya Teğet"
 #: misc/special_constructors.cc:2014
 #, kde-format
 msgid "Tangent to This Cubic Curve"
-msgstr "Bu Yaya Teğet"
+msgstr "Bu Kübik Eğriye Teğet"
 
 #: misc/special_constructors.cc:2016
 #, kde-format
@@ -4389,43 +4375,41 @@ msgstr "Konik Kuvvet Doğrularını Değiştir"
 #: objects/cubic_imp.cc:196
 #, kde-format
 msgid "Reducible cubic"
-msgstr ""
+msgstr "İndirgenebilir kübik"
 
 #: objects/cubic_imp.cc:199
 #, kde-format
 msgid "Singular cubic"
-msgstr ""
+msgstr "Tekil kübik"
 
 #: objects/cubic_imp.cc:201
 #, kde-format
 msgid "One circuit cubic"
-msgstr ""
+msgstr "Tek devreli kübik"
 
 #: objects/cubic_imp.cc:244
 msgid "Cubic type"
-msgstr ""
+msgstr "Kübik türü"
 
 #: objects/cubic_imp.cc:245
 msgid "Hessian Cubic"
-msgstr ""
+msgstr "Hesse Kübiği"
 
 #: objects/cubic_imp.cc:246
-#, fuzzy
-#| msgid "Compute the inversion of this arc"
 msgid "Compute invariants S and J"
-msgstr "Bu yayın tersini hesapla"
+msgstr "S ve J değişmezlerini hesapla"
 
 #: objects/cubic_imp.cc:247
 msgid "Compute number of real components (if nonsingular)"
-msgstr ""
+msgstr "Gerçek bileşenlerin sayısını hesapla (tekil değilse)"
 
 #: objects/cubic_imp.cc:248
 msgid "Hesse network Degenerate Cubic"
-msgstr ""
+msgstr "Hesse ağının yozlaşmış kübiği"
 
 #: objects/cubic_imp.cc:249
 msgid "Line through real flexes"
-msgstr ""
+msgstr "Gerçek büküm noktalarından geçen doğru"
 
 #: objects/cubic_imp.cc:344
 msgid "cubic curve"
@@ -4473,22 +4457,16 @@ msgid "Select a point for the new cubic to go through..."
 msgstr "Kübiğin üzerinden geçeceği noktayı seç…"
 
 #: objects/cubic_type.cc:196
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as the interpolation parameter"
-msgstr "Noktanın x koordinatı için bir sayı/uzunluk seç…"
+msgstr "Aradeğerleme parametresi olarak bir sayı/uzunluk seç"
 
 #: objects/cubic_type.cc:349
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as a coefficient of the curve..."
-msgstr "Noktanın x koordinatı için bir sayı/uzunluk seç…"
+msgstr "Eğrinin a katsayısı olarak bir sayı/uzunluk seç…"
 
 #: objects/cubic_type.cc:350
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as b coefficient of the curve..."
-msgstr "Noktanın x koordinatı için bir sayı/uzunluk seç…"
+msgstr "Eğrinin b katsayısı olarak bir sayı/uzunluk seç…"
 
 #: objects/curve_imp.cc:18
 msgid "curve"

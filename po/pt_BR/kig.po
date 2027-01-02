@@ -10,20 +10,21 @@
 # Mario Italo Filizzola Junior <marioitalo@yahoo.com.br>, 2009.
 # Geraldo Simiao <geraldosimiao@fedoraproject.org>, 2023.
 # SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+# SPDX-FileCopyrightText: 2027 Marcus Gama <marcus.gama@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:55+0000\n"
-"PO-Revision-Date: 2025-08-03 01:25-0300\n"
-"Last-Translator: Guilherme Marçal Silva <guimarcalsilva@gmail.com>\n"
+"PO-Revision-Date: 2027-01-01 06:40-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.04.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -80,42 +81,35 @@ msgstr ""
 
 #, kde-format
 msgid "Cubic-Tangent Other Intersection"
-msgstr ""
+msgstr "Outra interseção de tangente cúbica"
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the other intersection of a tangent to a cubic"
-msgstr "Construir a diretriz desta cônica"
+msgstr "Constrói a outra intersecção de uma tangente a uma cúbica"
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the intersection to this cubic"
-msgstr "Construir a diretriz desta cônica"
+msgstr "Constrói a interseção deste cubo"
 
-#, fuzzy, kde-format
-#| msgid "Compute the inversion of this line"
+#, kde-format
 msgid "Construct the intersection to this tangent line"
-msgstr "Calcular a inversão desta linha"
+msgstr "Constrói a interseção com esta reta tangente"
 
-#, fuzzy, kde-format
-#| msgid "Construct a vector to this point"
+#, kde-format
 msgid "Construct the intersection related to this tangent point"
-msgstr "Construir um vetor até este ponto"
+msgstr "Constrói a interseção relacionada a este ponto de tangência"
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the cubic for the intersection point..."
-msgstr "Selecione o segundo polígono para o cruzamento..."
+msgstr "Selecione a curva cúbica para o ponto de interseção..."
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the line for the intersection point..."
-msgstr "Selecione o segundo polígono para o cruzamento..."
+msgstr "Selecione a linha para ao ponto de interseção..."
 
-#, fuzzy, kde-format
-#| msgid "Select the point to invert..."
+#, kde-format
 msgid "Select the point of tangency..."
-msgstr "Selecionar o ponto para inverter..."
+msgstr "Selecione o ponto de tangência..."
 
 #, kde-format
 msgid "Equilateral Triangle"
@@ -137,25 +131,23 @@ msgstr "Evolui de uma curva"
 msgid "Evolute of this curve"
 msgstr "Evoluir desta curva"
 
-#, fuzzy, kde-format
-#| msgid "Reflect in Point"
+#, kde-format
 msgid "Real Inflection Points of Cubic"
-msgstr "Refletir sobre o ponto"
+msgstr "Pontos de inflexão reais da cúbica"
 
-#, fuzzy, kde-format
-#| msgid "Construct the golden ratio point of this segment"
+#, kde-format
 msgid "Construct the three real inflection points of a generic cubic"
-msgstr "Construir o ponto de proporção áurea deste segmento"
+msgstr "Constrói os três pontos de inflexão reais de uma cúbica genérica"
 
-#, fuzzy, kde-format
-#| msgid "Construct the radical lines of this conic"
+#, kde-format
 msgid "Construct the three real flexes of this cubic"
-msgstr "Construir as linhas radicais desta cônica"
+msgstr "Constrói as três flexões reais desta cúbica"
 
-#, fuzzy, kde-format
-#| msgid "Select the conic of which you want to construct the directrix..."
+#, kde-format
 msgid "Select the cubic of which to construct the inflection points..."
-msgstr "Selecione a cônica da qual você deseja construir a diretriz..."
+msgstr ""
+"Selecione a cúbica a partir da qual serão construídos os pontos de "
+"inflexão..."
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1679,37 +1671,35 @@ msgstr "Uma função cúbica através de quatro pontos"
 #: misc/builtin_stuff.cc:216
 #, kde-format
 msgid "Cubic-cubic weighted interpolation by numeric label"
-msgstr ""
+msgstr "Interpolação ponderada cúbico-cúbica por rótulo numérico"
 
 #: misc/builtin_stuff.cc:217
 #, kde-format
 msgid "A cubic interpolating two other cubics"
-msgstr ""
+msgstr "Uma cúbica que interpola outras duas cúbicas"
 
 #: misc/builtin_stuff.cc:223
-#, fuzzy, kde-format
-#| msgid "Cubic Curve by Nine Points"
+#, kde-format
 msgid "Elliptic curve by two points"
-msgstr "Curva cúbica por nove pontos"
+msgstr "Curva elíptica por dois pontos"
 
 #: misc/builtin_stuff.cc:224
-#, fuzzy, kde-format
-#| msgid "A cubic curve constructed through nine points"
+#, kde-format
 msgid "An elliptic curve in Weierstrass form through two given points"
-msgstr "Uma curva cúbica construída através de nove pontos"
+msgstr "Uma curva elíptica em Weierstrass que passa por dois pontos dados"
 
 #: misc/builtin_stuff.cc:230
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid "Elliptic curve by two numeric labels"
-msgstr "Um ponto cujas coordenadas são dadas por dois rótulos numéricos"
+msgstr "Curva elíptica por dois rótulos numéricos"
 
 #: misc/builtin_stuff.cc:231
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid ""
 "An elliptic curve in Weierstrass form, parameters given by two numeric labels"
-msgstr "Um ponto cujas coordenadas são dadas por dois rótulos numéricos"
+msgstr ""
+"Uma curva elíptica na forma de Weierstrass, com parâmetros definidos por "
+"dois valores numéricos"
 
 #: misc/builtin_stuff.cc:236
 #, kde-format
@@ -4468,43 +4458,41 @@ msgstr "Alternar entre linhas radicais cônicas"
 #: objects/cubic_imp.cc:196
 #, kde-format
 msgid "Reducible cubic"
-msgstr ""
+msgstr "Cúbica redutível"
 
 #: objects/cubic_imp.cc:199
 #, kde-format
 msgid "Singular cubic"
-msgstr ""
+msgstr "Cúbica singular"
 
 #: objects/cubic_imp.cc:201
 #, kde-format
 msgid "One circuit cubic"
-msgstr ""
+msgstr "Cúbico de um circuito"
 
 #: objects/cubic_imp.cc:244
 msgid "Cubic type"
-msgstr ""
+msgstr "Tipo de cúbica"
 
 #: objects/cubic_imp.cc:245
 msgid "Hessian Cubic"
-msgstr ""
+msgstr "Cúbica Hessiana"
 
 #: objects/cubic_imp.cc:246
-#, fuzzy
-#| msgid "Compute the inversion of this arc"
 msgid "Compute invariants S and J"
-msgstr "Calcular a inversão deste arco"
+msgstr "Calcular os invariantes S e J"
 
 #: objects/cubic_imp.cc:247
 msgid "Compute number of real components (if nonsingular)"
-msgstr ""
+msgstr "Calcular o número de componentes reais (se não singular)"
 
 #: objects/cubic_imp.cc:248
 msgid "Hesse network Degenerate Cubic"
-msgstr ""
+msgstr "Rede de Hesse cúbica degenerada"
 
 #: objects/cubic_imp.cc:249
 msgid "Line through real flexes"
-msgstr ""
+msgstr "Linha que atravessa flexões reais"
 
 #: objects/cubic_imp.cc:344
 msgid "cubic curve"
@@ -4552,22 +4540,16 @@ msgid "Select a point for the new cubic to go through..."
 msgstr "Selecione um ponto para a nova cúbica prosseguir..."
 
 #: objects/cubic_type.cc:196
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as the interpolation parameter"
-msgstr "Selecione um número/comprimento como coordenada x do ponto..."
+msgstr "Selecione um número/comprimento como parâmetro de interpolação"
 
 #: objects/cubic_type.cc:349
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as a coefficient of the curve..."
-msgstr "Selecione um número/comprimento como coordenada x do ponto..."
+msgstr "Selecione um número/comprimento como coeficiente da curva..."
 
 #: objects/cubic_type.cc:350
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as b coefficient of the curve..."
-msgstr "Selecione um número/comprimento como coordenada x do ponto..."
+msgstr "Selecione um número/comprimento como coeficiente b da curva..."
 
 #: objects/curve_imp.cc:18
 msgid "curve"

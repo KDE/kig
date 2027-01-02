@@ -15,8 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -64,42 +64,35 @@ msgstr "Изберете отсечка, чиято дължина да е ди�
 
 #, kde-format
 msgid "Cubic-Tangent Other Intersection"
-msgstr ""
+msgstr "Пресечна точка на кубична крива и друга крива"
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the other intersection of a tangent to a cubic"
-msgstr "Построяване на директриса на кривата"
+msgstr "Построяване на друга пресечна точка на допирателна към кубична крива"
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the intersection to this cubic"
-msgstr "Построяване на директриса на кривата"
+msgstr "Построяване на пресечна точка на тази кубична крива"
 
-#, fuzzy, kde-format
-#| msgid "Compute the inversion of this line"
+#, kde-format
 msgid "Construct the intersection to this tangent line"
-msgstr "Изчисляване обръщането на линията"
+msgstr "Построяване на пресечната точка с тази допирателна линия"
 
-#, fuzzy, kde-format
-#| msgid "Construct a vector to this point"
+#, kde-format
 msgid "Construct the intersection related to this tangent point"
-msgstr "Построяване на вектор към точката"
+msgstr "Построяване на пресечна точка спрямо тази допирна точка"
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the cubic for the intersection point..."
-msgstr "Изберете втория многоъгълник за сечението..."
+msgstr "Избор на кубична крива за пресечната точка..."
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the line for the intersection point..."
-msgstr "Изберете втория многоъгълник за сечението..."
+msgstr "Избиране на права за пресечната точка..."
 
-#, fuzzy, kde-format
-#| msgid "Select the point to invert..."
+#, kde-format
 msgid "Select the point of tangency..."
-msgstr "Изберете точка за обръщане..."
+msgstr "Избор на точка на допир..."
 
 #, kde-format
 msgid "Equilateral Triangle"
@@ -121,25 +114,23 @@ msgstr "Еволюта на крива"
 msgid "Evolute of this curve"
 msgstr "Еволюта на кривата"
 
-#, fuzzy, kde-format
-#| msgid "Reflect in Point"
+#, kde-format
 msgid "Real Inflection Points of Cubic"
-msgstr "Симетрия относно точка"
+msgstr "Реални инфлексни точки на кубична крива"
 
-#, fuzzy, kde-format
-#| msgid "Construct the golden ratio point of this segment"
+#, kde-format
 msgid "Construct the three real inflection points of a generic cubic"
-msgstr "Построяване на точка на златното сечение върху тази отсечка"
+msgstr "Построяване на трите реални инфлексни точки на обща кубична крива"
 
-#, fuzzy, kde-format
-#| msgid "Construct the radical lines of this conic"
+#, kde-format
 msgid "Construct the three real flexes of this cubic"
-msgstr "Построяване на радикалните оси на кривата"
+msgstr ""
+"Построяване на трите реални инфлексни точки на тази крива от трета степен"
 
-#, fuzzy, kde-format
-#| msgid "Select the conic of which you want to construct the directrix..."
+#, kde-format
 msgid "Select the cubic of which to construct the inflection points..."
-msgstr "Изберете кривата, на която искате да построите директриса..."
+msgstr ""
+"Избиране на крива от трета степен за построяване на инфлексните точки..."
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1638,37 +1629,35 @@ msgstr "Кубична функция, преминаваща през чети�
 #: misc/builtin_stuff.cc:216
 #, kde-format
 msgid "Cubic-cubic weighted interpolation by numeric label"
-msgstr ""
+msgstr "Кубично-кубична претеглена интерполация по цифров етикет"
 
 #: misc/builtin_stuff.cc:217
 #, kde-format
 msgid "A cubic interpolating two other cubics"
-msgstr ""
+msgstr "Кубична крива, интерполираща други две кубични криви"
 
 #: misc/builtin_stuff.cc:223
-#, fuzzy, kde-format
-#| msgid "Cubic Curve by Nine Points"
+#, kde-format
 msgid "Elliptic curve by two points"
-msgstr "Крива от трета степен по девет точки"
+msgstr "Елиптична крива по две точки"
 
 #: misc/builtin_stuff.cc:224
-#, fuzzy, kde-format
-#| msgid "A cubic curve constructed through nine points"
+#, kde-format
 msgid "An elliptic curve in Weierstrass form through two given points"
-msgstr "Крива от трета степен, минаваща през дадени девет точки"
+msgstr "Елиптична крива във форма на Вайерещрас през дадени две точки"
 
 #: misc/builtin_stuff.cc:230
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid "Elliptic curve by two numeric labels"
-msgstr "Точка, чиито координати са зададени от два числови етикета"
+msgstr "Елиптична крива по два числови етикета"
 
 #: misc/builtin_stuff.cc:231
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid ""
 "An elliptic curve in Weierstrass form, parameters given by two numeric labels"
-msgstr "Точка, чиито координати са зададени от два числови етикета"
+msgstr ""
+"Елиптична крива във формат на Вайерещрас, параметри, зададени от два числови "
+"етикета"
 
 #: misc/builtin_stuff.cc:236
 #, kde-format
@@ -4395,43 +4384,41 @@ msgstr "Превключване на радикалните оси на кон�
 #: objects/cubic_imp.cc:196
 #, kde-format
 msgid "Reducible cubic"
-msgstr ""
+msgstr "Приводима кубична крива"
 
 #: objects/cubic_imp.cc:199
 #, kde-format
 msgid "Singular cubic"
-msgstr ""
+msgstr "Особена кубична крива"
 
 #: objects/cubic_imp.cc:201
 #, kde-format
 msgid "One circuit cubic"
-msgstr ""
+msgstr "Еднокръгова кубична крива"
 
 #: objects/cubic_imp.cc:244
 msgid "Cubic type"
-msgstr ""
+msgstr "Кубичен тип"
 
 #: objects/cubic_imp.cc:245
 msgid "Hessian Cubic"
-msgstr ""
+msgstr "Кубична крива на Хесен"
 
 #: objects/cubic_imp.cc:246
-#, fuzzy
-#| msgid "Compute the inversion of this arc"
 msgid "Compute invariants S and J"
-msgstr "Изчисляване обръщането на дъгата"
+msgstr "Изчисляване на инварианти S и J"
 
 #: objects/cubic_imp.cc:247
 msgid "Compute number of real components (if nonsingular)"
-msgstr ""
+msgstr "Изчисляване на броя на реалните компоненти (ако е несингулярен)"
 
 #: objects/cubic_imp.cc:248
 msgid "Hesse network Degenerate Cubic"
-msgstr ""
+msgstr "Мрежа на Хесе Дегенерираща се кубична крива"
 
 #: objects/cubic_imp.cc:249
 msgid "Line through real flexes"
-msgstr ""
+msgstr "Права през реални гъвкави точки"
 
 #: objects/cubic_imp.cc:344
 msgid "cubic curve"
@@ -4479,22 +4466,16 @@ msgid "Select a point for the new cubic to go through..."
 msgstr "Изберете точка, през която да минава кривата от трета степен..."
 
 #: objects/cubic_type.cc:196
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as the interpolation parameter"
-msgstr "Изберете число/дължина за x-координата на точката..."
+msgstr "Избор на число/дължина за параметър на интерполацията"
 
 #: objects/cubic_type.cc:349
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as a coefficient of the curve..."
-msgstr "Изберете число/дължина за x-координата на точката..."
+msgstr "Избиране на число/дължина за коефициент на кривата..."
 
 #: objects/cubic_type.cc:350
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as b coefficient of the curve..."
-msgstr "Изберете число/дължина за x-координата на точката..."
+msgstr "Избор на число/дължина за b коефициент на кривата..."
 
 #: objects/curve_imp.cc:18
 msgid "curve"

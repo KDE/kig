@@ -12,20 +12,20 @@
 # Rinse de Vries <rinsedevries@kde.nl>, 2004, 2005, 2007.
 # Bram Schoenmakers <bramschoenmakers@kde.nl>, 2005, 2006.
 # Jaap Woldringh <jjhwoldringh@kde.nl>, 2008, 2009, 2010, 2013, 2014, 2018, 2019, 2020.
-# SPDX-FileCopyrightText: 2010-2012, 2014-2018, 2020, 2022, 2024, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2010-2012, 2014-2018, 2020, 2022, 2024, 2026-2027 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: kig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:55+0000\n"
-"PO-Revision-Date: 2026-07-01 13:02+0200\n"
+"PO-Revision-Date: 2027-01-01 23:30+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -84,40 +84,33 @@ msgstr ""
 msgid "Cubic-Tangent Other Intersection"
 msgstr ""
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the other intersection of a tangent to a cubic"
-msgstr "Teken de richtlijn van deze kegelsnede"
+msgstr "Construeer het andere snijpunt van een raaklijn aan een kubus"
 
-#, fuzzy, kde-format
-#| msgid "Construct the directrix of this conic"
+#, kde-format
 msgid "Construct the intersection to this cubic"
-msgstr "Teken de richtlijn van deze kegelsnede"
+msgstr "Construeer de doorsnijding van deze kubus"
 
-#, fuzzy, kde-format
-#| msgid "Compute the inversion of this line"
+#, kde-format
 msgid "Construct the intersection to this tangent line"
-msgstr "Bereken de inversie van deze lijn"
+msgstr "Construeer het snijpunt met deze raaklijn"
 
-#, fuzzy, kde-format
-#| msgid "Construct a vector to this point"
+#, kde-format
 msgid "Construct the intersection related to this tangent point"
-msgstr "Teken een vector naar dit punt"
+msgstr "Construeer het snijpunt dat bij dit raakpunt hoort"
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the cubic for the intersection point..."
-msgstr "Selecteer de tweede veelhoek die u wilt laten snijden..."
+msgstr "Selecteer de derdegraadsvergelijking voor het snijpunt..."
 
-#, fuzzy, kde-format
-#| msgid "Select the second polygon for the intersection..."
+#, kde-format
 msgid "Select the line for the intersection point..."
-msgstr "Selecteer de tweede veelhoek die u wilt laten snijden..."
+msgstr "Selecteer de lijn voor het snijpunt..."
 
-#, fuzzy, kde-format
-#| msgid "Select the point to invert..."
+#, kde-format
 msgid "Select the point of tangency..."
-msgstr "Selecteer het te inverteren punt..."
+msgstr "Selecteer het raakpunt..."
 
 #, kde-format
 msgid "Equilateral Triangle"
@@ -139,25 +132,23 @@ msgstr "Evolute van een kromme"
 msgid "Evolute of this curve"
 msgstr "Evolute van deze kromme"
 
-#, fuzzy, kde-format
-#| msgid "Reflect in Point"
+#, kde-format
 msgid "Real Inflection Points of Cubic"
-msgstr "Spiegelen in punt"
+msgstr "Werkelijke buigpunten van de derdegraadsvergelijking"
 
-#, fuzzy, kde-format
-#| msgid "Construct the golden ratio point of this segment"
+#, kde-format
 msgid "Construct the three real inflection points of a generic cubic"
-msgstr "Teken de gulden snede van dit lijnstuk"
+msgstr "Construeer de drie reële buigpunten van een algemene derdegraadscurve"
 
-#, fuzzy, kde-format
-#| msgid "Construct the radical lines of this conic"
+#, kde-format
 msgid "Construct the three real flexes of this cubic"
-msgstr "Teken de machtlijnen van deze kegelsnede"
+msgstr "Construeer de drie reële buigpunten van deze derdegraadscurve"
 
-#, fuzzy, kde-format
-#| msgid "Select the conic of which you want to construct the directrix..."
+#, kde-format
 msgid "Select the cubic of which to construct the inflection points..."
-msgstr "Selecteer de kegelsnede waarvan u de richtlijn wilt tekenen..."
+msgstr ""
+"Selecteer de derdegraadscurve waarvan de buigpunten moeten worden "
+"geconstrueerd..."
 
 #, kde-format
 msgid "Osculating Circle"
@@ -1693,29 +1684,27 @@ msgid "A cubic interpolating two other cubics"
 msgstr ""
 
 #: misc/builtin_stuff.cc:223
-#, fuzzy, kde-format
-#| msgid "Cubic Curve by Nine Points"
+#, kde-format
 msgid "Elliptic curve by two points"
-msgstr "Derdegraads kromme door negen Punten"
+msgstr "Elliptische kromme aan de hand van twee punten"
 
 #: misc/builtin_stuff.cc:224
-#, fuzzy, kde-format
-#| msgid "A cubic curve constructed through nine points"
+#, kde-format
 msgid "An elliptic curve in Weierstrass form through two given points"
-msgstr "Een derdegraads kromme door negen punten"
+msgstr "Een elliptische kromme in Weierstrass-vorm door twee gegeven punten"
 
 #: misc/builtin_stuff.cc:230
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid "Elliptic curve by two numeric labels"
-msgstr "Een punt met twee getallen als coördinaten"
+msgstr "Elliptische kromme aangeduid door twee numerieke labels"
 
 #: misc/builtin_stuff.cc:231
-#, fuzzy, kde-format
-#| msgid "A point whose coordinates are given by two numeric labels"
+#, kde-format
 msgid ""
 "An elliptic curve in Weierstrass form, parameters given by two numeric labels"
-msgstr "Een punt met twee getallen als coördinaten"
+msgstr ""
+"Een elliptische kromme in Weierstrass-vorm, waarvan de parameters worden "
+"gegeven door twee numerieke aanduidingen"
 
 #: misc/builtin_stuff.cc:236
 #, kde-format
@@ -4485,10 +4474,8 @@ msgid "Hessian Cubic"
 msgstr ""
 
 #: objects/cubic_imp.cc:246
-#, fuzzy
-#| msgid "Compute the inversion of this arc"
 msgid "Compute invariants S and J"
-msgstr "Bereken de inversie van deze cirkelboog"
+msgstr "Bereken de invarianten S en J"
 
 #: objects/cubic_imp.cc:247
 msgid "Compute number of real components (if nonsingular)"
@@ -4500,7 +4487,7 @@ msgstr ""
 
 #: objects/cubic_imp.cc:249
 msgid "Line through real flexes"
-msgstr ""
+msgstr "Lijn door echte buigpunten"
 
 #: objects/cubic_imp.cc:344
 msgid "cubic curve"
@@ -4548,22 +4535,16 @@ msgid "Select a point for the new cubic to go through..."
 msgstr "Selecteer een punt dat op de nieuwe derdegraads kromme ligt..."
 
 #: objects/cubic_type.cc:196
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as the interpolation parameter"
-msgstr "Selecteer een getal/lengte voor de x-coördinaat van het punt..."
+msgstr "Selecteer een getal/lengte als interpolatieparameter"
 
 #: objects/cubic_type.cc:349
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as a coefficient of the curve..."
-msgstr "Selecteer een getal/lengte voor de x-coördinaat van het punt..."
+msgstr "Selecteer een getal/lengte als a-coëfficiënt van de kromme..."
 
 #: objects/cubic_type.cc:350
-#, fuzzy
-#| msgid "Select a number/length as x coordinate of the point..."
 msgid "Select a number/length as b coefficient of the curve..."
-msgstr "Selecteer een getal/lengte voor de x-coördinaat van het punt..."
+msgstr "Selecteer een getal/lengte als b-coëfficiënt van de kromme..."
 
 #: objects/curve_imp.cc:18
 msgid "curve"
